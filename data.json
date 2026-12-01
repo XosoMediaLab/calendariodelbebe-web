@@ -3643,8 +3643,778 @@
    ]
   },
   "asturias": {
-   "estado": "proximamente",
-   "nombre": "Principado de Asturias"
+   "autoridad": "la Consejería",
+   "aviso_revisiones": "Asturias no publica las edades de las revisiones del niño sano: te las da tu centro de salud.",
+   "boletin": "BOPA",
+   "campanas": [
+    {
+     "apartado": "Fase 1, «Centros sociosanitarios y población infantil hasta 13 años (incluidos)», inicio 1/10/2026",
+     "campana": "gripe",
+     "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: cartel «Calendario de vacunación antigripal 2026 2027»",
+     "fin": null,
+     "fuente": "https://www.astursalud.es/documents/35439/37248/GRIPE+2026+CARTELES_002.jpg/d51937dc-cea9-bfa4-87c7-3dd94bbc856a?t=1790759187376",
+     "fuente_familias": {
+      "apartado": "«¿Cómo te citamos? (de 24 meses a 13 años)», «Menores de 24 meses» y «Campaña desde el 1 de octubre de 2026»",
+      "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: cartel «Campaña vacunación antigripal 2026-2027», vacunación infantil",
+      "fuente": "https://www.astursalud.es/documents/35439/37248/GRIPE+2026+CARTELES_003.jpg/25a1f134-4453-e2eb-a105-b9934369f43d?t=1790759311005",
+      "verificado": "2026-11-24"
+     },
+     "fuente_poblacion": {
+      "apartado": "Anexo, apartado 1, p. 2",
+      "documento": "Consejería de Salud del Principado de Asturias, Dirección General de Salud Pública y Atención a la Salud Mental: Circular 6/2026, de 11 de septiembre de 2026, «Actualizaciones en el Programa de Vacunaciones para 2026»",
+      "fuente": "https://www.astursalud.es/documents/35439/39198/Circular+6_26_Actualiza_Vacunas_Gripe-Neumo-VPH-VRS.pdf/6b2da511-506e-9019-6802-391403240593?t=1789128730825",
+      "verificado": "2026-11-24"
+     },
+     "id": "gripe-2026-2027",
+     "inicio": "2026-10-01",
+     "nota": "Una dosis. Menores de 24 meses: inyectable, te citan desde el centro de salud para la consulta de pediatría. De 24 meses a 13 años: intranasal, sin pinchazo; te avisan por SMS y una llamada (asistente NOAH) te ofrece hasta 6 fechas. Sin fecha de fin publicada.",
+     "poblacion": "Niños y niñas de 6 meses a 13 años.",
+     "regla": {
+      "edad_minima": {
+       "meses": 6
+      }
+     },
+     "temporada": "2026-2027",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "«A partir del 01 de octubre de 2025 se empezará a administrar a…» y «La campaña finaliza el 31 de marzo de 2026»",
+     "campana": "vrs",
+     "documento": "Astursalud: «Inmunización frente al VRS infantil» (editada el 01/10/2025, temporada 2025-2026; consultada el 24/11/2026)",
+     "fin": "2026-03-31",
+     "fuente": "https://www.astursalud.es/noticias/-/noticias/inmunizacion-frente-al-vrs-infantil",
+     "id": "vrs-2025-2026",
+     "inicio": "2025-10-01",
+     "nota": "Campaña terminada. Una dosis de nirsevimab; si se le puso, figura en la cartilla. La campaña 2026-2027 aún no está publicada en Astursalud.",
+     "poblacion": "Nacidos entre el 01/04/2025 y el 31/03/2026.",
+     "regla": {
+      "nacidos_desde": "2025-04-01",
+      "nacidos_hasta": "2026-03-31"
+     },
+     "temporada": "2025-2026",
+     "verificado": "2026-11-24"
+    }
+   ],
+   "cribados": [
+    {
+     "apartado": "Descripción del programa («entre las 6 y 24 horas de vida»), p. 2",
+     "documento": "Consejería de Salud del Principado de Asturias: «Programa Cribado Neonatal de Cardiopatías Congénitas Críticas en el Principado de Asturias» (28/09/2026)",
+     "edad_desde": {
+      "horas": 6
+     },
+     "edad_hasta": {
+      "horas": 24
+     },
+     "fuente": "https://www.astursalud.es/documents/35439/37160/Cribado_Neonatal_Cardiopatias+Criticas_Principado_Asturias.pdf/9b921828-3a45-de83-24e8-76ac545abef9?t=1790582856058",
+     "id": "cribado-cardiopatias",
+     "nombre": "Pulsioximetría (cribado de cardiopatías congénitas críticas)",
+     "nota": "Se mide el oxígeno en la mano derecha y en un pie, antes del alta. No duele.",
+     "tipo": "rango",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "«¿Cuándo y dónde se hace?» («a partir de las 48 horas de vida del bebé»), p. 1",
+     "documento": "Consejería de Salud del Principado de Asturias: «Prueba del talón. Información para las familias» (PDF de 30/05/2025)",
+     "edad": {
+      "horas": 48
+     },
+     "fuente": "https://www.astursalud.es/documents/35439/37160/Qu%C3%A9+es+la+prueba+del+tal%C3%B3n.docx+2025.pdf/e7394d8e-28b4-0aba-1774-da9a96ef6e32?t=1748598805703",
+     "fuente_ampliacion": {
+      "apartado": "P. 2 (dos enfermedades nuevas desde diciembre de 2025; «no se modifica ni el procedimiento de toma»)",
+      "documento": "Consejería de Salud del Principado de Asturias: Circular 07/2025, de 2 de diciembre de 2025, «Ampliación del cribado neonatal mediante prueba del talón en Asturias»",
+      "fuente": "https://www.astursalud.es/documents/35439/37160/Circular+07_ProgramaCribadoNeonatal.pdf/be2b2b6b-319d-d2ee-735f-183a6785c8c2",
+      "verificado": "2026-11-24"
+     },
+     "fuente_audicion": {
+      "apartado": "«OEA 1: antes del alta hospitalaria», p. 1",
+      "documento": "Consejería de Salud del Principado de Asturias: Circular 04/2026, de 16 de abril, Programa de Atención al Déficit Auditivo Infantil (PADAI), actualización de criterios de cribado",
+      "fuente": "https://www.astursalud.es/documents/35439/37094/Circular+DGSPyASM+04_26_PADAI.pdf/d96204b8-5a2e-196b-771d-68dfafcef520?t=1776770438274",
+      "verificado": "2026-11-24"
+     },
+     "id": "cribado-talon",
+     "nombre": "Prueba del talón (cribado neonatal de enfermedades congénitas)",
+     "nota": "A partir de las 48 horas de vida, en el centro donde nazca. La prueba de audición (otoemisiones acústicas) también se hace antes del alta del hospital.",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    }
+   ],
+   "de_autoridad": "de la Consejería",
+   "embarazo": [],
+   "embarazo_aviso": "",
+   "embarazo_campanas": [],
+   "embarazo_sustituye": [],
+   "escolarizacion": {
+    "admision": [
+     {
+      "apartado": "Anexo I «Calendario de actuaciones para el Curso 2026/2027», p. 2",
+      "ciclo": "primer",
+      "curso": "2026-2027",
+      "documento": "Resolución de 18 de marzo de 2026, de la Consejería de Educación, por la que se aprueba el calendario de actuaciones del procedimiento de admisión del alumnado de Primer Ciclo de Educación Infantil en escuelas infantiles del Principado de Asturias. BOPA n.º 55, de 20/03/2026 (2026-02273)",
+      "fuente": "https://miprincipado.asturias.es/bopa/2026/03/20/2026-02273.pdf",
+      "id": "admision-primer-ciclo-2026-2027",
+      "niveles": {},
+      "nota": "Red autonómica de escuelas infantiles. Solicitud en la escuela pedida en primer lugar o por registro (AUTO0237T03). Lista provisional el 27/05/2026, definitiva el 10/06/2026 y matrícula del 25/06 al 03/07/2026. Las municipales tienen su propio proceso: pregunta en el ayuntamiento.",
+      "solicitudes_desde": "2026-04-14",
+      "solicitudes_hasta": "2026-04-24",
+      "verificado": "2026-11-24"
+     },
+     {
+      "apartado": "Anexo I, «Alumnado de nuevo ingreso y cambio de centro» («14 a 24 de abril», «6 de mayo», «28 de mayo»), p. 2",
+      "ciclo": "segundo",
+      "curso": "2026-2027",
+      "documento": "Resolución de 4 de febrero de 2026, de la Consejería de Educación, por la que se aprueba el calendario de actuaciones y se determinan las Comisiones de Escolarización del procedimiento de admisión (segundo ciclo de Educación Infantil y demás etapas) para el curso 2026/2027. BOPA n.º 35, de 20/02/2026 (2026-01162)",
+      "fuente": "https://miprincipado.asturias.es/bopa/2026/02/20/2026-01162.pdf",
+      "fuente_plazo": {
+       "apartado": "«Plazo de presentación: desde el 14/04/2026, 00:00 h, hasta el 24/04/2026, 23:59 h»",
+       "documento": "Educastur (Consejería de Educación del Principado de Asturias): «Procedimiento de admisión de alumnado 2026-2027» (consultada el 24/11/2026)",
+       "fuente": "https://www.educastur.es/-/procedimiento-de-admision-de-alumnado-2026-2027",
+       "verificado": "2026-11-24"
+      },
+      "id": "admision-segundo-ciclo-2026-2027",
+      "niveles": {},
+      "nota": "Colegios públicos y concertados. Solicitud presencial en el centro elegido en 1.ª opción (AUTO0237T01). Listas provisionales el 06/05/2026 y definitivas el 28/05/2026.",
+      "solicitudes_desde": "2026-04-14",
+      "solicitudes_hasta": "2026-04-24",
+      "verificado": "2026-11-24"
+     }
+    ],
+    "etapas": [
+     {
+      "apartado": "Artículos 12.3 y 14.1",
+      "documento": "Ley Orgánica 2/2006, de 3 de mayo, de Educación (BOE, texto consolidado)",
+      "edad_desde": {
+       "dias": 0
+      },
+      "edad_hasta": {
+       "meses": 36
+      },
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+      "id": "infantil-primer-ciclo",
+      "nombre": "Escuela infantil (primer ciclo de Educación Infantil)",
+      "nota": "Hasta los 3 años. Toda la Educación Infantil es voluntaria.",
+      "tipo": "rango",
+      "verificado": "2026-11-24"
+     },
+     {
+      "apartado": "Artículos 12.3 y 14.1",
+      "documento": "Ley Orgánica 2/2006, de 3 de mayo, de Educación (BOE, texto consolidado)",
+      "edad_desde": {
+       "meses": 36
+      },
+      "edad_hasta": {
+       "meses": 72
+      },
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+      "id": "infantil-segundo-ciclo",
+      "nombre": "Cole: segundo ciclo de Educación Infantil",
+      "nota": "De los 3 a los 6 años. Toda la Educación Infantil es voluntaria.",
+      "tipo": "rango",
+      "verificado": "2026-11-24"
+     }
+    ]
+   },
+   "estado": "verificada",
+   "nombre": "Asturias",
+   "revisiones": [],
+   "tramites": [],
+   "vacunas": [
+    {
+     "apartado": "Tabla, columna «2 meses», «DTPa-PI-Hib-HB»",
+     "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Nuevo Calendario de vacunación infantil 2025» (PDF de 21/02/2025; el último que enlaza astursalud.es, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 2
+     },
+     "enfermedades": [
+      "hepatitis B",
+      "difteria",
+      "tétanos",
+      "tosferina",
+      "poliomielitis",
+      "Haemophilus influenzae tipo b"
+     ],
+     "financiada": true,
+     "fuente": "https://www.astursalud.es/documents/35439/39153/Calendario+Vacunaci%C3%B3n+infantil..pdf/108a2eed-927e-ea11-4ec3-f9f8e5fa42f8?t=1741171096613",
+     "id": "hexavalente-2m",
+     "nombre": "Hexavalente (difteria, tétanos, tosferina, polio, Haemophilus influenzae tipo b y hepatitis B)",
+     "nota": "",
+     "siglas": "DTPa-VPI-Hib-HB",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, columna «4 meses», «DTPa-PI-Hib-HB»",
+     "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Nuevo Calendario de vacunación infantil 2025» (PDF de 21/02/2025; el último que enlaza astursalud.es, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 4
+     },
+     "enfermedades": [
+      "hepatitis B",
+      "difteria",
+      "tétanos",
+      "tosferina",
+      "poliomielitis",
+      "Haemophilus influenzae tipo b"
+     ],
+     "financiada": true,
+     "fuente": "https://www.astursalud.es/documents/35439/39153/Calendario+Vacunaci%C3%B3n+infantil..pdf/108a2eed-927e-ea11-4ec3-f9f8e5fa42f8?t=1741171096613",
+     "id": "hexavalente-4m",
+     "nombre": "Hexavalente (difteria, tétanos, tosferina, polio, Haemophilus influenzae tipo b y hepatitis B)",
+     "nota": "",
+     "siglas": "DTPa-VPI-Hib-HB",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, columna «11 meses», «DTPa-PI-Hib-HB»",
+     "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Nuevo Calendario de vacunación infantil 2025» (PDF de 21/02/2025; el último que enlaza astursalud.es, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 11
+     },
+     "enfermedades": [
+      "hepatitis B",
+      "difteria",
+      "tétanos",
+      "tosferina",
+      "poliomielitis",
+      "Haemophilus influenzae tipo b"
+     ],
+     "financiada": true,
+     "fuente": "https://www.astursalud.es/documents/35439/39153/Calendario+Vacunaci%C3%B3n+infantil..pdf/108a2eed-927e-ea11-4ec3-f9f8e5fa42f8?t=1741171096613",
+     "id": "hexavalente-11m",
+     "nombre": "Hexavalente (difteria, tétanos, tosferina, polio, Haemophilus influenzae tipo b y hepatitis B)",
+     "nota": "Refuerzo.",
+     "siglas": "DTPa-VPI-Hib-HB",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, columna «2 meses», «VNC»",
+     "condicion": {
+      "nacidos_desde": "2024-03-01"
+     },
+     "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Nuevo Calendario de vacunación infantil 2025» (PDF de 21/02/2025; el último que enlaza astursalud.es, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 2
+     },
+     "enfermedades": [
+      "enfermedad neumocócica"
+     ],
+     "financiada": true,
+     "fuente": "https://www.astursalud.es/documents/35439/39153/Calendario+Vacunaci%C3%B3n+infantil..pdf/108a2eed-927e-ea11-4ec3-f9f8e5fa42f8?t=1741171096613",
+     "fuente_cohorte": {
+      "apartado": "Anexo, apartado 1.a) (nacidos a partir del 1 de marzo de 2024), p. 2",
+      "documento": "Consejería de Salud del Principado de Asturias: Circular 04/2024, de 25 de abril de 2024 (vacunación frente al neumococo)",
+      "fuente": "https://www.astursalud.es/documents/35439/39198/Circular+4_24_ActualizacionProgramaVacunasNeumococo.pdf/2ffb9a7f-d04d-01e2-b373-5d5dde809965?t=1740666568967",
+      "verificado": "2026-11-24"
+     },
+     "fuente_pauta": {
+      "apartado": "Anexo, apartado 2.a) («serie primaria de 3 dosis y una dosis de refuerzo, que se administran a los 2, 4, 6 y 11 meses de edad»), p. 3",
+      "documento": "Consejería de Salud del Principado de Asturias, Dirección General de Salud Pública y Atención a la Salud Mental: Circular 6/2026, de 11 de septiembre de 2026, «Actualizaciones en el Programa de Vacunaciones para 2026»",
+      "fuente": "https://www.astursalud.es/documents/35439/39198/Circular+6_26_Actualiza_Vacunas_Gripe-Neumo-VPH-VRS.pdf/6b2da511-506e-9019-6802-391403240593?t=1789128730825",
+      "verificado": "2026-11-24"
+     },
+     "id": "neumococo-2m",
+     "nombre": "Neumococo (conjugada de 20 serotipos)",
+     "nota": "Prevenar 20, pauta de 4 dosis, para los nacidos desde el 01/03/2024.",
+     "siglas": "VNC20",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, columna «4 meses», «VNC»",
+     "condicion": {
+      "nacidos_desde": "2024-03-01"
+     },
+     "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Nuevo Calendario de vacunación infantil 2025» (PDF de 21/02/2025; el último que enlaza astursalud.es, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 4
+     },
+     "enfermedades": [
+      "enfermedad neumocócica"
+     ],
+     "financiada": true,
+     "fuente": "https://www.astursalud.es/documents/35439/39153/Calendario+Vacunaci%C3%B3n+infantil..pdf/108a2eed-927e-ea11-4ec3-f9f8e5fa42f8?t=1741171096613",
+     "fuente_cohorte": {
+      "apartado": "Anexo, apartado 1.a) (nacidos a partir del 1 de marzo de 2024), p. 2",
+      "documento": "Consejería de Salud del Principado de Asturias: Circular 04/2024, de 25 de abril de 2024 (vacunación frente al neumococo)",
+      "fuente": "https://www.astursalud.es/documents/35439/39198/Circular+4_24_ActualizacionProgramaVacunasNeumococo.pdf/2ffb9a7f-d04d-01e2-b373-5d5dde809965?t=1740666568967",
+      "verificado": "2026-11-24"
+     },
+     "fuente_pauta": {
+      "apartado": "Anexo, apartado 2.a) («serie primaria de 3 dosis y una dosis de refuerzo, que se administran a los 2, 4, 6 y 11 meses de edad»), p. 3",
+      "documento": "Consejería de Salud del Principado de Asturias, Dirección General de Salud Pública y Atención a la Salud Mental: Circular 6/2026, de 11 de septiembre de 2026, «Actualizaciones en el Programa de Vacunaciones para 2026»",
+      "fuente": "https://www.astursalud.es/documents/35439/39198/Circular+6_26_Actualiza_Vacunas_Gripe-Neumo-VPH-VRS.pdf/6b2da511-506e-9019-6802-391403240593?t=1789128730825",
+      "verificado": "2026-11-24"
+     },
+     "id": "neumococo-4m",
+     "nombre": "Neumococo (conjugada de 20 serotipos)",
+     "nota": "Prevenar 20, pauta de 4 dosis, para los nacidos desde el 01/03/2024.",
+     "siglas": "VNC20",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, columna «6 meses», «VNC»",
+     "condicion": {
+      "nacidos_desde": "2024-03-01"
+     },
+     "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Nuevo Calendario de vacunación infantil 2025» (PDF de 21/02/2025; el último que enlaza astursalud.es, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 6
+     },
+     "enfermedades": [
+      "enfermedad neumocócica"
+     ],
+     "financiada": true,
+     "fuente": "https://www.astursalud.es/documents/35439/39153/Calendario+Vacunaci%C3%B3n+infantil..pdf/108a2eed-927e-ea11-4ec3-f9f8e5fa42f8?t=1741171096613",
+     "fuente_cohorte": {
+      "apartado": "Anexo, apartado 1.a) (nacidos a partir del 1 de marzo de 2024), p. 2",
+      "documento": "Consejería de Salud del Principado de Asturias: Circular 04/2024, de 25 de abril de 2024 (vacunación frente al neumococo)",
+      "fuente": "https://www.astursalud.es/documents/35439/39198/Circular+4_24_ActualizacionProgramaVacunasNeumococo.pdf/2ffb9a7f-d04d-01e2-b373-5d5dde809965?t=1740666568967",
+      "verificado": "2026-11-24"
+     },
+     "fuente_pauta": {
+      "apartado": "Anexo, apartado 2.a) («serie primaria de 3 dosis y una dosis de refuerzo, que se administran a los 2, 4, 6 y 11 meses de edad»), p. 3",
+      "documento": "Consejería de Salud del Principado de Asturias, Dirección General de Salud Pública y Atención a la Salud Mental: Circular 6/2026, de 11 de septiembre de 2026, «Actualizaciones en el Programa de Vacunaciones para 2026»",
+      "fuente": "https://www.astursalud.es/documents/35439/39198/Circular+6_26_Actualiza_Vacunas_Gripe-Neumo-VPH-VRS.pdf/6b2da511-506e-9019-6802-391403240593?t=1789128730825",
+      "verificado": "2026-11-24"
+     },
+     "id": "neumococo-6m",
+     "nombre": "Neumococo (conjugada de 20 serotipos)",
+     "nota": "Prevenar 20, pauta de 4 dosis, para los nacidos desde el 01/03/2024.",
+     "siglas": "VNC20",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, columna «11 meses», «VNC»",
+     "condicion": {
+      "nacidos_desde": "2024-03-01"
+     },
+     "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Nuevo Calendario de vacunación infantil 2025» (PDF de 21/02/2025; el último que enlaza astursalud.es, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 11
+     },
+     "enfermedades": [
+      "enfermedad neumocócica"
+     ],
+     "financiada": true,
+     "fuente": "https://www.astursalud.es/documents/35439/39153/Calendario+Vacunaci%C3%B3n+infantil..pdf/108a2eed-927e-ea11-4ec3-f9f8e5fa42f8?t=1741171096613",
+     "fuente_cohorte": {
+      "apartado": "Anexo, apartado 1.a) (nacidos a partir del 1 de marzo de 2024), p. 2",
+      "documento": "Consejería de Salud del Principado de Asturias: Circular 04/2024, de 25 de abril de 2024 (vacunación frente al neumococo)",
+      "fuente": "https://www.astursalud.es/documents/35439/39198/Circular+4_24_ActualizacionProgramaVacunasNeumococo.pdf/2ffb9a7f-d04d-01e2-b373-5d5dde809965?t=1740666568967",
+      "verificado": "2026-11-24"
+     },
+     "fuente_pauta": {
+      "apartado": "Anexo, apartado 2.a) («serie primaria de 3 dosis y una dosis de refuerzo, que se administran a los 2, 4, 6 y 11 meses de edad»), p. 3",
+      "documento": "Consejería de Salud del Principado de Asturias, Dirección General de Salud Pública y Atención a la Salud Mental: Circular 6/2026, de 11 de septiembre de 2026, «Actualizaciones en el Programa de Vacunaciones para 2026»",
+      "fuente": "https://www.astursalud.es/documents/35439/39198/Circular+6_26_Actualiza_Vacunas_Gripe-Neumo-VPH-VRS.pdf/6b2da511-506e-9019-6802-391403240593?t=1789128730825",
+      "verificado": "2026-11-24"
+     },
+     "id": "neumococo-11m",
+     "nombre": "Neumococo (conjugada de 20 serotipos)",
+     "nota": "Prevenar 20, pauta de 4 dosis, para los nacidos desde el 01/03/2024.",
+     "siglas": "VNC20",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, franja «Rotavirus(3)» de los 2 a los 6 meses, y nota (3)",
+     "condicion": {
+      "nacidos_desde": "2025-01-01"
+     },
+     "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Nuevo Calendario de vacunación infantil 2025» (PDF de 21/02/2025; el último que enlaza astursalud.es, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 2
+     },
+     "enfermedades": [
+      "rotavirus"
+     ],
+     "financiada": true,
+     "fuente": "https://www.astursalud.es/documents/35439/39153/Calendario+Vacunaci%C3%B3n+infantil..pdf/108a2eed-927e-ea11-4ec3-f9f8e5fa42f8?t=1741171096613",
+     "fuente_pauta": {
+      "apartado": "Nota (2) («Pauta de 2 dosis o 3 dosis según vacuna a aplicar»)",
+      "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Calendario de vacunación 2025» (todas las edades)",
+      "fuente": "https://www.astursalud.es/documents/35439/38502/Calendario+Vacunaci%C3%B3n+toda+la+vida.pdf/c4368f5a-3a88-6788-d645-b4ad566fa2e7?t=1741171221484",
+      "verificado": "2026-11-24"
+     },
+     "fuente_vacuna": {
+      "apartado": "Fila «Vacuna frente a rotavirus» (RotaTeq)",
+      "documento": "Servicio de Salud del Principado de Asturias: listado de vacunas del «Calendario Vacunal 2025»",
+      "fuente": "https://www.astursalud.es/documents/35439/38502/listado+vacunas.pdf/584d5b3c-0355-1714-83e3-88b33f92c199?t=1741252187423",
+      "verificado": "2026-11-24"
+     },
+     "id": "rotavirus-2m",
+     "nombre": "Rotavirus (oral)",
+     "nota": "Oral, para los nacidos desde el 01/01/2025.",
+     "siglas": "RV",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, franja «Rotavirus(3)» de los 2 a los 6 meses, y nota (3)",
+     "condicion": {
+      "nacidos_desde": "2025-01-01"
+     },
+     "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Nuevo Calendario de vacunación infantil 2025» (PDF de 21/02/2025; el último que enlaza astursalud.es, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 4
+     },
+     "enfermedades": [
+      "rotavirus"
+     ],
+     "financiada": true,
+     "fuente": "https://www.astursalud.es/documents/35439/39153/Calendario+Vacunaci%C3%B3n+infantil..pdf/108a2eed-927e-ea11-4ec3-f9f8e5fa42f8?t=1741171096613",
+     "fuente_pauta": {
+      "apartado": "Nota (2) («Pauta de 2 dosis o 3 dosis según vacuna a aplicar»)",
+      "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Calendario de vacunación 2025» (todas las edades)",
+      "fuente": "https://www.astursalud.es/documents/35439/38502/Calendario+Vacunaci%C3%B3n+toda+la+vida.pdf/c4368f5a-3a88-6788-d645-b4ad566fa2e7?t=1741171221484",
+      "verificado": "2026-11-24"
+     },
+     "fuente_vacuna": {
+      "apartado": "Fila «Vacuna frente a rotavirus» (RotaTeq)",
+      "documento": "Servicio de Salud del Principado de Asturias: listado de vacunas del «Calendario Vacunal 2025»",
+      "fuente": "https://www.astursalud.es/documents/35439/38502/listado+vacunas.pdf/584d5b3c-0355-1714-83e3-88b33f92c199?t=1741252187423",
+      "verificado": "2026-11-24"
+     },
+     "id": "rotavirus-4m",
+     "nombre": "Rotavirus (oral)",
+     "nota": "Oral, para los nacidos desde el 01/01/2025.",
+     "siglas": "RV",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, franja «Rotavirus(3)» de los 2 a los 6 meses, y nota (3)",
+     "condicion": {
+      "nacidos_desde": "2025-01-01",
+      "solo_si": "vacuna de rotavirus de tres dosis"
+     },
+     "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Nuevo Calendario de vacunación infantil 2025» (PDF de 21/02/2025; el último que enlaza astursalud.es, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 6
+     },
+     "enfermedades": [
+      "rotavirus"
+     ],
+     "financiada": true,
+     "fuente": "https://www.astursalud.es/documents/35439/39153/Calendario+Vacunaci%C3%B3n+infantil..pdf/108a2eed-927e-ea11-4ec3-f9f8e5fa42f8?t=1741171096613",
+     "fuente_pauta": {
+      "apartado": "Nota (2) («Pauta de 2 dosis o 3 dosis según vacuna a aplicar»)",
+      "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Calendario de vacunación 2025» (todas las edades)",
+      "fuente": "https://www.astursalud.es/documents/35439/38502/Calendario+Vacunaci%C3%B3n+toda+la+vida.pdf/c4368f5a-3a88-6788-d645-b4ad566fa2e7?t=1741171221484",
+      "verificado": "2026-11-24"
+     },
+     "fuente_vacuna": {
+      "apartado": "Fila «Vacuna frente a rotavirus» (RotaTeq)",
+      "documento": "Servicio de Salud del Principado de Asturias: listado de vacunas del «Calendario Vacunal 2025»",
+      "fuente": "https://www.astursalud.es/documents/35439/38502/listado+vacunas.pdf/584d5b3c-0355-1714-83e3-88b33f92c199?t=1741252187423",
+      "verificado": "2026-11-24"
+     },
+     "id": "rotavirus-6m",
+     "nombre": "Rotavirus (oral)",
+     "nota": "Oral. Tercera dosis solo si la vacuna es de tres dosis.",
+     "siglas": "RV",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, columna «2 meses», «MenB»",
+     "condicion": {
+      "nacidos_desde": "2022-11-01"
+     },
+     "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Nuevo Calendario de vacunación infantil 2025» (PDF de 21/02/2025; el último que enlaza astursalud.es, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 2
+     },
+     "enfermedades": [
+      "enfermedad meningocócica B"
+     ],
+     "financiada": true,
+     "fuente": "https://www.astursalud.es/documents/35439/39153/Calendario+Vacunaci%C3%B3n+infantil..pdf/108a2eed-927e-ea11-4ec3-f9f8e5fa42f8?t=1741171096613",
+     "fuente_cohorte": {
+      "apartado": "Nota (1)",
+      "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Calendario de vacunación 2025» (todas las edades)",
+      "fuente": "https://www.astursalud.es/documents/35439/38502/Calendario+Vacunaci%C3%B3n+toda+la+vida.pdf/c4368f5a-3a88-6788-d645-b4ad566fa2e7?t=1741171221484",
+      "verificado": "2026-11-24"
+     },
+     "id": "menb-2m",
+     "nombre": "Meningococo B",
+     "nota": "Para los nacidos desde el 01/11/2022.",
+     "siglas": "MenB",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, columna «4 meses», «MenB»",
+     "condicion": {
+      "nacidos_desde": "2022-11-01"
+     },
+     "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Nuevo Calendario de vacunación infantil 2025» (PDF de 21/02/2025; el último que enlaza astursalud.es, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 4
+     },
+     "enfermedades": [
+      "enfermedad meningocócica B"
+     ],
+     "financiada": true,
+     "fuente": "https://www.astursalud.es/documents/35439/39153/Calendario+Vacunaci%C3%B3n+infantil..pdf/108a2eed-927e-ea11-4ec3-f9f8e5fa42f8?t=1741171096613",
+     "fuente_cohorte": {
+      "apartado": "Nota (1)",
+      "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Calendario de vacunación 2025» (todas las edades)",
+      "fuente": "https://www.astursalud.es/documents/35439/38502/Calendario+Vacunaci%C3%B3n+toda+la+vida.pdf/c4368f5a-3a88-6788-d645-b4ad566fa2e7?t=1741171221484",
+      "verificado": "2026-11-24"
+     },
+     "id": "menb-4m",
+     "nombre": "Meningococo B",
+     "nota": "Para los nacidos desde el 01/11/2022.",
+     "siglas": "MenB",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, columna «12 meses», «MenB»",
+     "condicion": {
+      "nacidos_desde": "2022-11-01"
+     },
+     "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Nuevo Calendario de vacunación infantil 2025» (PDF de 21/02/2025; el último que enlaza astursalud.es, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 12
+     },
+     "enfermedades": [
+      "enfermedad meningocócica B"
+     ],
+     "financiada": true,
+     "fuente": "https://www.astursalud.es/documents/35439/39153/Calendario+Vacunaci%C3%B3n+infantil..pdf/108a2eed-927e-ea11-4ec3-f9f8e5fa42f8?t=1741171096613",
+     "fuente_cohorte": {
+      "apartado": "Nota (1)",
+      "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Calendario de vacunación 2025» (todas las edades)",
+      "fuente": "https://www.astursalud.es/documents/35439/38502/Calendario+Vacunaci%C3%B3n+toda+la+vida.pdf/c4368f5a-3a88-6788-d645-b4ad566fa2e7?t=1741171221484",
+      "verificado": "2026-11-24"
+     },
+     "id": "menb-12m",
+     "nombre": "Meningococo B",
+     "nota": "Para los nacidos desde el 01/11/2022.",
+     "siglas": "MenB",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, columna «4 meses», «MenACWY»",
+     "condicion": {
+      "cumple_edad_desde": "2025-02-10"
+     },
+     "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Nuevo Calendario de vacunación infantil 2025» (PDF de 21/02/2025; el último que enlaza astursalud.es, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 4
+     },
+     "enfermedades": [
+      "enfermedad meningocócica A, C, W e Y"
+     ],
+     "financiada": true,
+     "fuente": "https://www.astursalud.es/documents/35439/39153/Calendario+Vacunaci%C3%B3n+infantil..pdf/108a2eed-927e-ea11-4ec3-f9f8e5fa42f8?t=1741171096613",
+     "fuente_transicion": {
+      "apartado": "P. 1 («Estas actualizaciones entrarán en vigor el 10 de febrero de 2025») y anexo, apartado 1.A, p. 2",
+      "documento": "Consejería de Salud del Principado de Asturias: Circular 01/2025, de 7 de febrero de 2025, «Actualizaciones en el Programa de Vacunaciones de Asturias para 2025»",
+      "fuente": "https://www.astursalud.es/documents/35439/39198/circular+1_2025+vacunasmm.pdf/aa357179-ae8e-87b0-8fd0-05130af95106?t=1740666532020",
+      "verificado": "2026-11-24"
+     },
+     "id": "menacwy-4m",
+     "nombre": "Meningococo ACWY",
+     "nota": "Desde el 10/02/2025 sustituye a la del meningococo C. Si tu bebé cumplió la edad antes, mira la cartilla.",
+     "siglas": "MenACWY",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, columna «12 meses», «MenACWY»",
+     "condicion": {
+      "cumple_edad_desde": "2025-02-10"
+     },
+     "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Nuevo Calendario de vacunación infantil 2025» (PDF de 21/02/2025; el último que enlaza astursalud.es, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 12
+     },
+     "enfermedades": [
+      "enfermedad meningocócica A, C, W e Y"
+     ],
+     "financiada": true,
+     "fuente": "https://www.astursalud.es/documents/35439/39153/Calendario+Vacunaci%C3%B3n+infantil..pdf/108a2eed-927e-ea11-4ec3-f9f8e5fa42f8?t=1741171096613",
+     "fuente_transicion": {
+      "apartado": "P. 1 («Estas actualizaciones entrarán en vigor el 10 de febrero de 2025») y anexo, apartado 1.A, p. 2",
+      "documento": "Consejería de Salud del Principado de Asturias: Circular 01/2025, de 7 de febrero de 2025, «Actualizaciones en el Programa de Vacunaciones de Asturias para 2025»",
+      "fuente": "https://www.astursalud.es/documents/35439/39198/circular+1_2025+vacunasmm.pdf/aa357179-ae8e-87b0-8fd0-05130af95106?t=1740666532020",
+      "verificado": "2026-11-24"
+     },
+     "id": "menacwy-12m",
+     "nombre": "Meningococo ACWY",
+     "nota": "Desde el 10/02/2025 sustituye a la del meningococo C. Si tu bebé cumplió la edad antes, mira la cartilla.",
+     "siglas": "MenACWY",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, columna «12 meses», «SRP»",
+     "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Nuevo Calendario de vacunación infantil 2025» (PDF de 21/02/2025; el último que enlaza astursalud.es, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 12
+     },
+     "enfermedades": [
+      "sarampión",
+      "rubeola",
+      "parotiditis"
+     ],
+     "financiada": true,
+     "fuente": "https://www.astursalud.es/documents/35439/39153/Calendario+Vacunaci%C3%B3n+infantil..pdf/108a2eed-927e-ea11-4ec3-f9f8e5fa42f8?t=1741171096613",
+     "id": "triple-virica-12m",
+     "nombre": "Triple vírica (sarampión, rubeola y parotiditis)",
+     "nota": "Primera dosis.",
+     "siglas": "TV",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, columna «15 meses», «Var»",
+     "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Nuevo Calendario de vacunación infantil 2025» (PDF de 21/02/2025; el último que enlaza astursalud.es, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 15
+     },
+     "enfermedades": [
+      "varicela"
+     ],
+     "financiada": true,
+     "fuente": "https://www.astursalud.es/documents/35439/39153/Calendario+Vacunaci%C3%B3n+infantil..pdf/108a2eed-927e-ea11-4ec3-f9f8e5fa42f8?t=1741171096613",
+     "id": "varicela-15m",
+     "nombre": "Varicela",
+     "nota": "Primera dosis.",
+     "siglas": "VVZ",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, columna «3 años», «SRP»",
+     "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Nuevo Calendario de vacunación infantil 2025» (PDF de 21/02/2025; el último que enlaza astursalud.es, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 36
+     },
+     "enfermedades": [
+      "sarampión",
+      "rubeola",
+      "parotiditis"
+     ],
+     "financiada": true,
+     "fuente": "https://www.astursalud.es/documents/35439/39153/Calendario+Vacunaci%C3%B3n+infantil..pdf/108a2eed-927e-ea11-4ec3-f9f8e5fa42f8?t=1741171096613",
+     "id": "triple-virica-3a",
+     "nombre": "Triple vírica (sarampión, rubeola y parotiditis)",
+     "nota": "Segunda dosis.",
+     "siglas": "TV",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, columna «3 años», «Var»",
+     "documento": "Consejería de Salud y Servicio de Salud del Principado de Asturias: «Nuevo Calendario de vacunación infantil 2025» (PDF de 21/02/2025; el último que enlaza astursalud.es, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 36
+     },
+     "enfermedades": [
+      "varicela"
+     ],
+     "financiada": true,
+     "fuente": "https://www.astursalud.es/documents/35439/39153/Calendario+Vacunaci%C3%B3n+infantil..pdf/108a2eed-927e-ea11-4ec3-f9f8e5fa42f8?t=1741171096613",
+     "id": "varicela-3a",
+     "nombre": "Varicela",
+     "nota": "Segunda dosis.",
+     "siglas": "VVZ",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Anexo, apartado 1 «Vacunación sistemática frente a gripe en menores», p. 2",
+     "campana": "gripe",
+     "documento": "Consejería de Salud del Principado de Asturias, Dirección General de Salud Pública y Atención a la Salud Mental: Circular 6/2026, de 11 de septiembre de 2026, «Actualizaciones en el Programa de Vacunaciones para 2026»",
+     "edad_desde": {
+      "meses": 6
+     },
+     "edad_hasta": {
+      "meses": 71
+     },
+     "enfermedades": [
+      "gripe"
+     ],
+     "financiada": true,
+     "fuente": "https://www.astursalud.es/documents/35439/39198/Circular+6_26_Actualiza_Vacunas_Gripe-Neumo-VPH-VRS.pdf/6b2da511-506e-9019-6802-391403240593?t=1789128730825",
+     "id": "gripe",
+     "nombre": "Gripe",
+     "nota": "Una dosis cada temporada. Desde la 2026-2027, de los 6 meses a los 13 años: inyectable hasta los 23 meses e intranasal desde los 2 años.",
+     "siglas": "Gripe",
+     "tipo": "campaña",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Anexo, «Indicaciones» y «Población diana», p. 2",
+     "campana": "vrs",
+     "documento": "Consejería de Salud del Principado de Asturias: Circular 5/2025, de 30 de septiembre de 2025 (inmunización frente al VRS, temporada 2025-2026)",
+     "enfermedades": [
+      "bronquiolitis por virus respiratorio sincitial"
+     ],
+     "financiada": true,
+     "fuente": "https://www.astursalud.es/documents/35439/37968/Circular+05_Actualizacio%CC%81nProgramaVacunas_nirsevimab.pdf/5fca9f5a-0f62-1d2f-4a00-f57cebb41623?t=1759303768077",
+     "id": "vrs",
+     "nombre": "Virus respiratorio sincitial (anticuerpo monoclonal nirsevimab)",
+     "nota": "No es una vacuna sino un anticuerpo monoclonal. Astursalud aún no ha publicado la campaña infantil 2026-2027: los datos son los de la 2025-2026. Pregunta en la maternidad o en tu centro de salud.",
+     "siglas": "AcVRS",
+     "tipo": "campaña",
+     "verificado": "2026-11-24"
+    }
+   ],
+   "vacunas_aep": [
+    {
+     "apartado": "Tablas del calendario AEP 2026 → Inmunización sistemática, nota (11) «Vacuna frente a la hepatitis A»",
+     "documento": "Comité Asesor de Vacunas e Inmunizaciones de la AEP (CAV-AEP): Calendario de Vacunaciones e Inmunizaciones AEP 2026 (publicado el 01/01/2026)",
+     "edad_desde": {
+      "meses": 12
+     },
+     "edad_hasta": {
+      "meses": 15
+     },
+     "enfermedades": [
+      "hepatitis A"
+     ],
+     "financiada": false,
+     "fuente": "https://vacunasaep.org/profesionales/calendario-de-vacunaciones-e-inmunizaciones-aep-2026",
+     "id": "aep-hepatitis-a-12-15m",
+     "nombre": "Hepatitis A",
+     "nota": "Una sola dosis entre los 12 y los 15 meses (novedad del calendario AEP 2026). En Asturias no está en el calendario sistemático.",
+     "relacion": "no_incluida",
+     "siglas": "HA",
+     "tipo": "rango",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tablas del calendario AEP 2026 → Inmunización sistemática, notas (12) «Vacuna frente al sarampión, la rubeola y la parotiditis» y (13) «Vacuna frente a la varicela»",
+     "documento": "Comité Asesor de Vacunas e Inmunizaciones de la AEP (CAV-AEP): Calendario de Vacunaciones e Inmunizaciones AEP 2026 (publicado el 01/01/2026)",
+     "edad": {
+      "meses": 24
+     },
+     "enfermedades": [
+      "sarampión",
+      "rubeola",
+      "parotiditis",
+      "varicela"
+     ],
+     "financiada": true,
+     "fuente": "https://vacunasaep.org/profesionales/calendario-de-vacunaciones-e-inmunizaciones-aep-2026",
+     "id": "aep-srp-varicela-24m",
+     "nombre": "Segunda dosis de triple vírica y varicela (puede ser tetravírica)",
+     "nota": "La AEP recomienda la segunda dosis a los 24 meses. En Asturias se pone a los 3 años.",
+     "relacion": "edad_distinta",
+     "siglas": "SRP + Var / SRPV",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    }
+   ]
   },
   "canarias": {
    "autoridad": "la Consejería",
@@ -9669,8 +10439,709 @@
    ]
   },
   "ceuta": {
-   "estado": "proximamente",
-   "nombre": "Ceuta"
+   "autoridad": "la Consejería",
+   "aviso_revisiones": "En Ceuta el INGESA solo publica el número mínimo de revisiones del niño sano por tramo de edad; las fechas te las da tu centro de salud.",
+   "boletin": "BOE",
+   "campanas": [
+    {
+     "apartado": "«El viernes 30 de octubre comienza la campaña de vacunación frente a la Gripe y COVID-19»",
+     "campana": "gripe",
+     "documento": "Ciudad Autónoma de Ceuta, portada de ceuta.es: «Campañas de vacunación frente a la Gripe y COVID-19» (consultada el 24/11/2026)",
+     "fin": null,
+     "fuente": "https://www.ceuta.es/ceuta/",
+     "fuente_lugar": {
+      "apartado": "Primeros párrafos y «Centros vacunadores»",
+      "documento": "Gobierno de Ceuta: nota «La Consejería de Sanidad adquiere más de 20.000 dosis para la campaña de vacunación frente a la gripe y el covid» (30/10/2026)",
+      "fuente": "https://www.ceuta.es/gobiernodeceuta/index.php/noticia/10-sanidad-y-consumo/14081-la-consejeria-de-sanidad-adquiere-mas-de-20-000-dosis-para-la-campana-de-vacunacion-frente-a-la-gripe-y-el-covid",
+      "verificado": "2026-11-24"
+     },
+     "fuente_poblacion": {
+      "apartado": "«Niños y niñas», gripe, «De 6 a 59 meses»",
+      "documento": "Consejería de Sanidad y Servicios Sociales de Ceuta: folleto «Campaña 2026-2027. Gripe y COVID-19»",
+      "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/imagenes/campanias/VacunacionCeuta2026.jpg",
+      "verificado": "2026-11-24"
+     },
+     "id": "gripe-2026-2027",
+     "inicio": "2026-10-30",
+     "nota": "En los centros de salud del INGESA (El Recinto, Otero y Tarajal), en el punto de vacunación del Hospital Militar o, con seguro privado, en las consultas autorizadas. De 24 a 59 meses, vacuna intranasal. Sin fecha de fin publicada.",
+     "poblacion": "Niños y niñas de 6 a 59 meses.",
+     "regla": {
+      "edad_maxima": {
+       "meses": 59
+      },
+      "edad_minima": {
+       "meses": 6
+      }
+     },
+     "temporada": "2026-2027",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "«ha dado comienzo este martes, 1 de octubre» y «todos los nacidos entre el 1 de abril de 2024 y 31 de marzo de 2025»",
+     "campana": "vrs",
+     "documento": "Gobierno de Ceuta: nota «Sanidad coordina la nueva campaña de vacunación infantil frente al VRS» (01/10/2024)",
+     "fin": "2025-03-31",
+     "fuente": "https://www.ceuta.es/gobiernodeceuta/index.php/noticia/10-sanidad-y-consumo/13546-sanidad-coordina-la-nueva-campana-de-vacunacion-infantil-frente-al-vrs",
+     "id": "vrs-2024-2025",
+     "inicio": "2024-10-01",
+     "nota": "Campaña terminada. Una dosis de nirsevimab; si se le puso, figura en la cartilla. Ceuta aún no ha publicado las fechas de la campaña 2026-2027: pregunta en tu centro de salud.",
+     "poblacion": "Nacidos entre el 01/04/2024 y el 31/03/2025.",
+     "regla": {
+      "nacidos_desde": "2024-04-01",
+      "nacidos_hasta": "2025-03-31"
+     },
+     "temporada": "2024-2025",
+     "verificado": "2026-11-24"
+    }
+   ],
+   "cribados": [
+    {
+     "apartado": "Apartado «¿Cómo se hace la prueba del talón?» («Se realiza entre las 24 y 72 horas de vida»)",
+     "documento": "Ministerio de Sanidad: «Programa de cribado neonatal de enfermedades congénitas en prueba de talón. Información general» (última actualización 29/10/2026; consultada el 17/11/2026)",
+     "edad_desde": {
+      "horas": 24
+     },
+     "edad_hasta": {
+      "horas": 72
+     },
+     "fuente": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoNeonatal/enfermedadesEndocrinoMetabolicas/infoGeneral.htm",
+     "id": "cribado-talon",
+     "nombre": "Prueba del talón (cribado neonatal de enfermedades congénitas)",
+     "nota": "Unas gotas de sangre del talón entre las 24 y las 72 horas de vida. A veces hace falta una segunda muestra (por ejemplo, en prematuros).",
+     "tipo": "rango",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Apartado «¿Cuándo se realiza la prueba de cribado de hipoacusia?» («debe realizarse antes del primer mes de vida. Normalmente, se realiza a las 24-48 horas de vida si ha nacido en una maternidad (antes del alta)»)",
+     "documento": "Ministerio de Sanidad: «Programa de cribado neonatal de hipoacusia. Información general» (última actualización 29/10/2026; consultada el 16/11/2026)",
+     "edad_desde": {
+      "horas": 24
+     },
+     "edad_hasta": {
+      "horas": 48
+     },
+     "fuente": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoNeonatal/hipoacusia/infoGeneral.htm",
+     "id": "cribado-audicion",
+     "nombre": "Prueba de audición (cribado de hipoacusia)",
+     "nota": "En la maternidad, antes del alta, y siempre antes del primer mes. Si se va de alta sin hacerla, la pide el pediatra.",
+     "tipo": "rango",
+     "verificado": "2026-11-24"
+    }
+   ],
+   "de_autoridad": "de la Consejería",
+   "embarazo": [],
+   "embarazo_aviso": "",
+   "embarazo_campanas": [],
+   "embarazo_sustituye": [],
+   "escolarizacion": {
+    "admision": [
+     {
+      "apartado": "Instrucción decimotercera, punto 5 («del 10 de abril al 28 de abril de 2026, ambos inclusive»), p. 9783; instrucción decimoséptima (residencia en Ceuta y Melilla), p. 9785; anexo V, calendario de actuaciones, págs. 9795-9796",
+      "curso": "2026-2027",
+      "documento": "Resolución de 15 de enero de 2026, de la Secretaría de Estado de Educación, por la que se regula el proceso de admisión de alumnos y alumnas en centros docentes públicos y privados concertados que imparten el segundo ciclo de educación infantil, educación primaria, educación secundaria obligatoria y bachillerato en las ciudades de Ceuta y Melilla, para el curso 2026-2027. BOE n.º 19, de 21/01/2026 (BOE-A-2026-1380)",
+      "fuente": "https://www.boe.es/boe/dias/2026/01/21/pdfs/BOE-A-2026-1380.pdf",
+      "fuente_niveles": {
+       "apartado": "«Destinatarios»: «Que se incorporan por primera vez al sistema educativo (nacidos en 2023)»; «Plazo de presentación de solicitudes: Desde el 10 de abril de 2026 hasta el 28 de abril de 2026»; «Presentación de la solicitud»",
+       "documento": "Ministerio de Educación, Formación Profesional y Deportes, sede: «Admisión de alumnos/as en los centros públicos y privados concertados de la ciudad de Ceuta (Curso 2026-2027)» (consultada el 24/11/2026)",
+       "fuente": "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/general/99/998498/ficha/998498-2026.html",
+       "verificado": "2026-11-24"
+      },
+      "id": "admision-segundo-ciclo-2026-2027",
+      "niveles": {
+       "2023": "1.º del segundo ciclo de Educación Infantil (3 años)"
+      },
+      "nota": "Colegios públicos y concertados de Ceuta. Solicitud preferentemente por internet (Secretaría Virtual Fenicia del Ministerio de Educación), en papel en el centro pedido en primer lugar o, con cita previa, en la Dirección Provincial. Hay que residir en Ceuta. Matrícula de Infantil y Primaria del 12 al 26 de junio de 2026 según la resolución (el Ministerio cambió después las fechas de los listados).",
+      "solicitudes_desde": "2026-04-10",
+      "solicitudes_hasta": "2026-04-28",
+      "verificado": "2026-11-24"
+     }
+    ],
+    "etapas": [
+     {
+      "apartado": "Artículos 12.3 y 14.1",
+      "documento": "Ley Orgánica 2/2006, de 3 de mayo, de Educación (BOE, texto consolidado)",
+      "edad_desde": {
+       "dias": 0
+      },
+      "edad_hasta": {
+       "meses": 36
+      },
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+      "id": "infantil-primer-ciclo",
+      "nombre": "Escuela infantil (primer ciclo de Educación Infantil)",
+      "nota": "Hasta los 3 años. Toda la Educación Infantil es voluntaria.",
+      "tipo": "rango",
+      "verificado": "2026-11-24"
+     },
+     {
+      "apartado": "Artículos 12.3 y 14.1",
+      "documento": "Ley Orgánica 2/2006, de 3 de mayo, de Educación (BOE, texto consolidado)",
+      "edad_desde": {
+       "meses": 36
+      },
+      "edad_hasta": {
+       "meses": 72
+      },
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+      "id": "infantil-segundo-ciclo",
+      "nombre": "Cole: segundo ciclo de Educación Infantil",
+      "nota": "De los 3 a los 6 años. Toda la Educación Infantil es voluntaria.",
+      "tipo": "rango",
+      "verificado": "2026-11-24"
+     }
+    ]
+   },
+   "estado": "verificada",
+   "nombre": "Ceuta",
+   "revisiones": [
+    {
+     "apartado": "Servicio 102 «Revisiones del niño sano de 0-23 meses», normas técnicas: «A todo niño menor de 2 años, se le habrá realizado al menos, una vez durante su primer mes de vida; 3 veces en los once meses siguientes y 2 veces entre los 13 y 23 meses (ambos inclusive)» (p. 65 impresa) y N.T. 102.5-102.6 (p. 66 impresa)",
+     "documento": "Instituto Nacional de la Salud (INSALUD, hoy INGESA): «Cartera de servicios de Atención Primaria. Definiciones, criterios de acreditación, indicadores de cobertura y normas técnicas», 4.ª edición, 2001 (PDF alojado en la web del INGESA)",
+     "edad_desde": {
+      "dias": 0
+     },
+     "edad_hasta": {
+      "meses": 1
+     },
+     "fuente": "https://ingesa.sanidad.gob.es/dam/jcr:cb5840ba-a348-4939-9a88-1f947b272b67/carteraAtenc.pdf",
+     "fuente_programa": {
+      "apartado": "«Consulta Niños»: «Revisiones de 0 a 23 meses» y «Revisiones de 2 a 5 años»",
+      "documento": "INGESA, Área Sanitaria de Ceuta: «Atención Primaria. Cartera de Servicios» (consultada el 24/11/2026)",
+      "fuente": "https://ingesa.sanidad.gob.es/ceuta/Ciudadano/Atenci-n-Primaria/Cartera-de-Servicios.html",
+      "verificado": "2026-11-24"
+     },
+     "id": "revision-primer-mes",
+     "nombre": "Revisión del niño sano en el primer mes",
+     "nota": "Al menos una revisión durante el primer mes de vida. Es el mínimo que fija la cartera de servicios; las fechas te las da tu centro de salud.",
+     "tipo": "rango",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Servicio 102 «Revisiones del niño sano de 0-23 meses», normas técnicas: «A todo niño menor de 2 años, se le habrá realizado al menos, una vez durante su primer mes de vida; 3 veces en los once meses siguientes y 2 veces entre los 13 y 23 meses (ambos inclusive)» (p. 65 impresa) y N.T. 102.5-102.6 (p. 66 impresa)",
+     "documento": "Instituto Nacional de la Salud (INSALUD, hoy INGESA): «Cartera de servicios de Atención Primaria. Definiciones, criterios de acreditación, indicadores de cobertura y normas técnicas», 4.ª edición, 2001 (PDF alojado en la web del INGESA)",
+     "edad_desde": {
+      "meses": 2
+     },
+     "edad_hasta": {
+      "meses": 11
+     },
+     "fuente": "https://ingesa.sanidad.gob.es/dam/jcr:cb5840ba-a348-4939-9a88-1f947b272b67/carteraAtenc.pdf",
+     "fuente_programa": {
+      "apartado": "«Consulta Niños»: «Revisiones de 0 a 23 meses» y «Revisiones de 2 a 5 años»",
+      "documento": "INGESA, Área Sanitaria de Ceuta: «Atención Primaria. Cartera de Servicios» (consultada el 24/11/2026)",
+      "fuente": "https://ingesa.sanidad.gob.es/ceuta/Ciudadano/Atenci-n-Primaria/Cartera-de-Servicios.html",
+      "verificado": "2026-11-24"
+     },
+     "id": "revisiones-2-11m",
+     "nombre": "Revisiones del niño sano de los 2 a los 11 meses",
+     "nota": "Al menos tres revisiones entre los 2 y los 11 meses. Es el mínimo que fija la cartera de servicios; las fechas te las da tu centro de salud.",
+     "tipo": "rango",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Servicio 102 «Revisiones del niño sano de 0-23 meses», normas técnicas: «A todo niño menor de 2 años, se le habrá realizado al menos, una vez durante su primer mes de vida; 3 veces en los once meses siguientes y 2 veces entre los 13 y 23 meses (ambos inclusive)» (p. 65 impresa) y N.T. 102.5-102.6 (p. 66 impresa)",
+     "documento": "Instituto Nacional de la Salud (INSALUD, hoy INGESA): «Cartera de servicios de Atención Primaria. Definiciones, criterios de acreditación, indicadores de cobertura y normas técnicas», 4.ª edición, 2001 (PDF alojado en la web del INGESA)",
+     "edad_desde": {
+      "meses": 13
+     },
+     "edad_hasta": {
+      "meses": 23
+     },
+     "fuente": "https://ingesa.sanidad.gob.es/dam/jcr:cb5840ba-a348-4939-9a88-1f947b272b67/carteraAtenc.pdf",
+     "fuente_programa": {
+      "apartado": "«Consulta Niños»: «Revisiones de 0 a 23 meses» y «Revisiones de 2 a 5 años»",
+      "documento": "INGESA, Área Sanitaria de Ceuta: «Atención Primaria. Cartera de Servicios» (consultada el 24/11/2026)",
+      "fuente": "https://ingesa.sanidad.gob.es/ceuta/Ciudadano/Atenci-n-Primaria/Cartera-de-Servicios.html",
+      "verificado": "2026-11-24"
+     },
+     "id": "revisiones-13-23m",
+     "nombre": "Revisiones del niño sano de los 13 a los 23 meses",
+     "nota": "Al menos dos revisiones entre los 13 y los 23 meses. Es el mínimo que fija la cartera de servicios; las fechas te las da tu centro de salud.",
+     "tipo": "rango",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Servicio 103 «Revisiones del niño sano de 2-5 años», normas técnicas: «A todo niño entre 2 y 5 años de vida (ambos inclusive) se le habrá realizado al menos dos veces y con un intervalo máximo de dos años» (p. 68 impresa)",
+     "documento": "Instituto Nacional de la Salud (INSALUD, hoy INGESA): «Cartera de servicios de Atención Primaria. Definiciones, criterios de acreditación, indicadores de cobertura y normas técnicas», 4.ª edición, 2001 (PDF alojado en la web del INGESA)",
+     "edad_desde": {
+      "meses": 24
+     },
+     "edad_hasta": {
+      "meses": 71
+     },
+     "fuente": "https://ingesa.sanidad.gob.es/dam/jcr:cb5840ba-a348-4939-9a88-1f947b272b67/carteraAtenc.pdf",
+     "fuente_programa": {
+      "apartado": "«Consulta Niños»: «Revisiones de 0 a 23 meses» y «Revisiones de 2 a 5 años»",
+      "documento": "INGESA, Área Sanitaria de Ceuta: «Atención Primaria. Cartera de Servicios» (consultada el 24/11/2026)",
+      "fuente": "https://ingesa.sanidad.gob.es/ceuta/Ciudadano/Atenci-n-Primaria/Cartera-de-Servicios.html",
+      "verificado": "2026-11-24"
+     },
+     "id": "revisiones-2-5a",
+     "nombre": "Revisiones del niño sano de los 2 a los 5 años",
+     "nota": "Al menos dos revisiones entre los 2 y los 5 años, con un máximo de dos años entre una y otra. Es el mínimo que fija la cartera de servicios; las fechas te las da tu centro de salud.",
+     "tipo": "rango",
+     "verificado": "2026-11-24"
+    }
+   ],
+   "tramites": [],
+   "vacunas": [
+    {
+     "apartado": "Tabla, filas «Poliomielitis», «Difteria-Tétanos-tosferina», «Haemophilus Influenzae B» y «Hepatitis B», p. 1; nota (1), p. 2",
+     "documento": "Ciudad Autónoma de Ceuta, Consejería de Sanidad y Servicios Sociales: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025» (PDF de 12/02/2026; es el que publica la Ciudad, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 2
+     },
+     "enfermedades": [
+      "hepatitis B",
+      "difteria",
+      "tétanos",
+      "tosferina",
+      "poliomielitis",
+      "Haemophilus influenzae tipo b"
+     ],
+     "financiada": true,
+     "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/documentos/programas/CALENDARIO_VACUNAL_2025_DEFINITIVO.pdf",
+     "id": "hexavalente-2m",
+     "nombre": "Hexavalente (difteria, tétanos, tosferina, polio, Haemophilus influenzae tipo b y hepatitis B)",
+     "nota": "",
+     "siglas": "DTPa-VPI-Hib-HB",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, filas «Poliomielitis», «Difteria-Tétanos-tosferina», «Haemophilus Influenzae B» y «Hepatitis B», p. 1; nota (1), p. 2",
+     "documento": "Ciudad Autónoma de Ceuta, Consejería de Sanidad y Servicios Sociales: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025» (PDF de 12/02/2026; es el que publica la Ciudad, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 4
+     },
+     "enfermedades": [
+      "hepatitis B",
+      "difteria",
+      "tétanos",
+      "tosferina",
+      "poliomielitis",
+      "Haemophilus influenzae tipo b"
+     ],
+     "financiada": true,
+     "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/documentos/programas/CALENDARIO_VACUNAL_2025_DEFINITIVO.pdf",
+     "id": "hexavalente-4m",
+     "nombre": "Hexavalente (difteria, tétanos, tosferina, polio, Haemophilus influenzae tipo b y hepatitis B)",
+     "nota": "",
+     "siglas": "DTPa-VPI-Hib-HB",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, filas «Poliomielitis», «Difteria-Tétanos-tosferina», «Haemophilus Influenzae B» y «Hepatitis B», p. 1; nota (1), p. 2",
+     "documento": "Ciudad Autónoma de Ceuta, Consejería de Sanidad y Servicios Sociales: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025» (PDF de 12/02/2026; es el que publica la Ciudad, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 11
+     },
+     "enfermedades": [
+      "hepatitis B",
+      "difteria",
+      "tétanos",
+      "tosferina",
+      "poliomielitis",
+      "Haemophilus influenzae tipo b"
+     ],
+     "financiada": true,
+     "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/documentos/programas/CALENDARIO_VACUNAL_2025_DEFINITIVO.pdf",
+     "id": "hexavalente-11m",
+     "nombre": "Hexavalente (difteria, tétanos, tosferina, polio, Haemophilus influenzae tipo b y hepatitis B)",
+     "nota": "Refuerzo.",
+     "siglas": "DTPa-VPI-Hib-HB",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, fila «Enfermedad Neumocócica», p. 1; nota (9), p. 3",
+     "documento": "Ciudad Autónoma de Ceuta, Consejería de Sanidad y Servicios Sociales: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025» (PDF de 12/02/2026; es el que publica la Ciudad, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 2
+     },
+     "enfermedades": [
+      "enfermedad neumocócica"
+     ],
+     "financiada": true,
+     "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/documentos/programas/CALENDARIO_VACUNAL_2025_DEFINITIVO.pdf",
+     "id": "neumococo-2m",
+     "nombre": "Neumococo (conjugada de 20 serotipos)",
+     "nota": "Pauta de 4 dosis. Si nació antes del 01/01/2025, la pauta depende de las dosis que llevara: mira la cartilla.",
+     "siglas": "VNC20",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, fila «Enfermedad Neumocócica», p. 1; nota (9), p. 3",
+     "documento": "Ciudad Autónoma de Ceuta, Consejería de Sanidad y Servicios Sociales: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025» (PDF de 12/02/2026; es el que publica la Ciudad, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 4
+     },
+     "enfermedades": [
+      "enfermedad neumocócica"
+     ],
+     "financiada": true,
+     "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/documentos/programas/CALENDARIO_VACUNAL_2025_DEFINITIVO.pdf",
+     "id": "neumococo-4m",
+     "nombre": "Neumococo (conjugada de 20 serotipos)",
+     "nota": "Pauta de 4 dosis. Si nació antes del 01/01/2025, la pauta depende de las dosis que llevara: mira la cartilla.",
+     "siglas": "VNC20",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, fila «Enfermedad Neumocócica», p. 1; nota (9), p. 3",
+     "condicion": {
+      "nacidos_desde": "2025-01-01"
+     },
+     "documento": "Ciudad Autónoma de Ceuta, Consejería de Sanidad y Servicios Sociales: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025» (PDF de 12/02/2026; es el que publica la Ciudad, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 6
+     },
+     "enfermedades": [
+      "enfermedad neumocócica"
+     ],
+     "financiada": true,
+     "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/documentos/programas/CALENDARIO_VACUNAL_2025_DEFINITIVO.pdf",
+     "id": "neumococo-6m",
+     "nombre": "Neumococo (conjugada de 20 serotipos)",
+     "nota": "Pauta de 4 dosis. Si nació antes del 01/01/2025, la pauta depende de las dosis que llevara: mira la cartilla.",
+     "siglas": "VNC20",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, fila «Enfermedad Neumocócica», p. 1; nota (9), p. 3",
+     "documento": "Ciudad Autónoma de Ceuta, Consejería de Sanidad y Servicios Sociales: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025» (PDF de 12/02/2026; es el que publica la Ciudad, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 11
+     },
+     "enfermedades": [
+      "enfermedad neumocócica"
+     ],
+     "financiada": true,
+     "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/documentos/programas/CALENDARIO_VACUNAL_2025_DEFINITIVO.pdf",
+     "id": "neumococo-11m",
+     "nombre": "Neumococo (conjugada de 20 serotipos)",
+     "nota": "Pauta de 4 dosis. Si nació antes del 01/01/2025, la pauta depende de las dosis que llevara: mira la cartilla.",
+     "siglas": "VNC20",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, fila «Rotavirus», p. 1; nota (12), p. 3",
+     "condicion": {
+      "nacidos_desde": "2025-01-01"
+     },
+     "documento": "Ciudad Autónoma de Ceuta, Consejería de Sanidad y Servicios Sociales: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025» (PDF de 12/02/2026; es el que publica la Ciudad, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 2
+     },
+     "enfermedades": [
+      "rotavirus"
+     ],
+     "financiada": true,
+     "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/documentos/programas/CALENDARIO_VACUNAL_2025_DEFINITIVO.pdf",
+     "id": "rotavirus-2m",
+     "nombre": "Rotavirus (oral)",
+     "nota": "Oral, 2 dosis (RV1), para los nacidos desde el 01/01/2025.",
+     "siglas": "RV",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, fila «Rotavirus», p. 1; nota (12), p. 3",
+     "condicion": {
+      "nacidos_desde": "2025-01-01"
+     },
+     "documento": "Ciudad Autónoma de Ceuta, Consejería de Sanidad y Servicios Sociales: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025» (PDF de 12/02/2026; es el que publica la Ciudad, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 4
+     },
+     "enfermedades": [
+      "rotavirus"
+     ],
+     "financiada": true,
+     "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/documentos/programas/CALENDARIO_VACUNAL_2025_DEFINITIVO.pdf",
+     "id": "rotavirus-4m",
+     "nombre": "Rotavirus (oral)",
+     "nota": "Oral, 2 dosis (RV1), para los nacidos desde el 01/01/2025.",
+     "siglas": "RV",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, fila «Enfermedad meningocócica», p. 1; nota (6), p. 2",
+     "documento": "Ciudad Autónoma de Ceuta, Consejería de Sanidad y Servicios Sociales: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025» (PDF de 12/02/2026; es el que publica la Ciudad, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 2
+     },
+     "enfermedades": [
+      "enfermedad meningocócica B"
+     ],
+     "financiada": true,
+     "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/documentos/programas/CALENDARIO_VACUNAL_2025_DEFINITIVO.pdf",
+     "id": "menb-2m",
+     "nombre": "Meningococo B",
+     "nota": "",
+     "siglas": "MenB",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, fila «Enfermedad meningocócica», p. 1; nota (6), p. 2",
+     "documento": "Ciudad Autónoma de Ceuta, Consejería de Sanidad y Servicios Sociales: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025» (PDF de 12/02/2026; es el que publica la Ciudad, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 4
+     },
+     "enfermedades": [
+      "enfermedad meningocócica B"
+     ],
+     "financiada": true,
+     "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/documentos/programas/CALENDARIO_VACUNAL_2025_DEFINITIVO.pdf",
+     "id": "menb-4m",
+     "nombre": "Meningococo B",
+     "nota": "",
+     "siglas": "MenB",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, fila «Enfermedad meningocócica», p. 1; nota (6), p. 2",
+     "documento": "Ciudad Autónoma de Ceuta, Consejería de Sanidad y Servicios Sociales: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025» (PDF de 12/02/2026; es el que publica la Ciudad, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 12
+     },
+     "enfermedades": [
+      "enfermedad meningocócica B"
+     ],
+     "financiada": true,
+     "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/documentos/programas/CALENDARIO_VACUNAL_2025_DEFINITIVO.pdf",
+     "id": "menb-12m",
+     "nombre": "Meningococo B",
+     "nota": "",
+     "siglas": "MenB",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, fila «Enfermedad meningocócica», p. 1; nota (6), p. 2",
+     "condicion": {
+      "cumple_edad_desde": "2025-01-15"
+     },
+     "documento": "Ciudad Autónoma de Ceuta, Consejería de Sanidad y Servicios Sociales: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025» (PDF de 12/02/2026; es el que publica la Ciudad, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 4
+     },
+     "enfermedades": [
+      "enfermedad meningocócica A, C, W e Y"
+     ],
+     "financiada": true,
+     "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/documentos/programas/CALENDARIO_VACUNAL_2025_DEFINITIVO.pdf",
+     "id": "menacwy-4m",
+     "nombre": "Meningococo ACWY",
+     "nota": "Desde el 15/01/2025. Si tu bebé cumplió la edad antes, mira la cartilla.",
+     "siglas": "MenACWY",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, fila «Enfermedad meningocócica», p. 1; nota (6), p. 2",
+     "condicion": {
+      "cumple_edad_desde": "2025-01-15"
+     },
+     "documento": "Ciudad Autónoma de Ceuta, Consejería de Sanidad y Servicios Sociales: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025» (PDF de 12/02/2026; es el que publica la Ciudad, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 12
+     },
+     "enfermedades": [
+      "enfermedad meningocócica A, C, W e Y"
+     ],
+     "financiada": true,
+     "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/documentos/programas/CALENDARIO_VACUNAL_2025_DEFINITIVO.pdf",
+     "id": "menacwy-12m",
+     "nombre": "Meningococo ACWY",
+     "nota": "Desde el 15/01/2025. Si tu bebé cumplió la edad antes, mira la cartilla.",
+     "siglas": "MenACWY",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, fila «Sarampión-Rubeola-Parotiditis», p. 1",
+     "documento": "Ciudad Autónoma de Ceuta, Consejería de Sanidad y Servicios Sociales: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025» (PDF de 12/02/2026; es el que publica la Ciudad, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 12
+     },
+     "enfermedades": [
+      "sarampión",
+      "rubeola",
+      "parotiditis"
+     ],
+     "financiada": true,
+     "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/documentos/programas/CALENDARIO_VACUNAL_2025_DEFINITIVO.pdf",
+     "id": "triple-virica-12m",
+     "nombre": "Triple vírica (sarampión, rubeola y parotiditis)",
+     "nota": "Primera dosis.",
+     "siglas": "TV",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, fila «Varicela», p. 1",
+     "documento": "Ciudad Autónoma de Ceuta, Consejería de Sanidad y Servicios Sociales: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025» (PDF de 12/02/2026; es el que publica la Ciudad, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 15
+     },
+     "enfermedades": [
+      "varicela"
+     ],
+     "financiada": true,
+     "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/documentos/programas/CALENDARIO_VACUNAL_2025_DEFINITIVO.pdf",
+     "id": "varicela-15m",
+     "nombre": "Varicela",
+     "nota": "Primera dosis.",
+     "siglas": "VVZ",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, fila «Sarampión-Rubeola-Parotiditis», p. 1",
+     "documento": "Ciudad Autónoma de Ceuta, Consejería de Sanidad y Servicios Sociales: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025» (PDF de 12/02/2026; es el que publica la Ciudad, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 36
+     },
+     "enfermedades": [
+      "sarampión",
+      "rubeola",
+      "parotiditis"
+     ],
+     "financiada": true,
+     "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/documentos/programas/CALENDARIO_VACUNAL_2025_DEFINITIVO.pdf",
+     "id": "triple-virica-3a",
+     "nombre": "Triple vírica (sarampión, rubeola y parotiditis)",
+     "nota": "Segunda dosis.",
+     "siglas": "TV",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, fila «Varicela», p. 1",
+     "documento": "Ciudad Autónoma de Ceuta, Consejería de Sanidad y Servicios Sociales: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025» (PDF de 12/02/2026; es el que publica la Ciudad, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 36
+     },
+     "enfermedades": [
+      "varicela"
+     ],
+     "financiada": true,
+     "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/documentos/programas/CALENDARIO_VACUNAL_2025_DEFINITIVO.pdf",
+     "id": "varicela-3a",
+     "nombre": "Varicela",
+     "nota": "Segunda dosis.",
+     "siglas": "VVZ",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, fila «Hepatitis A», p. 1",
+     "documento": "Ciudad Autónoma de Ceuta, Consejería de Sanidad y Servicios Sociales: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025» (PDF de 12/02/2026; es el que publica la Ciudad, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 15
+     },
+     "enfermedades": [
+      "hepatitis A"
+     ],
+     "financiada": true,
+     "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/documentos/programas/CALENDARIO_VACUNAL_2025_DEFINITIVO.pdf",
+     "id": "hepatitis-a-15m",
+     "nombre": "Hepatitis A",
+     "nota": "Primera dosis.",
+     "siglas": "HA",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, fila «Hepatitis A», p. 1",
+     "documento": "Ciudad Autónoma de Ceuta, Consejería de Sanidad y Servicios Sociales: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025» (PDF de 12/02/2026; es el que publica la Ciudad, consultada el 24/11/2026)",
+     "edad": {
+      "meses": 24
+     },
+     "enfermedades": [
+      "hepatitis A"
+     ],
+     "financiada": true,
+     "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/documentos/programas/CALENDARIO_VACUNAL_2025_DEFINITIVO.pdf",
+     "id": "hepatitis-a-24m",
+     "nombre": "Hepatitis A",
+     "nota": "Segunda dosis.",
+     "siglas": "HA",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, fila «Gripe», p. 1; nota (11), p. 3",
+     "campana": "gripe",
+     "documento": "Ciudad Autónoma de Ceuta, Consejería de Sanidad y Servicios Sociales: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025» (PDF de 12/02/2026; es el que publica la Ciudad, consultada el 24/11/2026)",
+     "edad_desde": {
+      "meses": 6
+     },
+     "edad_hasta": {
+      "meses": 59
+     },
+     "enfermedades": [
+      "gripe"
+     ],
+     "financiada": true,
+     "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/documentos/programas/CALENDARIO_VACUNAL_2025_DEFINITIVO.pdf",
+     "id": "gripe",
+     "nombre": "Gripe",
+     "nota": "Una dosis cada temporada, de los 6 a los 59 meses.",
+     "siglas": "Gripe",
+     "tipo": "campaña",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, fila «VRS», p. 1; nota (13), p. 3",
+     "campana": "vrs",
+     "documento": "Ciudad Autónoma de Ceuta, Consejería de Sanidad y Servicios Sociales: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025» (PDF de 12/02/2026; es el que publica la Ciudad, consultada el 24/11/2026)",
+     "enfermedades": [
+      "bronquiolitis por virus respiratorio sincitial"
+     ],
+     "financiada": true,
+     "fuente": "https://www.ceuta.es/ceuta/images/servicios/sanidad/documentos/programas/CALENDARIO_VACUNAL_2025_DEFINITIVO.pdf",
+     "id": "vrs",
+     "nombre": "Virus respiratorio sincitial (anticuerpo monoclonal)",
+     "nota": "No es una vacuna sino un anticuerpo monoclonal. Una dosis antes del comienzo y durante cada temporada, en menores de 6 meses: todos los nacidos del 1 de abril del año en que empieza la temporada al 31 de marzo siguiente. Ceuta aún no ha publicado las fechas de la campaña 2026-2027: pregunta en tu centro de salud.",
+     "siglas": "AcVRS",
+     "tipo": "campaña",
+     "verificado": "2026-11-24"
+    }
+   ],
+   "vacunas_aep": [
+    {
+     "apartado": "Tablas del calendario AEP 2026 → Inmunización sistemática, notas (12) «Vacuna frente al sarampión, la rubeola y la parotiditis» y (13) «Vacuna frente a la varicela»",
+     "documento": "Comité Asesor de Vacunas e Inmunizaciones de la AEP (CAV-AEP): Calendario de Vacunaciones e Inmunizaciones AEP 2026 (publicado el 01/01/2026)",
+     "edad": {
+      "meses": 24
+     },
+     "enfermedades": [
+      "sarampión",
+      "rubeola",
+      "parotiditis",
+      "varicela"
+     ],
+     "financiada": true,
+     "fuente": "https://vacunasaep.org/profesionales/calendario-de-vacunaciones-e-inmunizaciones-aep-2026",
+     "id": "aep-srp-varicela-24m",
+     "nombre": "Segunda dosis de triple vírica y varicela (puede ser tetravírica)",
+     "nota": "La AEP recomienda la segunda dosis a los 24 meses. En Ceuta se pone a los 3 años.",
+     "relacion": "edad_distinta",
+     "siglas": "SRP + Var / SRPV",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    }
+   ]
   },
   "comunitat-valenciana": {
    "autoridad": "la Conselleria",
@@ -19146,8 +20617,634 @@
    ]
   },
   "navarra": {
-   "estado": "proximamente",
-   "nombre": "Comunidad Foral de Navarra"
+   "autoridad": "el Departamento de Salud",
+   "aviso_revisiones": "Navarra no publica las edades de las revisiones del niño sano: te las da tu centro de salud.",
+   "boletin": "BON",
+   "campanas": [
+    {
+     "apartado": "«¿Cuándo me van a vacunar?», «¿Cómo puedo pedir cita?» («niñas y niños menores de 5 años… una cita a partir del 19 de octubre») y «¿A quién se recomienda la vacunación?» («población infantil entre 6 y 59 meses»)",
+     "campana": "gripe",
+     "documento": "Portal de Salud de Navarra: «Vacúnate», campaña de vacunación frente a la gripe y la COVID-19 (consultada el 24/11/2026; citas «a partir del 19 de octubre» y «hasta abril de 2027»)",
+     "fin": null,
+     "fuente": "https://portalsalud.navarra.es/es/vacunate",
+     "id": "gripe-2026-2027",
+     "inicio": "2026-10-19",
+     "nota": "En tu centro de salud, con cita por la Carpeta Personal de Salud (Citas → «Tratamientos y curas» → «Vacunas»), por teléfono o en persona. Sigue disponible hasta abril de 2027.",
+     "poblacion": "Niños y niñas de 6 a 59 meses.",
+     "regla": {
+      "edad_maxima": {
+       "meses": 59
+      },
+      "edad_minima": {
+       "meses": 6
+      }
+     },
+     "temporada": "2026-2027",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Apartado 3, pp. 2-3, e «Inicio de la campaña» («se iniciará el 1 de septiembre de 2026»), p. 4",
+     "campana": "vrs",
+     "documento": "Instituto de Salud Pública y Laboral de Navarra: «Inmunización con nirsevimab (Beyfortus) en la temporada 2026-2027» (PDF de 31/08/2026)",
+     "fin": null,
+     "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-08.+Inmunizacion+con+Nirsevimab+temporada+2026-2027.pdf/98bf662e-0c61-5f71-585a-908c0396bb8d?t=1787817139362",
+     "id": "vrs-2026-2027",
+     "inicio": "2026-09-01",
+     "nota": "Una dosis de nirsevimab (Beyfortus). Nacidos en julio y agosto de 2026: en su centro de salud, en septiembre. Nacidos del 01/09/2026 al 31/01/2027: en el hospital, en las primeras 24-48 horas. Según la situación, puede ampliarse a los nacidos en febrero de 2027. Prematuros y niños de riesgo tienen otras reglas: lo indica el pediatra.",
+     "poblacion": "Bebés nacidos entre el 01/07/2026 y el 31/01/2027.",
+     "regla": {
+      "nacidos_desde": "2026-07-01",
+      "nacidos_hasta": "2027-01-31"
+     },
+     "temporada": "2026-2027",
+     "verificado": "2026-11-24"
+    }
+   ],
+   "cribados": [
+    {
+     "apartado": "«La prueba del talón» («generalmente a las 48 horas de vida») y «La información»",
+     "documento": "Gobierno de Navarra: folleto «Prueba del talón. Programa de Detección Precoz de Metabolopatías Congénitas de Navarra»",
+     "edad": {
+      "horas": 48
+     },
+     "fuente": "https://portalsalud.navarra.es/documents/11746728/11870001/FolletoCastMETABOLOPATIAS3.pdf/b5d96a23-37d3-aa5f-45d3-c56c8c969982?t=1634740422597",
+     "id": "cribado-talon",
+     "nombre": "Prueba del talón (cribado de metabolopatías congénitas)",
+     "nota": "Generalmente a las 48 horas de vida. Si es normal, el resultado llega por correo postal en 1-2 semanas.",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Apartado 2.5 «Protocolo de detección precoz de hipoacusia», p. 6, y flujograma 1 («1.ª prueba (OEA): al tercer día de vida»)",
+     "documento": "Gobierno de Navarra: guía «Detección e intervención precoz de hipoacusias infantiles en Navarra. Coordinación interdepartamental»",
+     "edad_desde": {
+      "horas": 48
+     },
+     "edad_hasta": {
+      "horas": 72
+     },
+     "fuente": "https://portalsalud.navarra.es/documents/11746728/13117715/GuiaDeteccioneintervencionprecozdehipoacusiasinfan.pdf/aa9b27a2-a406-8b89-acd3-b18755b4bcfd?t=1637063631394",
+     "id": "cribado-audicion",
+     "nombre": "Prueba de audición (otoemisiones acústicas)",
+     "nota": "Al tercer día de vida, poco antes del alta de la maternidad. Si no la pasa, se repite un mes más tarde.",
+     "tipo": "rango",
+     "verificado": "2026-11-24"
+    }
+   ],
+   "de_autoridad": "del Departamento de Salud",
+   "embarazo": [],
+   "embarazo_aviso": "",
+   "embarazo_campanas": [],
+   "embarazo_sustituye": [],
+   "escolarizacion": {
+    "admision": [
+     {
+      "apartado": "Instrucciones 1.1 y 1.3 (grupos por fecha de nacimiento) y 4.1 («del 23 de febrero al 6 de marzo de 2026, ambos inclusive»)",
+      "ciclo": "primer",
+      "curso": "2026-2027",
+      "documento": "Resolución 6/2026, de 22 de enero, del director general de Educación y Formación Profesional, por la que se aprueba el proceso de admisión de niñas y niños en centros de primer ciclo de educación infantil de la Comunidad Foral de Navarra sostenidos con fondos públicos para el curso 2026-2027. BON n.º 29, de 10/02/2026",
+      "fuente": "https://bon.navarra.es/es/anuncio/-/texto/2026/29/9",
+      "id": "admision-primer-ciclo-2026-2027",
+      "niveles": {},
+      "nota": "Solicitud por Educa Portal o presencial en el centro de primera opción. Grupos por fecha de nacimiento: 0 años, del 02/09/2025 al 11/05/2026; 1 año, del 02/09/2024 al 01/09/2025; 2 años, del 01/01/2024 al 01/09/2024. Se puede pedir antes de nacer si nace como tarde el 11/05/2026.",
+      "solicitudes_desde": "2026-02-23",
+      "solicitudes_hasta": "2026-03-06",
+      "verificado": "2026-11-24"
+     },
+     {
+      "apartado": "Anexo II, calendario de 1.º de Educación Infantil («Presentación de solicitudes», 9 de marzo - 13 de marzo)",
+      "ciclo": "segundo",
+      "curso": "2026-2027",
+      "documento": "Resolución 39/2026, de 24 de febrero, del director general de Educación y Formación Profesional, por la que se convoca y desarrolla el proceso de admisión para cursar, en el curso 2026/2027, segundo ciclo de educación infantil y educación primaria. BON n.º 47, de 05/03/2026",
+      "fuente": "https://bon.navarra.es/es/anuncio/-/texto/2026/47/5",
+      "fuente_calendario": {
+       "apartado": "«Plazo Ordinario» y «Plazo de Matrícula 1»",
+       "documento": "Gobierno de Navarra: «Curso 2026-2027. Calendario del proceso de admisión. Admisión del alumnado a 1.º de Educación Infantil (3 años)» (anexo II)",
+       "fuente": "https://www.navarra.es/documents/48192/33204557/ANEXO+II+calendario+ordinario+3+a%C3%B1os+CASTELLANO+%281%29.pdf",
+       "verificado": "2026-11-24"
+      },
+      "id": "admision-segundo-ciclo-2026-2027",
+      "niveles": {},
+      "nota": "Colegios públicos y concertados, 1.º de Educación Infantil (3 años), por Educa Portal o en el centro. Listas provisionales el 16/04/2026 y definitivas el 11/05/2026; matrícula del 1 al 5 de junio de 2026 (hasta las 14:00).",
+      "solicitudes_desde": "2026-03-09",
+      "solicitudes_hasta": "2026-03-13",
+      "verificado": "2026-11-24"
+     }
+    ],
+    "etapas": [
+     {
+      "apartado": "Artículos 12.3 y 14.1",
+      "documento": "Ley Orgánica 2/2006, de 3 de mayo, de Educación (BOE, texto consolidado)",
+      "edad_desde": {
+       "dias": 0
+      },
+      "edad_hasta": {
+       "meses": 36
+      },
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+      "id": "infantil-primer-ciclo",
+      "nombre": "Escuela infantil (primer ciclo de Educación Infantil)",
+      "nota": "Hasta los 3 años. Toda la Educación Infantil es voluntaria.",
+      "tipo": "rango",
+      "verificado": "2026-11-24"
+     },
+     {
+      "apartado": "Artículos 12.3 y 14.1",
+      "documento": "Ley Orgánica 2/2006, de 3 de mayo, de Educación (BOE, texto consolidado)",
+      "edad_desde": {
+       "meses": 36
+      },
+      "edad_hasta": {
+       "meses": 72
+      },
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+      "id": "infantil-segundo-ciclo",
+      "nombre": "Cole: segundo ciclo de Educación Infantil",
+      "nota": "De los 3 a los 6 años. Toda la Educación Infantil es voluntaria.",
+      "tipo": "rango",
+      "verificado": "2026-11-24"
+     }
+    ]
+   },
+   "estado": "verificada",
+   "nombre": "Navarra",
+   "revisiones": [],
+   "tramites": [],
+   "vacunas": [
+    {
+     "apartado": "Tabla, p. 1; apartados 2.3 y 2.4, p. 6",
+     "documento": "Instituto de Salud Pública y Laboral de Navarra: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Navarra, 2026» (marzo de 2026)",
+     "edad": {
+      "meses": 2
+     },
+     "enfermedades": [
+      "hepatitis B",
+      "difteria",
+      "tétanos",
+      "tosferina",
+      "poliomielitis",
+      "Haemophilus influenzae tipo b"
+     ],
+     "financiada": true,
+     "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-03.+Calendario+de+vacunaciones+Navarra+2026+%281%29.pdf/88a5428d-463a-35ef-efca-11a1697ea9fc?t=1775045783073",
+     "id": "hexavalente-2m",
+     "nombre": "Hexavalente (difteria, tétanos, tosferina, polio, Haemophilus influenzae tipo b y hepatitis B)",
+     "nota": "",
+     "siglas": "DTPa-VPI-Hib-HB",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, p. 1; apartados 2.3 y 2.4, p. 6",
+     "documento": "Instituto de Salud Pública y Laboral de Navarra: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Navarra, 2026» (marzo de 2026)",
+     "edad": {
+      "meses": 4
+     },
+     "enfermedades": [
+      "hepatitis B",
+      "difteria",
+      "tétanos",
+      "tosferina",
+      "poliomielitis",
+      "Haemophilus influenzae tipo b"
+     ],
+     "financiada": true,
+     "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-03.+Calendario+de+vacunaciones+Navarra+2026+%281%29.pdf/88a5428d-463a-35ef-efca-11a1697ea9fc?t=1775045783073",
+     "id": "hexavalente-4m",
+     "nombre": "Hexavalente (difteria, tétanos, tosferina, polio, Haemophilus influenzae tipo b y hepatitis B)",
+     "nota": "",
+     "siglas": "DTPa-VPI-Hib-HB",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, p. 1; apartados 2.3 y 2.4, p. 6",
+     "documento": "Instituto de Salud Pública y Laboral de Navarra: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Navarra, 2026» (marzo de 2026)",
+     "edad": {
+      "meses": 11
+     },
+     "enfermedades": [
+      "hepatitis B",
+      "difteria",
+      "tétanos",
+      "tosferina",
+      "poliomielitis",
+      "Haemophilus influenzae tipo b"
+     ],
+     "financiada": true,
+     "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-03.+Calendario+de+vacunaciones+Navarra+2026+%281%29.pdf/88a5428d-463a-35ef-efca-11a1697ea9fc?t=1775045783073",
+     "id": "hexavalente-11m",
+     "nombre": "Hexavalente (difteria, tétanos, tosferina, polio, Haemophilus influenzae tipo b y hepatitis B)",
+     "nota": "Refuerzo.",
+     "siglas": "DTPa-VPI-Hib-HB",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, p. 1; apartado 2.9, p. 8; novedades («nacidos a partir del 1 de enero de 2024»), p. 5",
+     "condicion": {
+      "nacidos_desde": "2024-01-01"
+     },
+     "documento": "Instituto de Salud Pública y Laboral de Navarra: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Navarra, 2026» (marzo de 2026)",
+     "edad": {
+      "meses": 2
+     },
+     "enfermedades": [
+      "enfermedad neumocócica"
+     ],
+     "financiada": true,
+     "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-03.+Calendario+de+vacunaciones+Navarra+2026+%281%29.pdf/88a5428d-463a-35ef-efca-11a1697ea9fc?t=1775045783073",
+     "id": "neumococo-2m",
+     "nombre": "Neumococo (conjugada de 15 serotipos)",
+     "nota": "Vaxneuvance, pauta de 3 dosis, para los nacidos desde el 01/01/2024.",
+     "siglas": "VNC15",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, p. 1; apartado 2.9, p. 8; novedades («nacidos a partir del 1 de enero de 2024»), p. 5",
+     "condicion": {
+      "nacidos_desde": "2024-01-01"
+     },
+     "documento": "Instituto de Salud Pública y Laboral de Navarra: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Navarra, 2026» (marzo de 2026)",
+     "edad": {
+      "meses": 4
+     },
+     "enfermedades": [
+      "enfermedad neumocócica"
+     ],
+     "financiada": true,
+     "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-03.+Calendario+de+vacunaciones+Navarra+2026+%281%29.pdf/88a5428d-463a-35ef-efca-11a1697ea9fc?t=1775045783073",
+     "id": "neumococo-4m",
+     "nombre": "Neumococo (conjugada de 15 serotipos)",
+     "nota": "Vaxneuvance, pauta de 3 dosis, para los nacidos desde el 01/01/2024.",
+     "siglas": "VNC15",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, p. 1; apartado 2.9, p. 8; novedades («nacidos a partir del 1 de enero de 2024»), p. 5",
+     "condicion": {
+      "nacidos_desde": "2024-01-01"
+     },
+     "documento": "Instituto de Salud Pública y Laboral de Navarra: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Navarra, 2026» (marzo de 2026)",
+     "edad": {
+      "meses": 11
+     },
+     "enfermedades": [
+      "enfermedad neumocócica"
+     ],
+     "financiada": true,
+     "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-03.+Calendario+de+vacunaciones+Navarra+2026+%281%29.pdf/88a5428d-463a-35ef-efca-11a1697ea9fc?t=1775045783073",
+     "id": "neumococo-11m",
+     "nombre": "Neumococo (conjugada de 15 serotipos)",
+     "nota": "Vaxneuvance, pauta de 3 dosis, para los nacidos desde el 01/01/2024.",
+     "siglas": "VNC15",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, p. 1; apartado 2.2, p. 6",
+     "condicion": {
+      "nacidos_desde": "2025-01-01"
+     },
+     "documento": "Instituto de Salud Pública y Laboral de Navarra: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Navarra, 2026» (marzo de 2026)",
+     "edad": {
+      "meses": 2
+     },
+     "enfermedades": [
+      "rotavirus"
+     ],
+     "financiada": true,
+     "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-03.+Calendario+de+vacunaciones+Navarra+2026+%281%29.pdf/88a5428d-463a-35ef-efca-11a1697ea9fc?t=1775045783073",
+     "id": "rotavirus-2m",
+     "nombre": "Rotavirus (oral)",
+     "nota": "Oral (Rotarix), 2 dosis, para los nacidos desde el 01/01/2025. La pauta tiene que acabar a las 24 semanas.",
+     "siglas": "RV",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, p. 1; apartado 2.2, p. 6",
+     "condicion": {
+      "nacidos_desde": "2025-01-01"
+     },
+     "documento": "Instituto de Salud Pública y Laboral de Navarra: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Navarra, 2026» (marzo de 2026)",
+     "edad": {
+      "meses": 4
+     },
+     "enfermedades": [
+      "rotavirus"
+     ],
+     "financiada": true,
+     "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-03.+Calendario+de+vacunaciones+Navarra+2026+%281%29.pdf/88a5428d-463a-35ef-efca-11a1697ea9fc?t=1775045783073",
+     "id": "rotavirus-4m",
+     "nombre": "Rotavirus (oral)",
+     "nota": "Oral (Rotarix), 2 dosis, para los nacidos desde el 01/01/2025. La pauta tiene que acabar a las 24 semanas.",
+     "siglas": "RV",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, p. 1; apartado 2.7, p. 7",
+     "condicion": {
+      "nacidos_desde": "2023-01-01"
+     },
+     "documento": "Instituto de Salud Pública y Laboral de Navarra: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Navarra, 2026» (marzo de 2026)",
+     "edad": {
+      "meses": 2
+     },
+     "enfermedades": [
+      "enfermedad meningocócica B"
+     ],
+     "financiada": true,
+     "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-03.+Calendario+de+vacunaciones+Navarra+2026+%281%29.pdf/88a5428d-463a-35ef-efca-11a1697ea9fc?t=1775045783073",
+     "fuente_cohorte": {
+      "apartado": "Meningococo B («a los 2, 4 y 12 meses de edad, para la totalidad de la población nacida a partir del 1 de enero de 2023»)",
+      "documento": "Orden Foral 310E/2023, de 29 de septiembre, del consejero de Salud, por la que se establece el Calendario Oficial de Vacunaciones para toda la vida en Navarra. BON n.º 223, de 26/10/2023",
+      "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/OF310E123Calendariovacunaciones2023BON223.pdf/6a26eb78-50c4-e32d-797d-020d87f86806?t=1780420033333",
+      "verificado": "2026-11-24"
+     },
+     "id": "menb-2m",
+     "nombre": "Meningococo B",
+     "nota": "Para los nacidos desde el 01/01/2023.",
+     "siglas": "MenB",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, p. 1; apartado 2.7, p. 7",
+     "condicion": {
+      "nacidos_desde": "2023-01-01"
+     },
+     "documento": "Instituto de Salud Pública y Laboral de Navarra: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Navarra, 2026» (marzo de 2026)",
+     "edad": {
+      "meses": 4
+     },
+     "enfermedades": [
+      "enfermedad meningocócica B"
+     ],
+     "financiada": true,
+     "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-03.+Calendario+de+vacunaciones+Navarra+2026+%281%29.pdf/88a5428d-463a-35ef-efca-11a1697ea9fc?t=1775045783073",
+     "fuente_cohorte": {
+      "apartado": "Meningococo B («a los 2, 4 y 12 meses de edad, para la totalidad de la población nacida a partir del 1 de enero de 2023»)",
+      "documento": "Orden Foral 310E/2023, de 29 de septiembre, del consejero de Salud, por la que se establece el Calendario Oficial de Vacunaciones para toda la vida en Navarra. BON n.º 223, de 26/10/2023",
+      "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/OF310E123Calendariovacunaciones2023BON223.pdf/6a26eb78-50c4-e32d-797d-020d87f86806?t=1780420033333",
+      "verificado": "2026-11-24"
+     },
+     "id": "menb-4m",
+     "nombre": "Meningococo B",
+     "nota": "Para los nacidos desde el 01/01/2023.",
+     "siglas": "MenB",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, p. 1; apartado 2.7, p. 7",
+     "condicion": {
+      "nacidos_desde": "2023-01-01"
+     },
+     "documento": "Instituto de Salud Pública y Laboral de Navarra: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Navarra, 2026» (marzo de 2026)",
+     "edad": {
+      "meses": 12
+     },
+     "enfermedades": [
+      "enfermedad meningocócica B"
+     ],
+     "financiada": true,
+     "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-03.+Calendario+de+vacunaciones+Navarra+2026+%281%29.pdf/88a5428d-463a-35ef-efca-11a1697ea9fc?t=1775045783073",
+     "fuente_cohorte": {
+      "apartado": "Meningococo B («a los 2, 4 y 12 meses de edad, para la totalidad de la población nacida a partir del 1 de enero de 2023»)",
+      "documento": "Orden Foral 310E/2023, de 29 de septiembre, del consejero de Salud, por la que se establece el Calendario Oficial de Vacunaciones para toda la vida en Navarra. BON n.º 223, de 26/10/2023",
+      "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/OF310E123Calendariovacunaciones2023BON223.pdf/6a26eb78-50c4-e32d-797d-020d87f86806?t=1780420033333",
+      "verificado": "2026-11-24"
+     },
+     "id": "menb-12m",
+     "nombre": "Meningococo B",
+     "nota": "Para los nacidos desde el 01/01/2023.",
+     "siglas": "MenB",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, p. 1; apartado 2.8, p. 8",
+     "documento": "Instituto de Salud Pública y Laboral de Navarra: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Navarra, 2026» (marzo de 2026)",
+     "edad": {
+      "meses": 4
+     },
+     "enfermedades": [
+      "enfermedad meningocócica C"
+     ],
+     "financiada": true,
+     "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-03.+Calendario+de+vacunaciones+Navarra+2026+%281%29.pdf/88a5428d-463a-35ef-efca-11a1697ea9fc?t=1775045783073",
+     "id": "menc-4m",
+     "nombre": "Meningococo C",
+     "nota": "",
+     "siglas": "MenC",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, p. 1; apartado 2.8, p. 8; novedades («nacidos a partir del 1 de enero de 2023»), p. 5",
+     "condicion": {
+      "nacidos_desde": "2023-01-01"
+     },
+     "documento": "Instituto de Salud Pública y Laboral de Navarra: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Navarra, 2026» (marzo de 2026)",
+     "edad": {
+      "meses": 12
+     },
+     "enfermedades": [
+      "enfermedad meningocócica A, C, W e Y"
+     ],
+     "financiada": true,
+     "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-03.+Calendario+de+vacunaciones+Navarra+2026+%281%29.pdf/88a5428d-463a-35ef-efca-11a1697ea9fc?t=1775045783073",
+     "id": "menacwy-12m",
+     "nombre": "Meningococo ACWY",
+     "nota": "Para los nacidos desde el 01/01/2023.",
+     "siglas": "MenACWY",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, p. 1; apartado 2.10, p. 8",
+     "documento": "Instituto de Salud Pública y Laboral de Navarra: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Navarra, 2026» (marzo de 2026)",
+     "edad": {
+      "meses": 12
+     },
+     "enfermedades": [
+      "sarampión",
+      "rubeola",
+      "parotiditis"
+     ],
+     "financiada": true,
+     "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-03.+Calendario+de+vacunaciones+Navarra+2026+%281%29.pdf/88a5428d-463a-35ef-efca-11a1697ea9fc?t=1775045783073",
+     "id": "triple-virica-12m",
+     "nombre": "Triple vírica (sarampión, rubeola y parotiditis)",
+     "nota": "Primera dosis.",
+     "siglas": "TV",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, p. 1; apartado 2.11, p. 8",
+     "documento": "Instituto de Salud Pública y Laboral de Navarra: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Navarra, 2026» (marzo de 2026)",
+     "edad": {
+      "meses": 15
+     },
+     "enfermedades": [
+      "varicela"
+     ],
+     "financiada": true,
+     "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-03.+Calendario+de+vacunaciones+Navarra+2026+%281%29.pdf/88a5428d-463a-35ef-efca-11a1697ea9fc?t=1775045783073",
+     "id": "varicela-15m",
+     "nombre": "Varicela",
+     "nota": "Primera dosis.",
+     "siglas": "VVZ",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, p. 1; apartado 2.10, p. 8",
+     "documento": "Instituto de Salud Pública y Laboral de Navarra: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Navarra, 2026» (marzo de 2026)",
+     "edad": {
+      "meses": 36
+     },
+     "enfermedades": [
+      "sarampión",
+      "rubeola",
+      "parotiditis"
+     ],
+     "financiada": true,
+     "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-03.+Calendario+de+vacunaciones+Navarra+2026+%281%29.pdf/88a5428d-463a-35ef-efca-11a1697ea9fc?t=1775045783073",
+     "id": "triple-virica-3a",
+     "nombre": "Triple vírica (sarampión, rubeola y parotiditis)",
+     "nota": "Segunda dosis.",
+     "siglas": "TV",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tabla, p. 1; apartado 2.11, p. 8",
+     "documento": "Instituto de Salud Pública y Laboral de Navarra: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Navarra, 2026» (marzo de 2026)",
+     "edad": {
+      "meses": 36
+     },
+     "enfermedades": [
+      "varicela"
+     ],
+     "financiada": true,
+     "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-03.+Calendario+de+vacunaciones+Navarra+2026+%281%29.pdf/88a5428d-463a-35ef-efca-11a1697ea9fc?t=1775045783073",
+     "id": "varicela-3a",
+     "nombre": "Varicela",
+     "nota": "Segunda dosis.",
+     "siglas": "VVZ",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Nota 19 de la tabla, p. 2; apartado 2.15, p. 9",
+     "campana": "gripe",
+     "documento": "Instituto de Salud Pública y Laboral de Navarra: «Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Navarra, 2026» (marzo de 2026)",
+     "edad_desde": {
+      "meses": 6
+     },
+     "edad_hasta": {
+      "meses": 59
+     },
+     "enfermedades": [
+      "gripe"
+     ],
+     "financiada": true,
+     "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-03.+Calendario+de+vacunaciones+Navarra+2026+%281%29.pdf/88a5428d-463a-35ef-efca-11a1697ea9fc?t=1775045783073",
+     "id": "gripe",
+     "nombre": "Gripe",
+     "nota": "Una dosis cada temporada, de los 6 a los 59 meses.",
+     "siglas": "Gripe",
+     "tipo": "campaña",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Apartado 3 «Nacidos entre el 1 de julio de 2026 y el 31 de enero de 2027», pp. 2-3",
+     "campana": "vrs",
+     "documento": "Instituto de Salud Pública y Laboral de Navarra: «Inmunización con nirsevimab (Beyfortus) en la temporada 2026-2027» (PDF de 31/08/2026)",
+     "enfermedades": [
+      "bronquiolitis por virus respiratorio sincitial"
+     ],
+     "financiada": true,
+     "fuente": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-08.+Inmunizacion+con+Nirsevimab+temporada+2026-2027.pdf/98bf662e-0c61-5f71-585a-908c0396bb8d?t=1787817139362",
+     "id": "vrs",
+     "nombre": "Virus respiratorio sincitial (anticuerpo monoclonal nirsevimab)",
+     "nota": "No es una vacuna sino un anticuerpo monoclonal (Beyfortus). Una sola dosis durante la temporada. En Navarra, la campaña 2026-2027 es para los nacidos desde el 01/07/2026; los nacidos en abril, mayo o junio de 2026 no entran, salvo prematuros y niños de riesgo.",
+     "siglas": "AcVRS",
+     "tipo": "campaña",
+     "verificado": "2026-11-24"
+    }
+   ],
+   "vacunas_aep": [
+    {
+     "apartado": "Tablas del calendario AEP 2026 → Inmunización sistemática, nota (8) «Vacuna conjugada frente a los meningococos ACWY (MenACWY)»; introducción («solo Cataluña, Navarra y Madrid la introducen a los 12 meses y no a los 4»)",
+     "documento": "Comité Asesor de Vacunas e Inmunizaciones de la AEP (CAV-AEP): Calendario de Vacunaciones e Inmunizaciones AEP 2026 (publicado el 01/01/2026)",
+     "edad": {
+      "meses": 4
+     },
+     "enfermedades": [
+      "enfermedad meningocócica A, C, W e Y"
+     ],
+     "financiada": false,
+     "fuente": "https://vacunasaep.org/profesionales/calendario-de-vacunaciones-e-inmunizaciones-aep-2026",
+     "id": "aep-menacwy-4m",
+     "nombre": "Meningococo ACWY a los 4 meses",
+     "nota": "La AEP recomienda MenACWY a los 4 meses. En Navarra a los 4 meses se pone la vacuna del meningococo C (financiada); la ACWY se pone a los 12 meses.",
+     "relacion": "edad_distinta",
+     "siglas": "MenACWY",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tablas del calendario AEP 2026 → Inmunización sistemática, nota (11) «Vacuna frente a la hepatitis A»",
+     "documento": "Comité Asesor de Vacunas e Inmunizaciones de la AEP (CAV-AEP): Calendario de Vacunaciones e Inmunizaciones AEP 2026 (publicado el 01/01/2026)",
+     "edad_desde": {
+      "meses": 12
+     },
+     "edad_hasta": {
+      "meses": 15
+     },
+     "enfermedades": [
+      "hepatitis A"
+     ],
+     "financiada": false,
+     "fuente": "https://vacunasaep.org/profesionales/calendario-de-vacunaciones-e-inmunizaciones-aep-2026",
+     "id": "aep-hepatitis-a-12-15m",
+     "nombre": "Hepatitis A",
+     "nota": "Una sola dosis entre los 12 y los 15 meses (novedad del calendario AEP 2026). En Navarra solo se financia a hijos de inmigrantes de origen magrebí.",
+     "relacion": "no_incluida",
+     "siglas": "HA",
+     "tipo": "rango",
+     "verificado": "2026-11-24"
+    },
+    {
+     "apartado": "Tablas del calendario AEP 2026 → Inmunización sistemática, notas (12) «Vacuna frente al sarampión, la rubeola y la parotiditis» y (13) «Vacuna frente a la varicela»",
+     "documento": "Comité Asesor de Vacunas e Inmunizaciones de la AEP (CAV-AEP): Calendario de Vacunaciones e Inmunizaciones AEP 2026 (publicado el 01/01/2026)",
+     "edad": {
+      "meses": 24
+     },
+     "enfermedades": [
+      "sarampión",
+      "rubeola",
+      "parotiditis",
+      "varicela"
+     ],
+     "financiada": true,
+     "fuente": "https://vacunasaep.org/profesionales/calendario-de-vacunaciones-e-inmunizaciones-aep-2026",
+     "id": "aep-srp-varicela-24m",
+     "nombre": "Segunda dosis de triple vírica y varicela (puede ser tetravírica)",
+     "nota": "La AEP recomienda la segunda dosis a los 24 meses. En Navarra se pone a los 3 años.",
+     "relacion": "edad_distinta",
+     "siglas": "SRP + Var / SRPV",
+     "tipo": "edad",
+     "verificado": "2026-11-24"
+    }
+   ]
   },
   "pais-vasco": {
    "autoridad": "el Departamento de Salud",
@@ -20437,5 +22534,5 @@
    ]
   }
  },
- "ultima_revision": "2026-11-23"
+ "ultima_revision": "2026-11-24"
 }
