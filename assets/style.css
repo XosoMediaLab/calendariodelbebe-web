@@ -551,3 +551,22 @@ main h2 { margin-top: 2.2rem; }
   .menu a { padding: .4rem .5rem; }
   .apoya { font-size: .85rem; padding: .3rem .6rem; }
 }
+
+/* Resultados en el móvil: el botón del .ics justo después de «Lo próximo» y cada apartado largo,
+   plegado tras su título (en pantallas anchas el JS los abre). */
+.anadir { background: var(--acento-claro); border: 1px solid #cfe9e3; border-radius: 14px; padding: .8rem 1rem; margin: 1rem 0 .4rem; }
+.anadir p { margin: 0; }
+.anadir #descargar-ics { width: 100%; font-size: 1.02rem; }
+.anadir-como > summary { cursor: pointer; font-size: .88rem; font-weight: 600; color: var(--acento-oscuro); margin-top: .55rem; }
+.anadir-como .nota { margin-top: .4rem; }
+@media (min-width: 40.01rem) { .anadir #descargar-ics { width: auto; } }
+details.apartado { border-top: 1px solid var(--borde); }
+details.apartado:last-of-type { border-bottom: 1px solid var(--borde); }
+details.apartado > summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: .8rem; padding: .85rem 0; }
+details.apartado > summary::-webkit-details-marker { display: none; }
+details.apartado > summary h2 { margin: 0; font-size: 1.15rem; }
+details.apartado > summary::after { content: "+"; flex: none; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--acento-claro); color: var(--acento-oscuro); font-weight: 700; font-size: 1.2rem; line-height: 1.8rem; text-align: center; }
+details.apartado[open] > summary::after { content: "−"; }
+details.apartado[open] { padding-bottom: 1rem; }
+@media (min-width: 40.01rem) { details.apartado > summary h2 { font-size: 1.4rem; } }
+@media print { details.apartado > summary::after { display: none; } }

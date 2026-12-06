@@ -118,10 +118,18 @@
   <section id="resultado" hidden>
     <p id="semana-actual" class="semana-actual" hidden></p>
     <nav class="saltos" aria-label="Apartats del calendari">
-      <a href="#h-vistazo">D'un cop d'ull</a><a href="#h-linea">Cites</a><a href="#h-tramites">Tràmits</a><a href="#h-desarrollo">Desenvolupament</a><a href="#h-anadir">Afegeix al teu calendari</a>
+      <a href="#h-anadir">Afegeix al teu calendari</a><a href="#h-vistazo">D'un cop d'ull</a><a href="#h-linea">Cites</a><a href="#h-tramites">Tràmits</a><a href="#h-desarrollo">Desenvolupament</a>
     </nav>
     <h2>El que ve</h2>
     <div id="proximo" class="proximo"></div>
+
+    <div class="anadir" id="h-anadir">
+      <p><button type="button" id="descargar-ics">Descarrega el calendari (.ics)</button></p>
+      <details class="anadir-como">
+        <summary>Afegeix al teu calendari</summary>
+        <p class="nota">El fitxer es crea al teu navegador i no passa per cap servidor. Inclou les cites que encara han de venir, amb la font i l'avís. A Apple Calendar i Outlook, obre'l amb doble clic; a Google Calendar, des de l'ordinador: Configuració → Importa i exporta → Importa. També pots afegir cada cita per separat amb l'enllaç «Afegeix a Google Calendar»: aquest enllaç porta a Google la data de la cita (mai la de naixement).</p>
+      </details>
+    </div>
 
     <h2 id="h-vistazo">D'un cop d'ull</h2>
     <ol id="resumen-movil" class="resumen-movil"></ol>
@@ -140,32 +148,35 @@
     </details>
 
     <div id="bloque-embarazo" hidden>
-      <h2>El teu embaràs, setmana a setmana</h2>
+    <details class="apartado" id="h-embarazo">
+      <summary><h2>El teu embaràs, setmana a setmana</h2></summary>
       <p class="nota">Les setmanes es compten des del primer dia de la teva última regla. Les dates són orientatives: les cites te les donen la llevadora i el teu centre de salut. Queden fora els embarassos de risc i els de bessons: en aquests casos, el seguiment el marca el teu equip.</p>
       <p id="aviso-embarazo" class="aviso" hidden></p>
       <ol id="linea-embarazo" class="linea"></ol>
-      <h3>Durant tot l'embaràs</h3>
-    <h4>Visites i proves</h4>
+    </details>
+    <details class="apartado">
+      <summary><h2>Durant tot l'embaràs</h2></summary>
+    <h3>Visites i proves</h3>
     <ul>
 <li><strong>Cribratge d'infeccions (cartera comuna)</strong>. A totes les embarassades se'ls ofereix el cribratge de sífilis, VIH, hepatitis B i estreptococ del grup B; el d'hepatitis C, zika i Chagas, si hi ha risc; i el de rubèola i varicel·la si no consten la vacuna o la malaltia. <a class="fuente" href="https://www.boe.es/buscar/act.php?id=BOE-A-2006-16212" title="Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud (texto consolidado, última actualización publicada el 31/07/2026). Anexo I (cartera de salud pública), apartado 3.3.5.2. Verificado el 17/11/2026." rel="noopener" target="_blank">Font</a></li>
 <li><strong>Calendari de visites de l'IB-Salut</strong>. En un embaràs de risc baix, les visites mínimes són: la primera amb la llevadora al teu centre de salut; amb obstetrícia a l'hospital les setmanes 11-13, 20-22 i 36 (les tres, amb ecografia) i la 41-42 si hi arribes; i amb la llevadora les setmanes 14-17, 24-26, des de la 29, 34 i 38-40. <a class="fuente" href="https://docusalut.com/bitstreams/d392a4ae-8904-40aa-ade6-ef0e55905d3a/download" title="Servicio de Salud de las Islas Baleares (IB-Salut): «Protocolo de atención y acompañamiento en el embarazo normal» (versión 1, abril de 2025; versión en castellano), en Docusalut, repositorio institucional de la Conselleria de Salut (hdl.handle.net/20.500.13003/24702). Apartado «Cronograma», Ficha 9 «Visitas durante la gestación», p. 21. Verificado el 17/11/2026." rel="noopener" target="_blank">Font</a></li>
 <li><strong>Fins a la setmana 10</strong>: <strong>Primera visita amb la llevadora</strong>. Al teu centre de salut, millor abans de la setmana 10: història clínica, pes, talla i tensió, revisió de les teves vacunes, consells d'alimentació i hàbits, i et demanen la primera analítica, l'ecografia de la setmana 12 i la cita amb el dentista. Si comences després de la setmana 12, el control es considera tardà. <a class="fuente" href="https://docusalut.com/bitstreams/d392a4ae-8904-40aa-ade6-ef0e55905d3a/download" title="Servicio de Salud de las Islas Baleares (IB-Salut): «Protocolo de atención y acompañamiento en el embarazo normal» (versión 1, abril de 2025; versión en castellano), en Docusalut, repositorio institucional de la Conselleria de Salut (hdl.handle.net/20.500.13003/24702). Apartado «Visita del primer trimestre», p. 12, y ficha 3 «Actividades en la visita del primer trimestre», p. 14-16. Verificado el 17/11/2026." rel="noopener" target="_blank">Font</a></li>
 <li><strong>Visita al dentista</strong>. El primer trimestre et deriven a la unitat de salut bucodental: revisió de la boca, consells d'higiene i alimentació i, si cal, neteja. Si no fas el seguiment de l'embaràs a l'atenció primària, pots demanar cita directament. <a class="fuente" href="https://docusalut.com/bitstreams/483ba19f-85bf-4156-8883-0ea481bac1f0/download" title="Gerencia de Atención Primaria de Mallorca (IB-Salut): «Atención bucodental a las embarazadas en las Islas Baleares» (edición de febrero de 2022, revisión de febrero de 2023; versión en castellano), en Docusalut (hdl.handle.net/20.500.13003/18900). «Actuaciones» → «Primera revisión» (PDF p. 7) y «Derivaciones» (PDF p. 8). Verificado el 17/11/2026." rel="noopener" target="_blank">Font</a></li>
     </ul>
-    <h4>Vacunes</h4>
+    <h3>Vacunes</h3>
     <ul>
 <li><strong>Grip</strong>. Una dosi en qualsevol trimestre de l'embaràs, durant la campanya. Si no et vas vacunar durant l'embaràs, pots fer-ho fins a 6 mesos després del part. Mira les dates de la campanya. <a class="fuente" href="https://www.caib.es/sites/vacunacions/f/569361" title="Conselleria de Salut, Servicio de Prevención de la Enfermedad: «Guía técnica de vacunación contra la gripe. Illes Balears. Campaña 2026-2027» (V1, 28/09/2026). Apartado 5 «Población diana a vacunar y grupos de riesgo», «Embarazadas y puérperas», p. 4. Verificado el 17/11/2026." rel="noopener" target="_blank">Font</a></li>
 <li><strong>COVID-19</strong>. Una dosi en qualsevol trimestre, millor el segon: protegeix també el nadó els primers mesos. A l'embaràs s'utilitzen vacunes d'ARNm. Han de passar almenys 3 mesos des de l'última dosi o des que vas passar la COVID-19. Mira les dates de la campanya. <a class="fuente" href="https://www.caib.es/sites/vacunacions/f/480447" title="Conselleria de Salut, Servicio de Prevención de la Enfermedad: «Guía técnica de vacunación frente a la COVID-19. Illes Balears. Campaña 2026-2027» (elaborada el 13/09/2026; versión V2 de 06/10/2026). Apartado 3 «Población diana e indicaciones de vacunación», grupo A.5 «Embarazadas», p. 4; apartado 4 (Comirnaty XFG, «Elección principal en embarazadas»; Bimervax «no recomendada en mujeres embarazadas (salvo evaluación de riesgo/beneficio individual)»), p. 4-5; apartado 5, p. 5. Verificado el 17/11/2026." rel="noopener" target="_blank">Font</a></li>
 <li><strong>Vacunes que no es posen durant l'embaràs</strong>. Les vacunes atenuades: triple vírica, tetravírica, varicel·la, BCG, febre tifoide oral i grip intranasal; la de la febre groga, només si el risc d'infecció és alt. Si te'n van posar alguna sense saber que estaves embarassada, no està justificat interrompre l'embaràs. <a class="fuente" href="https://docusalut.com/bitstreams/d392a4ae-8904-40aa-ade6-ef0e55905d3a/download" title="Servicio de Salud de las Islas Baleares (IB-Salut): «Protocolo de atención y acompañamiento en el embarazo normal» (versión 1, abril de 2025; versión en castellano), en Docusalut, repositorio institucional de la Conselleria de Salut (hdl.handle.net/20.500.13003/24702). Anexo 2 «Vacunación»: «Observaciones generales sobre las vacunas y el embarazo», p. 30, y «Vacunas contraindicadas (vacunas atenuadas)», p. 32. Verificado el 17/11/2026." rel="noopener" target="_blank">Font</a></li>
     </ul>
-    <h4>Suplements</h4>
+    <h3>Suplements</h3>
     <ul>
 <li><strong>Ferro, multivitamínics i vitamina A</strong>. No es recomana prendre ferro ni complexos multivitamínics de manera rutinària. Evita els suplements de vitamina A de més de 2.500 UI (750 µg). Pren només els complements que t'indiquin al teu centre de salut. <a class="fuente" href="https://portal.guiasalud.es/wp-content/uploads/2018/12/GPC_533_Embarazo_AETSA_compl.pdf" title="Ministerio de Sanidad, Servicios Sociales e Igualdad: Guía de práctica clínica de atención en el embarazo y puerperio. Guías de Práctica Clínica en el SNS, AETSA 2011/10 (edición de 2014; NIPO 680-13-122-7). Versión completa. Recomendaciones «Suplementación farmacológica con hierro» y «… con complejos multivitamínicos», pág. 33 (PDF 35). Verificado el 17/11/2026." rel="noopener" target="_blank">Font</a></li>
 <li><strong>Fins a la setmana 12</strong>: <strong>Àcid fòlic</strong>. 0,4 mg al dia des d'un mes abans de la concepció fins a la setmana 12; si no en prenies, des que sàpigues que estàs embarassada. Amb risc alt de defectes del tub neural (antecedents, diabetis, tractament antiepilèptic o obesitat) la dosi és de 5 mg: te la indiquen al teu centre de salut. <a class="fuente" href="https://docusalut.com/bitstreams/d392a4ae-8904-40aa-ade6-ef0e55905d3a/download" title="Servicio de Salud de las Islas Baleares (IB-Salut): «Protocolo de atención y acompañamiento en el embarazo normal» (versión 1, abril de 2025; versión en castellano), en Docusalut, repositorio institucional de la Conselleria de Salut (hdl.handle.net/20.500.13003/24702). Anexo 6 «Suplementación farmacológica durante el embarazo», «Ácido fólico», p. 46. Verificado el 17/11/2026." rel="noopener" target="_blank">Font</a></li>
 <li><strong>Iode</strong>. Es recomana un suplement de 200 µg al dia durant tot l'embaràs (no si tens hipertiroïdisme). Pots no prendre'l si prens 2 o 3 racions de lactis al dia i sal iodada. <a class="fuente" href="https://docusalut.com/bitstreams/d392a4ae-8904-40aa-ade6-ef0e55905d3a/download" title="Servicio de Salud de las Islas Baleares (IB-Salut): «Protocolo de atención y acompañamiento en el embarazo normal» (versión 1, abril de 2025; versión en castellano), en Docusalut, repositorio institucional de la Conselleria de Salut (hdl.handle.net/20.500.13003/24702). Ficha 3, «Prescripción» («Yodo»), p. 16; anexo 6, «Yodo», p. 48. Verificado el 17/11/2026." rel="noopener" target="_blank">Font</a></li>
 <li><strong>Vitamina B12, vitamina D, ferro i calci</strong>. Si segueixes una dieta vegetariana o vegana, necessites suplement de vitamina B12. La vitamina D, el ferro i el calci no es prenen de manera rutinària: la vitamina D es valora si no et toca prou el sol, tens la pell fosca o obesitat. <a class="fuente" href="https://docusalut.com/bitstreams/d392a4ae-8904-40aa-ade6-ef0e55905d3a/download" title="Servicio de Salud de las Islas Baleares (IB-Salut): «Protocolo de atención y acompañamiento en el embarazo normal» (versión 1, abril de 2025; versión en castellano), en Docusalut, repositorio institucional de la Conselleria de Salut (hdl.handle.net/20.500.13003/24702). Anexo 6, «Calcio», p. 46, y «Hierro», «Vitamina B12» y «Vitamina D», p. 47. Verificado el 17/11/2026." rel="noopener" target="_blank">Font</a></li>
     </ul>
-    <h4>Què cal evitar</h4>
+    <h3>Què cal evitar</h3>
     <ul>
 <li><strong>Alcohol</strong>. No prenguis begudes alcohòliques ni productes que continguin alcohol: qualsevol quantitat té risc per al nadó. <a class="fuente" href="https://www.aesan.gob.es/dam/jcr:6f57a77f-541c-4c54-a124-543d65b1aaf1/alimentacion_segura_embarazo.pdf" title="AESAN: «Alimentación segura durante el embarazo. Consejos básicos para 40 semanas de tranquilidad», 2.ª edición (2024; NIPO en línea 236-24-004-7). Enlazado desde las preguntas frecuentes de la AESAN («Recomendaciones dietéticas para embarazadas»). «Alimentos y bebidas que debes evitar durante el embarazo», pág. 4, «Bebidas». Verificado el 17/11/2026." rel="noopener" target="_blank">Font</a></li>
 <li><strong>Tabac</strong>. Es recomana deixar de fumar del tot; al teu centre de salut et poden ajudar. <a class="fuente" href="https://portal.guiasalud.es/wp-content/uploads/2018/12/GPC_533_Embarazo_AETSA_compl.pdf" title="Ministerio de Sanidad, Servicios Sociales e Igualdad: Guía de práctica clínica de atención en el embarazo y puerperio. Guías de Práctica Clínica en el SNS, AETSA 2011/10 (edición de 2014; NIPO 680-13-122-7). Versión completa. Recomendaciones «Alcohol y tabaco durante el embarazo», pág. 34 (PDF 36). Verificado el 17/11/2026." rel="noopener" target="_blank">Font</a></li>
@@ -179,24 +190,27 @@
 <li><strong>Higiene a la cuina</strong>. Renta't les mans amb aigua calenta i sabó almenys 20 segons, cuina bé la carn i el peix (més de 70 ºC almenys 2 minuts al centre), reescalfa les sobres a aquesta temperatura i mantén la nevera a 5 ºC o menys. <a class="fuente" href="https://www.aesan.gob.es/dam/jcr:6f57a77f-541c-4c54-a124-543d65b1aaf1/alimentacion_segura_embarazo.pdf" title="AESAN: «Alimentación segura durante el embarazo. Consejos básicos para 40 semanas de tranquilidad», 2.ª edición (2024; NIPO en línea 236-24-004-7). Enlazado desde las preguntas frecuentes de la AESAN («Recomendaciones dietéticas para embarazadas»). «Recuerda estas normas básicas de manipulación higiénica», pág. 2, y «Precauciones…», pág. 3. Verificado el 17/11/2026." rel="noopener" target="_blank">Font</a></li>
 <li><strong>Aliments que cal evitar segons l'IB-Salut</strong>. A més del que diu l'AESAN: evita el cafè el primer trimestre i després pren menys de 200 mg de cafeïna al dia (2 tasses petites de cafè); els caps de gambes i llagostins i el cos dels crancs (cadmi); el fetge, el paté de fetge i el foie gras (excés de vitamina A); la carn de caça abatuda amb munició de plom; les algues, i l'aigua de pou o de cisterna si no saps si és potable. <a class="fuente" href="https://docusalut.com/bitstreams/d392a4ae-8904-40aa-ade6-ef0e55905d3a/download" title="Servicio de Salud de las Islas Baleares (IB-Salut): «Protocolo de atención y acompañamiento en el embarazo normal» (versión 1, abril de 2025; versión en castellano), en Docusalut, repositorio institucional de la Conselleria de Salut (hdl.handle.net/20.500.13003/24702). Anexo 9 «Alimentación segura durante el embarazo»: «Recomendaciones dietéticas generales», p. 58, y «Riesgos de infección», p. 59. Verificado el 17/11/2026." rel="noopener" target="_blank">Font</a></li>
     </ul>
-    <h4>Tràmits i permisos</h4>
+    <h3>Tràmits i permisos</h3>
     <p class="nota">Per a persones treballadores per compte d'altri (Estatut dels Treballadors). El funcionariat i les persones autònomes tenen una regulació pròpia.</p>
     <ul>
 <li><strong>Permís retribuït per a exàmens prenatals i preparació al part</strong>. Pots absentar-te de la feina, amb sou, el temps indispensable per als exàmens prenatals i la preparació al part que s'hagin de fer en horari de feina, avisant abans i justificant-ho. <a class="fuente" href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430" title="Real Decreto Legislativo 2/2015, de 23 de octubre, texto refundido de la Ley del Estatuto de los Trabajadores (texto consolidado, última actualización publicada el 21/10/2026). Artículo 37.3.f. Verificado el 17/11/2026." rel="noopener" target="_blank">Font</a></li>
 <li><strong>Risc durant l'embaràs</strong>. Si el teu lloc de treball pot afectar l'embaràs, l'empresa l'ha d'adaptar o canviar-te de lloc. Si no és possible, se suspèn el contracte amb una prestació del 100 % de la base reguladora fins al permís per naixement o la tornada a un lloc compatible. <a class="fuente" href="https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292" title="Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales (texto consolidado, última actualización publicada el 09/04/2026). Artículo 26.1 a 26.3. Verificado el 17/11/2026." rel="noopener" target="_blank">Font</a></li>
 <li><strong>Pots avançar part del permís per naixement</strong>. La mare biològica pot començar les 11 setmanes no obligatòries del permís fins a 4 setmanes abans de la data prevista del part. Comunica-ho a l'empresa amb almenys 15 dies d'antelació. <a class="fuente" href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430" title="Real Decreto Legislativo 2/2015, de 23 de octubre, texto refundido de la Ley del Estatuto de los Trabajadores (texto consolidado, última actualización publicada el 21/10/2026). Artículo 48.4, letra b y párrafo sobre la comunicación con 15 días de antelación. Verificado el 17/11/2026." rel="noopener" target="_blank">Font</a></li>
     </ul>
+    </details>
       <h2>I després del part: el calendari del teu nadó</h2>
       <p class="nota">A partir de la data probable de part. Quan neixi, torna a calcular-ho amb la data de naixement.</p>
     </div>
 
-
-    <h2 id="h-linea">Línia del temps (0-36 mesos)</h2>
+    <details class="apartado" id="h-linea">
+      <summary><h2>Línia del temps (0-36 mesos)</h2></summary>
     <p class="nota">Les dates són la primera en què toca cada cita segons l'edat; el dia concret te l'indica el teu centre de salut. El que ja ha passat apareix atenuat.</p>
     <p id="aviso-comunidad" class="aviso" hidden></p>
     <ol id="linea" class="linea"></ol>
+    </details>
 
-    <h2 id="h-tramites">Tràmits, permisos i escola</h2>
+    <details class="apartado" id="h-tramites">
+      <summary><h2>Tràmits, permisos i escola</h2></summary>
     <p class="nota">En els tràmits, la data és el final del termini.</p>
     <ol id="linea-tramites" class="linea"></ol>
     <h3>Sense termini fix</h3>
@@ -207,16 +221,20 @@
 <li><strong>Demanar l'abonament anticipat de la deducció per maternitat</strong>. Qui té dret a la deducció per maternitat pot demanar a l'Agència Tributària cobrar-la per avançat: 100 € al mes per cada fill, per transferència. Si hi ha canvis que afecten l'abonament, cal comunicar-los. <a class="fuente" href="https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820" title="Real Decreto 439/2007, de 30 de marzo, Reglamento del Impuesto sobre la Renta de las Personas Físicas (BOE, texto consolidado; última actualización publicada el 07/10/2026). Artículo 60.5. Verificado el 16/11/2026." rel="noopener" target="_blank">Font</a></li>
 <li><strong>DNI del nadó (opcional)</strong>. No és obligatori fins als 14 anys, però tots els espanyols tenen dret a obtenir-lo, també els nadons. <a class="fuente" href="https://www.boe.es/buscar/act.php?id=BOE-A-2005-21163" title="Real Decreto 1553/2005, de 23 de diciembre, por el que se regula la expedición del documento nacional de identidad y sus certificados de firma electrónica (BOE, texto consolidado). Artículo 2.1. Verificado el 16/11/2026." rel="noopener" target="_blank">Font</a></li>
     </ul>
+    </details>
 
-    <h2>Suplements i fluor</h2>
+    <details class="apartado">
+      <summary><h2>Suplements i fluor</h2></summary>
     <p class="nota">Només el que recomanen les fonts oficials. El producte i la dosi te'ls indica el pediatra. No hi ha una recomanació oficial de donar probiòtics a tots els nadons.</p>
     <ol id="linea-suplementos" class="linea"></ol>
     <ul class="pautas">
 <li><strong>Vitamina B12 si el nadó és vegetarià o vegà</strong>. Els nadons vegetarians i vegans han de prendre suplements de vitamina B12 de manera regular des que comencen l'alimentació complementària, o des del naixement si la mare que alleta no pren suplements de B12, i durant tota la vida. Es recomana la supervisió de l'alimentació per part d'un equip expert. <a class="fuente" href="https://aesan.gob.es/AECOSAN/docs/documentos/nutricion/entorno_escolar/ALIMENTACION_PRIMER_CICLO_EI.pdf" title="AESAN: Documento de consenso sobre la alimentación saludable y sostenible en el primer ciclo de Educación Infantil (2025, NIPO 236-25-031-0). Apartado 7 (alimentación vegetariana), pág. 35, y «Mensajes claves». Verificado el 16/11/2026." rel="noopener" target="_blank">Font</a></li>
 <li><strong>Pasta de dents amb fluor</strong>. Quan les dents comencen a sortir, raspalla-les amb un raspall infantil i pasta de 1000 ppm de fluor: fins als 3 anys, una capa molt fina de pasta, en el raspallat de la nit el primer any i després dels àpats a partir de l'any; a partir dels 3 anys, la quantitat d'un pèsol. <a class="fuente" href="https://www.san.gva.es/documents/d/salut-publica/cartilla-salud-infantil-esp_r4" title="Conselleria de Sanidad, Cartilla de Salud Infantil 2024 (castellano), enlazada desde la página del Programa de Supervisión de la Salud Infantil. «Cuida la salud de su boca y dientes», págs. 14-15. Verificado el 16/11/2026." rel="noopener" target="_blank">Font</a></li>
     </ul>
+    </details>
 
-    <h2 id="h-desarrollo">Desenvolupament de 0 a 18 mesos</h2>
+    <details class="apartado" id="h-desarrollo">
+      <summary><h2>Desenvolupament de 0 a 18 mesos</h2></summary>
     <p class="nota">Orientatiu: cada nadó va al seu ritme i és normal que faci algunes coses abans i altres després. Els nadons prematurs en queden fora: el seu desenvolupament el segueix el pediatra. Davant de qualsevol dubte, pregunta al teu pediatra o a la infermera a la revisió. Del «Calendario de desarrollo infantil» del Real Patronato sobre Discapacidad. Toca un període per a veure'l.</p>
     <details class="desarrollo" id="desarrollo-0-3m" data-desde="0" data-hasta="3">
       <summary>Fins als 3 mesos</summary>
@@ -273,14 +291,13 @@
       <p class="aviso-desarrollo">Si als 18 mesos encara no camina o desconeix el nom d'alguns objectes o persones familiars, consulteu el pediatra.</p>
       <p class="nota"><a class="fuente" href="https://gestiona3.madrid.org/bvirtual/BVCM051708.pdf" title="Consejería de Sanidad: «Documento de Salud Infantil» (cartilla), edición enero de 2026, última revisión diciembre de 2025 (BVCM051708). «Calendario de desarrollo infantil de 0 a 18 meses» (Real Patronato sobre Discapacidad), periodo de 14 a 18 meses, pág. 28. Verificado el 17/11/2026." rel="noopener" target="_blank">Font</a></p>
     </details>
+    </details>
 
-    <h2>Recomanacions de l'AEP no incloses en el calendari de la teva comunitat</h2>
+    <details class="apartado">
+      <summary><h2>Recomanacions de l'AEP no incloses en el calendari de la teva comunitat</h2></summary>
     <p class="aviso-aep">Recomanació de l'AEP, no inclosa en el calendari de la teva comunitat; consulta-ho amb el teu pediatra.</p>
     <ol id="linea-aep" class="linea"></ol>
-
-    <h2 id="h-anadir">Afegeix al teu calendari</h2>
-    <p><button type="button" id="descargar-ics">Descarrega el calendari (.ics)</button></p>
-    <p class="nota">El fitxer es crea al teu navegador i no passa per cap servidor. Inclou les cites que encara han de venir, amb la font i l'avís. A Apple Calendar i Outlook, obre'l amb doble clic; a Google Calendar, des de l'ordinador: Configuració → Importa i exporta → Importa. També pots afegir cada cita per separat amb l'enllaç «Afegeix a Google Calendar»: aquest enllaç porta a Google la data de la cita (mai la de naixement).</p>
+    </details>
   <aside class="apoyo">
     <p><strong>T'ha servit?</strong> Aquest web és gratuït, sense anuncis, i el fem entre molt pocs. Si vols donar-hi suport, convida'ns a un cafè.</p>
     <p><a class="boton-donar" href="https://ko-fi.com/calendariodelbebe" rel="noopener" target="_blank" data-contador="kofi-cafe-bloque">☕ Convida'ns a un cafè a Ko-fi</a></p>

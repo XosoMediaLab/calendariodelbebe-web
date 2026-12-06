@@ -116,10 +116,18 @@
   <section id="resultado" hidden>
     <p id="semana-actual" class="semana-actual" hidden></p>
     <nav class="saltos" aria-label="Egutegiaren atalak">
-      <a href="#h-vistazo">Begirada batean</a><a href="#h-linea">Hitzorduak</a><a href="#h-tramites">Izapideak</a><a href="#h-desarrollo">Garapena</a><a href="#h-anadir">Gehitu zure egutegian</a>
+      <a href="#h-anadir">Gehitu zure egutegian</a><a href="#h-vistazo">Begirada batean</a><a href="#h-linea">Hitzorduak</a><a href="#h-tramites">Izapideak</a><a href="#h-desarrollo">Garapena</a>
     </nav>
     <h2>Hurrengoa</h2>
     <div id="proximo" class="proximo"></div>
+
+    <div class="anadir" id="h-anadir">
+      <p><button type="button" id="descargar-ics">Deskargatu egutegia (.ics)</button></p>
+      <details class="anadir-como">
+        <summary>Gehitu zure egutegian</summary>
+        <p class="nota">Fitxategia zure nabigatzailean sortzen da eta ez da inolako zerbitzaritik pasatzen. Etortzeko dauden hitzorduak ditu, bakoitza bere iturriarekin eta oharrarekin. Apple Calendar-en eta Outlook-en, ireki klik bikoitzarekin; Google Calendar-en, ordenagailutik: Ezarpenak → Inportatu eta esportatu → Inportatu. Hitzordu bakoitza bere aldetik ere gehi dezakezu, «Gehitu Google Calendar-en» estekarekin: esteka horrek hitzorduaren data eramaten dio Googleri (inoiz ez jaiotza-data).</p>
+      </details>
+    </div>
 
     <h2 id="h-vistazo">Begirada batean</h2>
     <ol id="resumen-movil" class="resumen-movil"></ol>
@@ -138,12 +146,15 @@
     </details>
 
     <div id="bloque-embarazo" hidden>
-      <h2>Zure haurdunaldia, astez aste</h2>
+    <details class="apartado" id="h-embarazo">
+      <summary><h2>Zure haurdunaldia, astez aste</h2></summary>
       <p class="nota">Asteak zure azken hilekoaren lehen egunetik zenbatzen dira. Datak orientagarriak dira: hitzorduak emaginak eta zure osasun-zentroak ematen dizkizute. Kanpoan geratzen dira arriskuko haurdunaldiak eta bikiak: horietan, jarraipena zure taldeak zehazten du.</p>
       <p id="aviso-embarazo" class="aviso" hidden></p>
       <ol id="linea-embarazo" class="linea"></ol>
-      <h3>Haurdunaldi osoan</h3>
-    <h4>Bisitak eta probak</h4>
+    </details>
+    <details class="apartado">
+      <summary><h2>Haurdunaldi osoan</h2></summary>
+    <h3>Bisitak eta probak</h3>
     <ul>
 <li><strong>6 eta 9 bisita artean haurdunaldi osoan</strong>. Arrisku txikiko haurdunaldi batean 6 eta 9 bisita artean iradokitzen dira. Batez ere emaginak egiten ditu, zure familia-medikuarekin, ospitalearen laguntzarekin. <a class="fuente" href="https://portal.guiasalud.es/wp-content/uploads/2018/12/GPC_533_Embarazo_AETSA_compl.pdf" title="Ministerio de Sanidad, Servicios Sociales e Igualdad: Guía de práctica clínica de atención en el embarazo y puerperio. Guías de Práctica Clínica en el SNS, AETSA 2011/10 (edición de 2014; NIPO 680-13-122-7). Versión completa. Recomendaciones «Organización de los cuidados prenatales» y «Número de visitas», pág. 24 (PDF 26). Verificado el 17/11/2026." rel="noopener" target="_blank">Iturria</a></li>
 <li><strong>Infekzioen baheketa (zerbitzu-zorro komuna)</strong>. Haurdun dauden emakume guztiei eskaintzen zaie sifilisaren, GIBaren, B hepatitisaren eta B taldeko estreptokokoaren baheketa; C hepatitisarena, zikarena eta Chagasena, arriskua badago; eta errubeolarena eta barizelarena, txertoa edo gaixotasuna jasota ez badaude. <a class="fuente" href="https://www.boe.es/buscar/act.php?id=BOE-A-2006-16212" title="Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud (texto consolidado, última actualización publicada el 31/07/2026). Anexo I (cartera de salud pública), apartado 3.3.5.2. Verificado el 17/11/2026." rel="noopener" target="_blank">Iturria</a></li>
@@ -151,19 +162,19 @@
 <li><strong>Azukrearen proba (O'Sullivanen testa)</strong>. Haurdun dauden emakume guztiei eskaintzen zaie bigarren hiruhilekoan, eta lehenengoan ere bai arrisku-faktoreak badituzu (35 urte edo gehiago, obesitatea, lehen mailako senide bat diabetesarekin edo beste haurdunaldi batean diabetesa). Likido gozo bat hartzen duzu eta ordubetera odola ateratzen dizute. <a class="fuente" href="https://osasuneskola.osakidetza.eus/es/medialib/html/embarazo" title="Osakidetza, Osasun Eskola: curso «Embarazo» (temas «¡Enhorabuena, estás embarazada!», última actualización 17/06/2024; «Tabaco y alcohol en el embarazo», «Preparándome para el parto», «Salud bucodental en el embarazo» y «Preguntas frecuentes»; consultado el 17/11/2026). Preguntas frecuentes, «¿Qué es y para qué sirve la prueba de azúcar?». Verificado el 17/11/2026." rel="noopener" target="_blank">Iturria</a></li>
 <li><strong>Zure erditze-plana erregistratzea</strong>. Erditze-plana egiten baduzu, erditzeko data probablea baino hilabete bat lehenago erregistra dezakezu zure ospitaleko Pazientearen Arreta Zerbitzuan, zure Osasun Karpetan erantsi edo ospitalean eman erditzera joaten zarenean. <a class="fuente" href="https://osasuneskola.osakidetza.eus/es/medialib/html/embarazo" title="Osakidetza, Osasun Eskola: curso «Embarazo» (temas «¡Enhorabuena, estás embarazada!», última actualización 17/06/2024; «Tabaco y alcohol en el embarazo», «Preparándome para el parto», «Salud bucodental en el embarazo» y «Preguntas frecuentes»; consultado el 17/11/2026). Tema «Preparándome para el parto». Verificado el 17/11/2026." rel="noopener" target="_blank">Iturria</a></li>
     </ul>
-    <h4>Txertoak</h4>
+    <h3>Txertoak</h3>
     <ul>
 <li><strong>Haurdunaldian jartzen ez diren txertoak</strong>. Hirukoitz birikoa (elgorria, errubeola eta hazizitak) eta barizelaren txertoa ez dira haurdunaldian jartzen. Babestuta ez bazaude, erditu ondoren eskainiko dizkizute. <a class="fuente" href="https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/calendario/docs/CalendarioVacunacion_Todalavida.pdf" title="Ministerio de Sanidad: Calendario común de vacunación e inmunización a lo largo de toda la vida. Calendario recomendado año 2026 (aprobado por el Consejo Interterritorial del SNS el 12/12/2025). Notas (7) «Sarampión, rubeola y parotiditis» y (8) «Varicela», pág. 3; GPC 2014, recomendaciones «Vacunas durante el embarazo», págs. 31-32. Verificado el 17/11/2026." rel="noopener" target="_blank">Iturria</a></li>
 <li><strong>Gripea</strong>. Dosi bat edozein hiruhilekotan, hobe gripearen denboraldia hasi baino lehen. Haurdunaldian txertoa jarri ez bazenuen, erditu ondorengo 6 hilabeteetan. Kanpainaka doa: begiratu kanpainaren datak. <a class="fuente" href="https://www.euskadi.eus/contenidos/informacion/manual_vacunaciones/es_def/adjuntos/MANUAL-VACUNACIONES-2024-189-199.pdf" title="Departamento de Salud: Manual de vacunaciones (edición de 2024), capítulo 5 «Vacunación en la embarazada», págs. 189-199 (enlazado hoy desde la página «Manual de vacunaciones» de euskadi.eus). «Vacuna de gripe inactivada», p. 190 (PDF 2), y tabla 1, p. 192 (PDF 4). Verificado el 17/11/2026." rel="noopener" target="_blank">Iturria</a></li>
 <li><strong>COVID-19</strong>. Dosi bat edozein hiruhilekotan, ahal dela bigarrenean, aurretik txertoa jarri ez baduzu ere; utzi gutxienez 3 hilabete azken dositik edo infekziotik. Haurdunaldian txertoa jarri ez bazenuen, erditu ondorengo 6 hilabeteetan. Begiratu kanpainaren datak. <a class="fuente" href="https://www.euskadi.eus/contenidos/informacion/covid_vac_grupos/es_def/adjuntos/ESTRATEGIA-VACUNACION-COVID-EUSKADI_2026-2027.pdf" title="Dirección de Salud Pública y Adicciones, Departamento de Salud: «Estrategia de vacunación COVID-19. Sistema Sanitario de Euskadi. Actualizado en octubre de 2026» (bilingüe; firmada el 09/10/2026). «Población diana», punto 5 («Embarazadas en cualquier trimestre de gestación, preferiblemente durante el 2º trimestre»), p. 3; «Recomendación», p. 3. Verificado el 17/11/2026." rel="noopener" target="_blank">Iturria</a></li>
     </ul>
-    <h4>Osagarriak</h4>
+    <h3>Osagarriak</h3>
     <ul>
 <li><strong>Iodoa</strong>. Erabili gatz iododuna. Iodo-osagarria dietarekin gomendatutakora iristen ez bazara bakarrik iradokitzen da (3 esneki-errazio eta 2 g gatz iododun egunean). Haurdunaldia baino lehen ez da modu sistematikoan gomendatzen. <a class="fuente" href="https://portal.guiasalud.es/wp-content/uploads/2018/12/GPC_533_Embarazo_AETSA_compl.pdf" title="Ministerio de Sanidad, Servicios Sociales e Igualdad: Guía de práctica clínica de atención en el embarazo y puerperio. Guías de Práctica Clínica en el SNS, AETSA 2011/10 (edición de 2014; NIPO 680-13-122-7). Versión completa. Recomendaciones «Suplementación farmacológica con yodo», pág. 33 (PDF 35); consulta preconcepcional, «Nutrición» y «Suplementos farmacológicos», págs. 22-23. Verificado el 17/11/2026." rel="noopener" target="_blank">Iturria</a></li>
 <li><strong>Burdina, multibitaminak eta A bitamina</strong>. Ez da gomendatzen burdina edo multibitamina-konplexuak ohiko moduan hartzea. Saihestu 2.500 UI (750 µg) baino gehiagoko A bitamina-osagarriak. Hartu zure osasun-zentroan esaten dizkizuten osagarriak bakarrik. <a class="fuente" href="https://portal.guiasalud.es/wp-content/uploads/2018/12/GPC_533_Embarazo_AETSA_compl.pdf" title="Ministerio de Sanidad, Servicios Sociales e Igualdad: Guía de práctica clínica de atención en el embarazo y puerperio. Guías de Práctica Clínica en el SNS, AETSA 2011/10 (edición de 2014; NIPO 680-13-122-7). Versión completa. Recomendaciones «Suplementación farmacológica con hierro» y «… con complejos multivitamínicos», pág. 33 (PDF 35). Verificado el 17/11/2026." rel="noopener" target="_blank">Iturria</a></li>
 <li><strong>Azido folikoa</strong>. 0,4 mg egunean, sorkuntza baino hilabete bat lehenagotik eta lehen hiru hilabeteetan. Tubo neuralaren akatsen aurrekariak, diabetesa, obesitatea edo epilepsiaren aurkako tratamendua badituzu, dosia 5 mg-koa da eta 3 hilabete lehenago hasten da: zure osasun-zentroan esango dizute. <a class="fuente" href="https://www.euskadi.eus/contenidos/informacion/cevime_infac_2025/es_def/adjuntos/INFAC_Vol_33_6_embarazo.pdf" title="Departamento de Salud (CEVIME): INFAC, volumen 33, n.º 6, 2025, «Uso de medicamentos en el embarazo». «Anemia y estados carenciales», «Ácido fólico», p. 61 (PDF 3). Verificado el 17/11/2026." rel="noopener" target="_blank">Iturria</a></li>
     </ul>
-    <h4>Zer saihestu</h4>
+    <h3>Zer saihestu</h3>
     <ul>
 <li><strong>Merkurio asko duten arrainak</strong>. Saihestu ezpata-arraina, hegalaburra (Thunnus thynnus), marrazoa (gazona, marrajoa, mielga, katuarraina eta tintorera) eta lutxoa. Gainerako arrainak bai: 3 edo 4 errazio astean, arrain zuriak eta urdinak txandakatuz. <a class="fuente" href="https://www.aesan.gob.es/dam/jcr:37655af5-1ba6-4a9e-a756-79a51810aac7/RECOMENDACIONES_consumo_pescado_MERCURIO_AESAN_WEB.pdf" title="AESAN: Recomendaciones de consumo de pescado por presencia de mercurio (2019; NIPO en línea 732-19-013-6). Tabla «Población vulnerable: mujeres embarazadas…» y «Especies», pág. 1. Verificado el 17/11/2026." rel="noopener" target="_blank">Iturria</a></li>
 <li><strong>Esne gordina eta pasteurizatu gabeko gazta freskoak edo bigunak</strong>. Esne gordina eta gazta freskoak edo ore bigunekoak (brie, camembert, Burgos motakoa, latindarrak, mozzarella, urdinak), etiketak esne pasteurizatuz eginak direla esaten ez badu. Kendu azala gazta guztiei eta saihestu industrian xerratutako edo birrindutakoak. <a class="fuente" href="https://www.aesan.gob.es/dam/jcr:6f57a77f-541c-4c54-a124-543d65b1aaf1/alimentacion_segura_embarazo.pdf" title="AESAN: «Alimentación segura durante el embarazo. Consejos básicos para 40 semanas de tranquilidad», 2.ª edición (2024; NIPO en línea 236-24-004-7). Enlazado desde las preguntas frecuentes de la AESAN («Recomendaciones dietéticas para embarazadas»). «Alimentos y bebidas que debes evitar durante el embarazo», pág. 4, «Alimentos crudos» y «Otros alimentos». Verificado el 17/11/2026." rel="noopener" target="_blank">Iturria</a></li>
@@ -175,7 +186,7 @@
 <li><strong>Higienea sukaldean</strong>. Garbitu eskuak ur beroarekin eta xaboiarekin gutxienez 20 segundoz, egin ondo haragia eta arraina (70 ºC baino gehiago, gutxienez 2 minutuz erdialdean), berotu soberakinak tenperatura horretara eta eduki hozkailua 5 ºC-an edo gutxiagora. <a class="fuente" href="https://www.aesan.gob.es/dam/jcr:6f57a77f-541c-4c54-a124-543d65b1aaf1/alimentacion_segura_embarazo.pdf" title="AESAN: «Alimentación segura durante el embarazo. Consejos básicos para 40 semanas de tranquilidad», 2.ª edición (2024; NIPO en línea 236-24-004-7). Enlazado desde las preguntas frecuentes de la AESAN («Recomendaciones dietéticas para embarazadas»). «Recuerda estas normas básicas de manipulación higiénica», pág. 2, y «Precauciones…», pág. 3. Verificado el 17/11/2026." rel="noopener" target="_blank">Iturria</a></li>
 <li><strong>Alkohola, tabakoa eta beste drogak</strong>. Alkoholari dagokionez, haurdunaldian kontsumo seguru bakarra zero da. Erretzeari uzteko une ona da, eta beste pertsonen kea saihesteko; zure osasun-zentroan lagun diezazukete. Beste drogarik kontsumitzen baduzu, bilatu laguntza profesionala lehenbailehen. <a class="fuente" href="https://osasuneskola.osakidetza.eus/es/medialib/html/embarazo" title="Osakidetza, Osasun Eskola: curso «Embarazo» (temas «¡Enhorabuena, estás embarazada!», última actualización 17/06/2024; «Tabaco y alcohol en el embarazo», «Preparándome para el parto», «Salud bucodental en el embarazo» y «Preguntas frecuentes»; consultado el 17/11/2026). Tema «Tabaco y alcohol en el embarazo». Verificado el 17/11/2026." rel="noopener" target="_blank">Iturria</a></li>
     </ul>
-    <h4>Izapideak eta baimenak</h4>
+    <h3>Izapideak eta baimenak</h3>
     <p class="nota">Besteren konturako langileentzat (Langileen Estatutua). Funtzionarioek eta langile autonomoek beren araudia dute.</p>
     <ul>
 <li><strong>Ordaindutako baimena jaio aurreko azterketetarako eta erditzeko prestaketarako</strong>. Lanetik joan zaitezke, soldatarekin, jaio aurreko azterketetarako eta erditzeko prestaketarako ezinbestekoa den denboran, lan-orduetan izan behar badute, aldez aurretik abisatuta eta justifikatuta. <a class="fuente" href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430" title="Real Decreto Legislativo 2/2015, de 23 de octubre, texto refundido de la Ley del Estatuto de los Trabajadores (texto consolidado, última actualización publicada el 21/10/2026). Artículo 37.3.f. Verificado el 17/11/2026." rel="noopener" target="_blank">Iturria</a></li>
@@ -183,17 +194,20 @@
 <li><strong>Jaiotzagatiko baimenaren zati bat aurreratu dezakezu</strong>. Ama biologikoak baimenaren derrigorrezkoak ez diren 11 asteak erditzeko aurreikusitako data baino 4 aste lehenagotik has ditzake. Jakinarazi enpresari gutxienez 15 egun lehenago. <a class="fuente" href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430" title="Real Decreto Legislativo 2/2015, de 23 de octubre, texto refundido de la Ley del Estatuto de los Trabajadores (texto consolidado, última actualización publicada el 21/10/2026). Artículo 48.4, letra b y párrafo sobre la comunicación con 15 días de antelación. Verificado el 17/11/2026." rel="noopener" target="_blank">Iturria</a></li>
 <li><strong>Galdetu zein pediatra izango duen zure haurrak</strong>. Azken hiruhilekoan, galdetu zure osasun-zentroan zein pediatra dagokion zure haurrari eta nola eskatzen den lehen kontsulta. Eraman beti zurekin haurdunaren kartilla. <a class="fuente" href="https://www.osakidetza.euskadi.eus/contenidos/informacion/osk_osaesk_embarazo/es_def/adjuntos/Guia-embarazo-preconcepcion-parto-y-puerperio-saludable.pdf" title="Departamento de Salud del Gobierno Vasco: «Guía del embarazo, preconcepción, parto y puerperio saludable», 1.ª edición, abril de 2017 (la enlaza hoy el curso «Embarazo» de Osasun Eskola). «Revisiones y cuidados médicos», p. 38 (PDF 40). Verificado el 17/11/2026." rel="noopener" target="_blank">Iturria</a></li>
     </ul>
+    </details>
       <h2>Eta erditu ondoren: zure haurraren egutegia</h2>
       <p class="nota">Erditzeko data probabletik abiatuta. Jaiotzen denean, kalkulatu berriro jaiotza-datarekin.</p>
     </div>
 
-
-    <h2 id="h-linea">Denbora-lerroa (0-36 hilabete)</h2>
+    <details class="apartado" id="h-linea">
+      <summary><h2>Denbora-lerroa (0-36 hilabete)</h2></summary>
     <p class="nota">Datak hitzordu bakoitza adinaren arabera dagokion lehen eguna dira; egun zehatza zure osasun-zentroak ematen dizu. Iragandakoa ahulduta agertzen da.</p>
     <p id="aviso-comunidad" class="aviso" hidden></p>
     <ol id="linea" class="linea"></ol>
+    </details>
 
-    <h2 id="h-tramites">Izapideak, baimenak eta eskola</h2>
+    <details class="apartado" id="h-tramites">
+      <summary><h2>Izapideak, baimenak eta eskola</h2></summary>
     <p class="nota">Izapideetan, data epearen amaiera da.</p>
     <ol id="linea-tramites" class="linea"></ol>
     <h3>Epe finkorik gabe</h3>
@@ -204,16 +218,20 @@
 <li><strong>Amatasunagatiko kenkariaren aurreko ordainketa eskatzea</strong>. Amatasunagatiko kenkaria jasotzeko eskubidea duenak Zerga Agentziari aurrez ordaintzeko eska diezaioke: 100 € hilean seme-alaba bakoitzeko, transferentzia bidez. Ordainketari eragiten dion zerbait aldatzen bada, jakinarazi egin behar da. <a class="fuente" href="https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820" title="Real Decreto 439/2007, de 30 de marzo, Reglamento del Impuesto sobre la Renta de las Personas Físicas (BOE, texto consolidado; última actualización publicada el 07/10/2026). Artículo 60.5. Verificado el 16/11/2026." rel="noopener" target="_blank">Iturria</a></li>
 <li><strong>Haurraren NANa (aukerakoa)</strong>. Ez da derrigorrezkoa 14 urte bete arte, baina espainiar guztiek dute eskubidea hura emateko, haurtxoek ere bai. <a class="fuente" href="https://www.boe.es/buscar/act.php?id=BOE-A-2005-21163" title="Real Decreto 1553/2005, de 23 de diciembre, por el que se regula la expedición del documento nacional de identidad y sus certificados de firma electrónica (BOE, texto consolidado). Artículo 2.1. Verificado el 16/11/2026." rel="noopener" target="_blank">Iturria</a></li>
     </ul>
+    </details>
 
-    <h2>Osagarriak eta fluorra</h2>
+    <details class="apartado">
+      <summary><h2>Osagarriak eta fluorra</h2></summary>
     <p class="nota">Iturri ofizialek gomendatzen dutena bakarrik. Produktua eta dosia pediatrak esango dizkizu. Ez dago haur guztiei probiotikoak emateko gomendio ofizialik.</p>
     <ol id="linea-suplementos" class="linea"></ol>
     <ul class="pautas">
 <li><strong>B12 bitamina, haurra begetarianoa edo beganoa bada</strong>. Haur begetarianoek eta beganoek B12 bitamina-osagarriak hartu behar dituzte aldizka, elikadura osagarria hasten dutenetik, edo jaiotzatik, edoskitzen duen amak B12 osagarririk hartzen ez badu, eta bizitza osoan. Gomendatzen da talde aditu batek haien elikadura gainbegiratzea. <a class="fuente" href="https://aesan.gob.es/AECOSAN/docs/documentos/nutricion/entorno_escolar/ALIMENTACION_PRIMER_CICLO_EI.pdf" title="AESAN: Documento de consenso sobre la alimentación saludable y sostenible en el primer ciclo de Educación Infantil (2025, NIPO 236-25-031-0). Apartado 7 (alimentación vegetariana), pág. 35, y «Mensajes claves». Verificado el 16/11/2026." rel="noopener" target="_blank">Iturria</a></li>
 <li><strong>Fluordun hortzorea</strong>. Hortzak atera bezain laster, garbitu itzazu haurrentzako eskuila batekin eta 1000 ppm fluorreko hortzorearekin: 3 urte bete arte, hortzore-arrasto bat, lehen urtean gaueko garbiketan eta urtebetetik aurrera otordu ondoren; 3 urtetik aurrera, ilar baten neurrikoa. <a class="fuente" href="https://www.san.gva.es/documents/d/salut-publica/cartilla-salud-infantil-esp_r4" title="Conselleria de Sanidad, Cartilla de Salud Infantil 2024 (castellano), enlazada desde la página del Programa de Supervisión de la Salud Infantil. «Cuida la salud de su boca y dientes», págs. 14-15. Verificado el 16/11/2026." rel="noopener" target="_blank">Iturria</a></li>
     </ul>
+    </details>
 
-    <h2 id="h-desarrollo">Garapena 0 eta 18 hilabete artean</h2>
+    <details class="apartado" id="h-desarrollo">
+      <summary><h2>Garapena 0 eta 18 hilabete artean</h2></summary>
     <p class="nota">Orientagarria da: haur bakoitzak bere erritmoa du, eta normala da gauza batzuk lehenago egitea eta beste batzuk geroago. Haur goiztiarrak kanpoan geratzen dira: haien garapenaren jarraipena pediatrak egiten du. Edozein zalantza baduzu, galdetu zure pediatrari edo erizainari osasun-azterketan. Real Patronato sobre Discapacidad erakundearen «Calendario de desarrollo infantil» agiritik hartua. Sakatu aldi bat ikusteko.</p>
     <details class="desarrollo" id="desarrollo-0-3m" data-desde="0" data-hasta="3">
       <summary>3 hilabete bete arte</summary>
@@ -270,14 +288,13 @@
       <p class="aviso-desarrollo">18 hilabeterekin oraindik ibiltzen ez bada edo objektu edo pertsona ezagun batzuen izena ez badaki, kontsultatu zure pediatrarekin.</p>
       <p class="nota"><a class="fuente" href="https://gestiona3.madrid.org/bvirtual/BVCM051708.pdf" title="Consejería de Sanidad: «Documento de Salud Infantil» (cartilla), edición enero de 2026, última revisión diciembre de 2025 (BVCM051708). «Calendario de desarrollo infantil de 0 a 18 meses» (Real Patronato sobre Discapacidad), periodo de 14 a 18 meses, pág. 28. Verificado el 17/11/2026." rel="noopener" target="_blank">Iturria</a></p>
     </details>
+    </details>
 
-    <h2>Zure erkidegoko egutegian sartzen ez diren AEPren gomendioak</h2>
+    <details class="apartado">
+      <summary><h2>Zure erkidegoko egutegian sartzen ez diren AEPren gomendioak</h2></summary>
     <p class="aviso-aep">AEPren gomendioa, zure erkidegoko egutegian sartzen ez dena; galdetu zure pediatrari.</p>
     <ol id="linea-aep" class="linea"></ol>
-
-    <h2 id="h-anadir">Gehitu zure egutegian</h2>
-    <p><button type="button" id="descargar-ics">Deskargatu egutegia (.ics)</button></p>
-    <p class="nota">Fitxategia zure nabigatzailean sortzen da eta ez da inolako zerbitzaritik pasatzen. Etortzeko dauden hitzorduak ditu, bakoitza bere iturriarekin eta oharrarekin. Apple Calendar-en eta Outlook-en, ireki klik bikoitzarekin; Google Calendar-en, ordenagailutik: Ezarpenak → Inportatu eta esportatu → Inportatu. Hitzordu bakoitza bere aldetik ere gehi dezakezu, «Gehitu Google Calendar-en» estekarekin: esteka horrek hitzorduaren data eramaten dio Googleri (inoiz ez jaiotza-data).</p>
+    </details>
   <aside class="apoyo">
     <p><strong>Baliagarria izan zaizu?</strong> Webgune hau doakoa da, iragarkirik gabea, eta oso gutxi gara egiten dugunak. Lagundu nahi baduzu, gonbidatu gaitzazu kafe batera.</p>
     <p><a class="boton-donar" href="https://ko-fi.com/calendariodelbebe" rel="noopener" target="_blank" data-contador="kofi-cafe-bloque">☕ Gonbidatu kafe batera Ko-fin</a></p>
