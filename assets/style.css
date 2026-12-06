@@ -553,7 +553,7 @@ main h2 { margin-top: 2.2rem; }
 }
 
 /* Resultados en el móvil: el botón del .ics justo después de «Lo próximo» y cada apartado largo,
-   plegado tras su título (en pantallas anchas el JS los abre). */
+   plegado tras su título, también en pantallas anchas. */
 .anadir { background: var(--acento-claro); border: 1px solid #cfe9e3; border-radius: 14px; padding: .8rem 1rem; margin: 1rem 0 .4rem; }
 .anadir p { margin: 0; }
 .anadir #descargar-ics { width: 100%; font-size: 1.02rem; }

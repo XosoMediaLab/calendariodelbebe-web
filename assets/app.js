@@ -1685,12 +1685,9 @@
     var verGrafico = document.getElementById("ver-grafico");
     // En pantallas anchas el gráfico va abierto; en el móvil, plegado tras el resumen.
     if (verGrafico && window.matchMedia && window.matchMedia("(min-width: 40.01rem)").matches) verGrafico.open = true;
-    // Apartados de la página de resultados: en el móvil, plegados (solo se ve «Lo próximo», el botón
-    // del calendario y el resumen); en pantallas anchas, abiertos. Los saltos del menú los abren.
+    // Apartados de la página de resultados: plegados en el móvil y en el ordenador (se ve «Lo
+    // próximo», el botón del calendario y el resumen o el gráfico). Los saltos del menú los abren.
     var apartados = document.querySelectorAll("details.apartado");
-    if (window.matchMedia && window.matchMedia("(min-width: 40.01rem)").matches) {
-      apartados.forEach(function (d) { d.open = true; });
-    }
     document.querySelectorAll(".saltos a").forEach(function (a) {
       a.addEventListener("click", function () {
         var destino = document.getElementById(a.getAttribute("href").slice(1));
