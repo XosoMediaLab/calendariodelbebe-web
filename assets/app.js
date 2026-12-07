@@ -1578,7 +1578,7 @@
       if (entrada.value) calcular();
     }
 
-    function cargarComunidad(id, archivo) {
+    function cargarComunidad(id, archivo, ev) {
       var fallo = function () {
         error.textContent = t("No se han podido cargar los datos de esa comunidad. Comprueba la conexión y vuelve a intentarlo.");
         resultado.hidden = true;
@@ -1589,7 +1589,7 @@
         return r.json();
       }).then(function (c) {
         datos.comunidades[id] = c;
-        calcular();
+        calcular(ev);
       }).catch(fallo);
     }
 
@@ -1616,7 +1616,7 @@
       // Los datos de las demás comunidades no van en la página: se cargan al elegirlas.
       var elegida = datos.comunidades[comunidad.value];
       if (elegida && elegida.archivo) {
-        cargarComunidad(comunidad.value, elegida.archivo);
+        cargarComunidad(comunidad.value, elegida.archivo, ev);
         return;
       }
       var n = modo === "embarazo" && referencia.value === "fur" ? fppDesdeFUR(f, datos) : f;
@@ -1678,7 +1678,18 @@
       pintarVista(ultimaVista, document.getElementById("vista"));
       document.getElementById("vista-nota-embarazo").hidden = modo !== "embarazo";
       abrirDesarrollo(mesesDesde(n, hoy));
-      if (ev && ev.type === "submit" && resultado.scrollIntoView) resultado.scrollIntoView({ block: "start" });
+      // Al pulsar «Ver el calendario», bajar hasta el resultado (también cuando los datos de la
+      // comunidad llegan después), dejando sitio a la barra fija de arriba.
+      if (ev && ev.type === "submit") irAlResultado();
+    }
+
+    function irAlResultado() {
+      var barra = document.querySelector(".barra");
+      var alto = barra && getComputedStyle(barra).position === "sticky" ? barra.getBoundingClientRect().height : 0;
+      var y = resultado.getBoundingClientRect().top + (window.pageYOffset || 0) - alto - 12;
+      var suave = !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+      try { window.scrollTo({ top: Math.max(0, y), behavior: suave ? "smooth" : "auto" }); }
+      catch (e) { window.scrollTo(0, Math.max(0, y)); }
     }
 
     form.addEventListener("submit", calcular);

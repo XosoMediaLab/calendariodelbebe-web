@@ -570,3 +570,150 @@ details.apartado[open] > summary::after { content: "−"; }
 details.apartado[open] { padding-bottom: 1rem; }
 @media (min-width: 40.01rem) { details.apartado > summary h2 { font-size: 1.4rem; } }
 @media print { details.apartado > summary::after { display: none; } }
+
+/* ======================================================================================
+   Pauta común de las webs del estudio (issue 122, aprobada por Josep el 07/12/2026).
+   Letra Inter guardada en la web, titulares grandes con una palabra en etiqueta coral,
+   escenario de color con el producto de verdad, banda de cifras, tarjetas con cabecera
+   ilustrada, «Cómo funciona» y cajas de colores fijos. Va al final: manda sobre lo anterior.
+   ====================================================================================== */
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 300 450; font-display: swap; src: url("fuentes/Inter-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 451 650; font-display: swap; src: url("fuentes/Inter-SemiBold.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 651 900; font-display: swap; src: url("fuentes/Inter-ExtraBold.woff2") format("woff2"); }
+:root {
+  --titulos: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --coral: #e8664a;
+  --coral-oscuro: #c94d33;
+  --tinta: #10302e;
+  --radio: 18px;
+  --sombra: 0 1px 2px rgba(16, 48, 46, .05), 0 8px 24px rgba(16, 48, 46, .07);
+  --sombra-alta: 0 2px 6px rgba(16, 48, 46, .07), 0 20px 44px rgba(16, 48, 46, .13);
+  /* Cajas de contenido: siempre los mismos colores en guías, páginas y herramientas. */
+  --caja-oficial: #eaf2fd; --caja-oficial-borde: #2a78d6;      /* azul: dato oficial */
+  --caja-explica: #e6f5ef; --caja-explica-borde: #1baf7a;      /* verde: explicación */
+  --caja-aviso: #fff0e8; --caja-aviso-borde: #e8664a;          /* rojo anaranjado: advertencia */
+  --caja-dato: #fff6dd; --caja-dato-borde: #e3a417;            /* ámbar: dato o curiosidad */
+}
+body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 16.5px; }
+h1, h2, h3 { font-family: var(--titulos); }
+h1 { font-weight: 800; letter-spacing: -.035em; line-height: 1.04; font-size: clamp(2rem, 1.4rem + 2.6vw, 3rem); }
+h2 { font-weight: 800; letter-spacing: -.025em; line-height: 1.12; font-size: clamp(1.35rem, 1.15rem + .8vw, 1.75rem); }
+h3 { font-weight: 700; letter-spacing: -.01em; }
+.logo { font-family: var(--titulos); letter-spacing: -.02em; }
+
+/* Barra: una sola fila también en el móvil (el menú se desliza de lado). */
+@media (max-width: 40rem) {
+  .barra { position: sticky; }
+  .menu { display: flex; grid-template-columns: none; width: calc(100% + 1.5rem); margin: 0 -.75rem; padding: 0 .75rem .1rem; gap: .3rem; }
+  .menu a { flex: none; padding: .34rem .8rem; font-size: .86rem; background: #fff; border: 1px solid var(--borde); }
+}
+
+/* Etiqueta en píldora con punto de color, encima del titular. */
+.etiqueta { justify-self: start; align-self: start; width: fit-content; display: inline-flex; align-items: center; gap: .5rem; margin: 0 0 1.1rem; padding: .32rem .85rem .32rem .7rem; border-radius: 999px; background: #fff; border: 1px solid var(--borde); box-shadow: var(--sombra); font-size: .84rem; font-weight: 600; color: var(--acento-oscuro); }
+.etiqueta-punto { width: .55rem; height: .55rem; border-radius: 50%; background: var(--coral); box-shadow: 0 0 0 4px rgba(232, 102, 74, .18); flex: none; }
+
+/* Portada: titular grande con la palabra destacada en etiqueta coral. */
+.inicio .cabecera { background: radial-gradient(70% 80% at 0% 0%, #e2f3ee 0%, rgba(226, 243, 238, 0) 60%), var(--fondo); border-bottom: 0; }
+.inicio .cabecera h1 { font-size: clamp(2.5rem, 1.6rem + 3.6vw, 3.75rem); line-height: 1.02; margin-bottom: 1rem; }
+.destacado { display: inline-block; background: var(--coral); color: #fff; padding: 0 .2em .04em; margin: .04em 0; border-radius: .26em; transform: rotate(-1.5deg); box-shadow: 0 8px 18px rgba(232, 102, 74, .28); }
+.inicio .intro { font-size: 1.12rem; line-height: 1.55; max-width: 34rem; }
+.botones-portada { display: flex; flex-wrap: wrap; gap: .7rem; margin: 1.5rem 0 0; }
+.boton { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; padding: .85rem 1.45rem; border-radius: 16px; background: var(--acento); color: #fff; font-weight: 700; text-decoration: none; box-shadow: 0 10px 24px rgba(23, 118, 111, .28); transition: transform .12s ease, box-shadow .15s ease; }
+.boton:hover { color: #fff; transform: translateY(-1px); box-shadow: 0 14px 30px rgba(23, 118, 111, .32); }
+.boton-claro { background: #fff; color: var(--acento-oscuro); border: 1px solid var(--borde); box-shadow: var(--sombra); }
+.boton-claro:hover { color: var(--acento-oscuro); background: #fff; }
+.inicio .sellos { margin: 1.2rem 0 0; }
+.inicio .sellos li { background: none; border: 0; padding: 0 .9rem 0 0; font-size: .88rem; color: var(--suave); }
+.inicio .sellos li::before { content: ""; display: inline-block; width: .95rem; height: .95rem; margin-right: .35rem; vertical-align: -.15rem; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2317766f' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7'/%3E%3C/svg%3E") center / contain no-repeat; }
+.idiomas a::before { content: none; }
+
+/* Escenario de color: panel con degradado, puntos sutiles y aro coral; dentro, la calculadora. */
+.escenario { position: relative; border-radius: 28px; padding: 1.1rem; margin-top: 1.6rem; overflow: hidden;
+  background: radial-gradient(circle, rgba(255, 255, 255, .13) 1.2px, transparent 1.6px) 0 0 / 18px 18px, linear-gradient(140deg, #1f8f86 0%, #17766f 45%, #0f5551 100%); box-shadow: var(--sombra-alta); isolation: isolate; }
+.escenario-fondo { position: absolute; inset: 0; z-index: -1; border-radius: inherit; overflow: hidden; }
+.escenario-aro { position: absolute; width: 15rem; height: 15rem; right: -5rem; bottom: -6rem; border-radius: 50%; border: 22px solid var(--coral); opacity: .85; }
+.escenario .formulario { position: relative; max-width: none; margin: 0; border: 0; border-radius: 20px; box-shadow: 0 24px 50px rgba(5, 40, 38, .35); }
+.flotante { display: none; }
+@media (min-width: 62rem) {
+  .inicio .cabecera-dentro { max-width: 74rem; grid-template-columns: minmax(0, 1fr) minmax(0, 32rem); column-gap: 3.5rem; padding-top: 3.6rem; padding-bottom: 3.6rem; }
+  .inicio .cabecera-dentro > .escenario { grid-column: 2; grid-row: 1 / span 8; align-self: center; margin: 0; padding: 4.2rem 2rem 2rem; overflow: visible; }
+  .escenario { background-clip: padding-box; }
+  .flotante { display: flex; flex-direction: column; gap: .1rem; position: absolute; z-index: 2; background: #fff; border-radius: 16px; padding: .7rem 1rem .75rem; box-shadow: var(--sombra-alta); font-size: .82rem; line-height: 1.35; max-width: 17rem; }
+  .flotante strong { font-size: .92rem; color: var(--tinta); }
+  .flotante span { color: var(--suave); }
+  .flotante em { font-style: normal; }
+  .f-vacuna { top: -1.3rem; left: -2.2rem; padding-left: 2.2rem; transform: rotate(-2deg); }
+  .f-punto { position: absolute; left: .9rem; top: .95rem; width: .65rem; height: .65rem; border-radius: 50%; background: var(--coral); box-shadow: 0 0 0 4px rgba(232, 102, 74, .18); }
+  .f-ics { top: .9rem; right: -1.6rem; padding-left: 2.6rem; transform: rotate(2deg); }
+  .f-icono { position: absolute; left: .8rem; top: .8rem; width: 1.3rem; height: 1.3rem; border-radius: 6px; background: var(--acento-claro) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2317766f' stroke-width='2.4' stroke-linecap='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='3'/%3E%3Cpath d='M3 10h18M8 3v4M16 3v4'/%3E%3C/svg%3E") center / .9rem no-repeat; }
+  .escenario-aro { width: 18rem; height: 18rem; right: -4rem; bottom: -5rem; }
+  .escenario .formulario { grid-template-columns: 1fr; }
+}
+@media (max-width: 40rem) {
+  .inicio .cabecera h1 { font-size: 2.5rem; }
+  .inicio .intro { font-size: 1.02rem; }
+  .botones-portada .boton { flex: 1 1 100%; }
+  .inicio .cabecera-dentro > .sellos { order: 0; }
+  .escenario { margin: 1.3rem -.4rem 0; padding: .7rem; border-radius: 24px; }
+  .escenario-aro { width: 10rem; height: 10rem; border-width: 16px; right: -4rem; bottom: -4.5rem; }
+}
+
+/* Banda de cifras: fondo oscuro, cuatro cifras reales en el color de acento. */
+.cifras { background: var(--tinta); color: #cfe3df; margin: 3rem calc(50% - 50vw) 0; padding: 2.4rem 1rem; }
+.cifras ul { list-style: none; margin: 0 auto; padding: 0; max-width: 64rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem 1.2rem; }
+@media (min-width: 52rem) { .cifras ul { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.cifras strong { display: block; font-family: var(--titulos); font-size: clamp(2.2rem, 1.6rem + 2vw, 3rem); font-weight: 800; letter-spacing: -.04em; line-height: 1; color: #ff9a80; }
+.cifras span { display: block; margin-top: .4rem; font-size: .9rem; line-height: 1.4; }
+
+/* Tarjetas de «Más herramientas» con cabecera ilustrada en degradado suave (en las listas largas se quedan compactas). */
+.herramientas .tarjetas { gap: 1.1rem; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); }
+.herramientas .tarjeta a { padding: 6.2rem 1.25rem 1.25rem; border-radius: 20px; overflow: hidden; }
+.herramientas .tarjeta a::before { left: 0; top: 0; width: 100%; height: 5rem; border-radius: 0; background-size: 2.4rem; background-position: 1.25rem center; background-color: var(--acento-claro); }
+.herramientas .t-calendario a::before { background-color: #dff1ec; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2317766f' stroke-width='1.8' stroke-linecap='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='3'/%3E%3Cpath d='M3 10h18M8 3v4M16 3v4'/%3E%3C/svg%3E"), linear-gradient(120deg, #e8f6f2, #cfeae3); }
+.herramientas .t-meses a::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232a78d6' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M4 19V9M10 19V5M16 19v-7M22 19H2'/%3E%3C/svg%3E"), linear-gradient(120deg, #eef4fd, #dbe8fb); }
+.herramientas .t-presupuesto a::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e8664a' stroke-width='1.8' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M15 8.5a4 4 0 1 0 0 7M7 11h6M7 13.5h6'/%3E%3C/svg%3E"), linear-gradient(120deg, #fff4ef, #ffe1d6); }
+.herramientas .t-imprimibles a::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236250d6' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M7 8V3h10v5M7 17H4v-6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v6h-3'/%3E%3Crect x='7' y='14' width='10' height='7' rx='1'/%3E%3C/svg%3E"), linear-gradient(120deg, #f5f2ff, #e6e0fb); }
+.herramientas .t-guias a::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b7791f' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z'/%3E%3Cpath d='M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5M9 8h7M9 11.5h5'/%3E%3C/svg%3E"), linear-gradient(120deg, #fff8e6, #fbe9bd); }
+.herramientas .tarjeta a::before { background-repeat: no-repeat, no-repeat; background-position: 1.25rem center, 0 0; background-size: 2.4rem, 100% 100%; }
+.herramientas .tarjeta strong { font-size: 1.12rem; letter-spacing: -.015em; color: var(--tinta); }
+.herramientas .tarjeta a::after { content: "→"; margin-top: auto; padding-top: .5rem; font-weight: 700; color: var(--acento); transition: transform .15s ease; }
+.herramientas .tarjeta a:hover::after { transform: translateX(4px); }
+
+/* «Cómo funciona»: tres pasos con el número en un cuadrado redondeado. */
+.pasos { margin-top: 3rem; }
+.pasos ol { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 1rem; }
+@media (min-width: 46rem) { .pasos ol { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.pasos li { background: #fff; border: 1px solid var(--borde); border-radius: 20px; padding: 1.2rem 1.2rem 1rem; box-shadow: var(--sombra); }
+.paso-num { display: inline-flex; align-items: center; justify-content: center; width: 2.8rem; height: 2.8rem; border-radius: 14px; background: var(--acento); color: #fff; font-family: var(--titulos); font-weight: 800; font-size: 1.35rem; box-shadow: 0 8px 18px rgba(23, 118, 111, .25); }
+.pasos strong { display: block; margin-top: .8rem; font-size: 1.08rem; letter-spacing: -.015em; }
+.pasos p { margin: .3rem 0 0; color: var(--suave); font-size: .94rem; line-height: 1.5; }
+
+/* Páginas interiores: cabecera clara y fila de datos en píldoras. */
+.cabecera:not(.inicio .cabecera) { background: linear-gradient(180deg, #edf7f4 0%, var(--fondo) 100%); border-bottom: 0; }
+.fila-datos { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem; padding: 0; margin: 1.1rem 0 0; }
+.cabecera:not(.inicio .cabecera) + main, .cabecera + main { padding-top: .6rem; }
+.fila-datos li { background: #fff; border: 1px solid var(--borde); border-radius: 999px; padding: .2rem .75rem; font-size: .8rem; font-weight: 600; color: var(--suave); }
+.fila-datos li:first-child { color: var(--acento-oscuro); border-color: #cfe9e3; background: var(--acento-claro); }
+
+/* Cajas de colores fijos. */
+.aviso { background: var(--caja-aviso); border: 1px solid #fbd6c6; border-left: 4px solid var(--caja-aviso-borde); border-radius: 14px; }
+.aviso::before { background: var(--caja-aviso-borde); }
+.aviso-aep { background: var(--caja-dato); border: 1px solid #f3dc9c; border-left: 4px solid var(--caja-dato-borde); border-radius: 14px; }
+.cta { background: var(--caja-explica); border: 1px solid #c4e8d9; border-radius: 14px; }
+
+/* Botones y tarjetas redondeados, con más aire entre bloques. */
+button { border-radius: 14px; }
+.formulario button[type="submit"] { background: var(--coral); box-shadow: 0 10px 22px rgba(232, 102, 74, .3); border-radius: 14px; }
+.modo button { border-radius: 999px; }
+.evento, .tabla, .formulario { border-radius: 18px; }
+main h2 { margin-top: 2.8rem; }
+.pie { background: var(--tinta); }
+
+/* Widget e impresión: sin decoración. */
+.widget .escenario { background: none; box-shadow: none; padding: 0; margin: 0; }
+.widget .escenario-fondo, .widget .flotante, .widget .botones-portada, .widget .etiqueta { display: none; }
+@media print {
+  .escenario { background: none; box-shadow: none; padding: 0; }
+  .escenario-fondo, .flotante, .botones-portada, .etiqueta, .cifras, .pasos, .fila-datos { display: none; }
+  .destacado { background: none; color: inherit; box-shadow: none; transform: none; padding: 0; }
+}
