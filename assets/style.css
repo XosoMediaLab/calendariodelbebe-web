@@ -742,3 +742,4 @@ main h2 { margin-top: 2.8rem; }
 @media print { .idioma { display: none; } }
 /* Con el selector de idioma, en pantallas medianas «Apoya el proyecto» se queda en la taza para que quepa el menú. */
 @media (min-width: 40.01rem) and (max-width: 92rem) { .apoya span { display: none; } }
+.nota-traduccion { font-size: .92rem; color: var(--suave); margin: .2rem 0 .6rem; }
