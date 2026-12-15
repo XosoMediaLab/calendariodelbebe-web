@@ -5845,9 +5845,9 @@
      "fuente": "https://www.scsalud.es/documents/20117/179286/PROTOCOLO%20CAMPA%C3%91A%20VACUNACION%20GRIPE%202026-2027.report.pdf/d9f6e6c2-64f6-bebb-4e19-0abbe4da7b43",
      "fuente_colegios": {
       "apartado": "«Guía informativa de inmunización frente a la gripe en población infantil para padres 2026-27», apartados «Qué edades incluye la vacunación en los centros escolares» y «Qué tienes que hacer para que tu hijo pueda ser vacunado en el centro escolar»; recuadro «Pedir cita» de la página",
-      "documento": "Consejería de Salud de Cantabria, Portal de Vacunación: «Gripe y COVID», temporada 2026-27, con el «Enlace interactivo con los grupos de población para Gripe 2026-27» y la «Guía informativa de inmunización frente a la gripe en población infantil para padres 2026-27» (consultada el 17/11/2026)",
+      "documento": "Consejería de Salud de Cantabria, Portal de Vacunación: «Gripe y COVID», temporada 2026-27, con el «Enlace interactivo con los grupos de población para Gripe 2026-27» y la «Guía informativa de inmunización frente a la gripe en población infantil para padres 2026-27» (consultada el 15/12/2026)",
       "fuente": "https://www.scsalud.es/campana-de-inmunizacion-gripe-covid",
-      "verificado": "2026-11-17"
+      "verificado": "2026-12-15"
      },
      "id": "gripe-2026-2027",
      "inicio": "2026-10-12",
@@ -5882,7 +5882,7 @@
    "cribados": [
     {
      "apartado": "Apartados «Población diana», «Prueba de cribado» («La toma de la muestra se realiza entre las 48 y las 72 horas de vida del bebé»), «Resultados de la prueba» y «Enfermedades que se pueden detectar…» (22 patologías)",
-     "documento": "Consejería de Salud de Cantabria: «Programa de cribado neonatal de enfermedades congénitas en prueba de talón» (consultada el 17/11/2026)",
+     "documento": "Consejería de Salud de Cantabria: «Programa de cribado neonatal de enfermedades congénitas en prueba de talón» (consultada el 15/12/2026)",
      "edad_desde": {
       "horas": 48
      },
@@ -5894,11 +5894,11 @@
      "nombre": "Prueba del talón (cribado neonatal de enfermedades congénitas)",
      "nota": "Unas gotas de sangre del talón, entre las 48 y las 72 horas de vida, donde haya nacido el bebé (también si nace en casa). Detecta 22 enfermedades. Hace falta el consentimiento por escrito de la familia. Si todo es normal, el resultado llega por carta en unas dos o tres semanas.",
      "tipo": "rango",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Apartados «Un nuevo programa de cribado neonatal» y «Prueba de cribado: pulsioximetría» («El cribado de DCCC se realiza a partir de las 24 horas y antes de 72 horas desde el nacimiento»)",
-     "documento": "Consejería de Salud de Cantabria: «Programa de cribado neonatal de cardiopatías congénitas críticas» (consultada el 17/11/2026)",
+     "documento": "Consejería de Salud de Cantabria: «Programa de cribado neonatal de cardiopatías congénitas críticas» (consultada el 15/12/2026)",
      "edad_desde": {
       "horas": 24
      },
@@ -5910,11 +5910,11 @@
      "nombre": "Pulsioximetría (cribado de cardiopatías congénitas críticas)",
      "nota": "Un sensor en la mano y el pie derechos mide el oxígeno de la sangre; no duele. En la maternidad, entre las 24 y las 72 horas del nacimiento, con el consentimiento de la familia. Si el parto es en casa, el pediatra deriva al bebé a su hospital en las primeras 72 horas.",
      "tipo": "rango",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Apartados «Población diana» y «Niveles de exploración» (primer nivel: «a partir de las 24 horas de vida del recién nacido y antes del alta»; segundo y tercer nivel)",
-     "documento": "Consejería de Salud de Cantabria: «Programa de cribado neonatal de hipoacusia» (consultada el 17/11/2026)",
+     "documento": "Consejería de Salud de Cantabria: «Programa de cribado neonatal de hipoacusia» (consultada el 15/12/2026)",
      "edad": {
       "horas": 24
      },
@@ -5923,14 +5923,14 @@
      "nombre": "Prueba de audición (cribado de hipoacusia)",
      "nota": "Potenciales evocados auditivos automáticos, en la maternidad, a partir de las 24 horas de vida y antes del alta. Si no se supera, antes del alta se toma una muestra de orina para el cribado de citomegalovirus congénito y la prueba se repite en Neonatología del Hospital Valdecilla antes de los 15 días de vida; el diagnóstico definitivo, antes de los 3 meses.",
      "tipo": "edad",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     }
    ],
    "de_autoridad": "de la Consejería",
    "embarazo": [
     {
      "apartado": "Apartado «Embarazo» → «Si ya estás embarazada» («Acude cuanto antes a tu Centro de Salud…»; «Si todo evoluciona normalmente 8 o 10 consultas suelen ser suficientes… La frecuencia de las visitas es mayor al final de la gestación»)",
-     "documento": "Consejería de Salud de Cantabria, Salud de las mujeres: «Embarazo, Parto y Nacimiento» (consultada el 21/11/2026)",
+     "documento": "Consejería de Salud de Cantabria, Salud de las mujeres: «Embarazo, Parto y Nacimiento» (consultada el 15/12/2026)",
      "fuente": "https://www.scsalud.es/embarazo-parto-y-nacimiento-ciudadania",
      "fuente_extra": {
       "apartado": "«¿Cuántas visitas de embarazo tendré que realizar?» («entre 8 o 10 visitas suelen ser suficientes»), p. 4 del PDF",
@@ -5943,7 +5943,7 @@
      "nombre": "Entre 8 y 10 consultas en todo el embarazo",
      "nota": "Si todo va bien, suelen bastar entre 8 y 10 consultas, más seguidas al final del embarazo. Las lleva la matrona o tu médico o médica de familia del centro de salud; si aparece alguna complicación, te remiten al hospital. Pide cita en tu centro de salud en cuanto sepas que estás embarazada.",
      "tipo": "visita",
-     "verificado": "2026-11-21"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Apartado «Controles durante el embarazo» → «¿En qué consisten estos controles?» → «Primera Consulta Prenatal», p. 42",
@@ -5958,7 +5958,7 @@
     },
     {
      "apartado": "Apartado «¿Cómo se puede conocer durante el embarazo si el bebé tiene una anomalía cromosómica?» («Este análisis se realiza alrededor de las 10 semanas de gestación»; «en la ecografía de control del primer trimestre entre las 11 y 13 semanas de gestación») y «¿Qué es el estudio de ADN fetal en sangre materna?»",
-     "documento": "Consejería de Salud de Cantabria, Salud de las mujeres: «Embarazo, Parto y Nacimiento» (consultada el 21/11/2026)",
+     "documento": "Consejería de Salud de Cantabria, Salud de las mujeres: «Embarazo, Parto y Nacimiento» (consultada el 15/12/2026)",
      "fuente": "https://www.scsalud.es/embarazo-parto-y-nacimiento-ciudadania",
      "fuente_extra": {
       "apartado": "«¿A quién va a ofrecerse la prueba combinada del primer trimestre?» y «¿En qué consiste…?» (análisis «alrededor de las 10 semanas», translucencia nucal «entre las 11 y 13 semanas»), p. 5 del PDF",
@@ -5976,11 +5976,11 @@
       "semanas": 13
      },
      "tipo": "prueba",
-     "verificado": "2026-11-21"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Apartado «¿Cómo se puede conocer durante el embarazo si el bebé tiene una anomalía cromosómica?» («la ecografía de control del primer trimestre entre las 11 y 13 semanas de gestación»)",
-     "documento": "Consejería de Salud de Cantabria, Salud de las mujeres: «Embarazo, Parto y Nacimiento» (consultada el 21/11/2026)",
+     "documento": "Consejería de Salud de Cantabria, Salud de las mujeres: «Embarazo, Parto y Nacimiento» (consultada el 15/12/2026)",
      "fuente": "https://www.scsalud.es/embarazo-parto-y-nacimiento-ciudadania",
      "fuente_extra": {
       "apartado": "«¿Para qué sirven las ecografías que me van a realizar?» («se aconseja la realización de 3 ecografías»; la primera «entre las 11-14 semanas»), p. 5 del PDF",
@@ -5998,7 +5998,7 @@
       "semanas": 13
      },
      "tipo": "prueba",
-     "verificado": "2026-11-21"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "«¿Para qué sirven las ecografías que me van a realizar?» («La segunda ecografía, se realiza alrededor de las 20 semanas»), p. 5 del PDF",
@@ -6040,7 +6040,7 @@
     },
     {
      "apartado": "Apartado «Prepararse para la Maternidad y Paternidad» («El desarrollo de este Programa lo lleva a cabo la matrona en el Centro de Salud a través de sesiones grupales»)",
-     "documento": "Consejería de Salud de Cantabria, Salud de las mujeres: «Embarazo, Parto y Nacimiento» (consultada el 21/11/2026)",
+     "documento": "Consejería de Salud de Cantabria, Salud de las mujeres: «Embarazo, Parto y Nacimiento» (consultada el 15/12/2026)",
      "fuente": "https://www.scsalud.es/embarazo-parto-y-nacimiento-ciudadania",
      "fuente_extra": {
       "apartado": "«¿Qué es el Programa de Preparación para la Maternidad y Paternidad?», p. 43, y tabla «Contenido de las Sesiones» («La realización de las sesiones está condicionada a las características de la población de cada Zona de Salud»), p. 44",
@@ -6053,11 +6053,11 @@
      "nombre": "Programa de Preparación para la Maternidad y Paternidad",
      "nota": "Lo da la matrona de tu centro de salud en sesiones de grupo, a las que puede ir tu pareja: cambios y cuidados del embarazo, el parto, el contacto piel con piel, la lactancia, el puerperio y los cuidados del bebé. Las sesiones dependen de cada zona de salud.",
      "tipo": "prueba",
-     "verificado": "2026-11-21"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Visor del calendario común 2026, columna «PRE NATAL», ventana que se abre al pulsar la fila «Difteria, tétanos, tosferina (DTPa, dTpa, Td)» → «Prenatal (dTpa)» («Una dosis de dTpa en cada embarazo a partir de la 27 semana de gestación»)",
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "fuente": "https://www.scsalud.es/portal-de-vacunacion",
      "id": "cnt-emb-dtpa",
      "nombre": "Tos ferina (dTpa)",
@@ -6067,13 +6067,13 @@
      },
      "semana_hasta": null,
      "tipo": "vacuna",
-     "verificado": "2026-11-21"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Visor del calendario común 2026, columna «PRE NATAL», ventana que se abre al pulsar la fila «Gripe» → «Prenatal» («En temporada de gripe se vacunará a embarazadas en cualquier trimestre de gestación»)",
      "campana": "gripe",
      "cualquier_trimestre": true,
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "fuente": "https://www.scsalud.es/portal-de-vacunacion",
      "fuente_extra": {
       "apartado": "Apartado 2.1, punto 4 («Todas las embarazadas en cualquier trimestre de gestación y mujeres durante el puerperio (hasta los 6 meses tras el parto y que no se hayan vacunado durante el embarazo)»), p. 4 del PDF; apartado 3.1 a) (Flucelvax en «Mujeres embarazadas»), p. 5 del PDF",
@@ -6107,9 +6107,9 @@
      "fuente": "https://www.scsalud.es/documents/d/guest/10-662-triptico-acido-folico-web-2017-1?download=true",
      "fuente_extra": {
       "apartado": "Apartado «Embarazo» → «Si estáis planificando un embarazo» («toma de un suplemento de ácido fólico al menos 1 mes antes de la concepción»)",
-      "documento": "Consejería de Salud de Cantabria, Salud de las mujeres: «Embarazo, Parto y Nacimiento» (consultada el 21/11/2026)",
+      "documento": "Consejería de Salud de Cantabria, Salud de las mujeres: «Embarazo, Parto y Nacimiento» (consultada el 15/12/2026)",
       "fuente": "https://www.scsalud.es/embarazo-parto-y-nacimiento-ciudadania",
-      "verificado": "2026-11-21"
+      "verificado": "2026-12-15"
      },
      "id": "cnt-emb-acido-folico",
      "nombre": "Ácido fólico",
@@ -6152,9 +6152,9 @@
      "fuente": "https://www.scsalud.es/documents/20117/179286/PROTOCOLO%20CAMPA%C3%91A%20VACUNACION%20GRIPE%202026-2027.report.pdf/d9f6e6c2-64f6-bebb-4e19-0abbe4da7b43",
      "fuente_web": {
       "apartado": "Recuadro «Pedir cita» («Contacta con tu centro de salud»; «Acude a tu centro de salud») y «Enlace interactivo con los grupos de población para Gripe 2026-27» («Mujeres embarazadas en cualquier trimestre de gestación y mujeres durante el puerperio»)",
-      "documento": "Consejería de Salud de Cantabria, Portal de Vacunación: «Gripe y COVID», temporada 2026-27, con el «Enlace interactivo con los grupos de población para Gripe 2026-27» y la «Guía informativa de inmunización frente a la gripe en población infantil para padres 2026-27» (consultada el 17/11/2026)",
+      "documento": "Consejería de Salud de Cantabria, Portal de Vacunación: «Gripe y COVID», temporada 2026-27, con el «Enlace interactivo con los grupos de población para Gripe 2026-27» y la «Guía informativa de inmunización frente a la gripe en población infantil para padres 2026-27» (consultada el 15/12/2026)",
       "fuente": "https://www.scsalud.es/campana-de-inmunizacion-gripe-covid",
-      "verificado": "2026-11-21"
+      "verificado": "2026-12-15"
      },
      "id": "gripe-embarazo-2026-2027",
      "inicio": "2026-10-12",
@@ -6436,7 +6436,7 @@
    "vacunas": [
     {
      "apartado": "Tabla del calendario 2026, página 1 del visor: fila «Hepatitis B», columna «0 meses» (HB)",
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "edad": {
       "meses": 0
      },
@@ -6456,11 +6456,11 @@
      "nota": "Dosis de recién nacido, antes del alta de la maternidad. Después siguen las dosis de hepatitis B de la hexavalente (2, 4 y 11 meses).",
      "siglas": "HB",
      "tipo": "edad",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Tabla del calendario 2026, página 1 del visor: filas «Poliomielitis» (VPI), «Difteria, tétanos, tosferina» (DTPa), «Haemophilus Influenza B» (Hib) y «Hepatitis B» (HB), columnas 2, 4 y 11 meses",
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "edad": {
       "meses": 2
      },
@@ -6485,11 +6485,11 @@
      "nota": "",
      "siglas": "DTPa-VPI-Hib-HB",
      "tipo": "edad",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Tabla del calendario 2026, página 1 del visor: filas «Poliomielitis» (VPI), «Difteria, tétanos, tosferina» (DTPa), «Haemophilus Influenza B» (Hib) y «Hepatitis B» (HB), columnas 2, 4 y 11 meses",
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "edad": {
       "meses": 4
      },
@@ -6514,11 +6514,11 @@
      "nota": "",
      "siglas": "DTPa-VPI-Hib-HB",
      "tipo": "edad",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Tabla del calendario 2026, página 1 del visor: filas «Poliomielitis» (VPI), «Difteria, tétanos, tosferina» (DTPa), «Haemophilus Influenza B» (Hib) y «Hepatitis B» (HB), columnas 2, 4 y 11 meses",
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "edad": {
       "meses": 11
      },
@@ -6543,11 +6543,11 @@
      "nota": "Refuerzo.",
      "siglas": "DTPa-VPI-Hib-HB",
      "tipo": "edad",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Tabla del calendario 2026, página 1 del visor: fila «Enfermedad neumocócica», columnas 2, 4, 6 y 11 meses (VNC)",
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "edad": {
       "meses": 2
      },
@@ -6567,11 +6567,11 @@
      "nota": "",
      "siglas": "VNC20",
      "tipo": "edad",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Tabla del calendario 2026, página 1 del visor: fila «Enfermedad neumocócica», columnas 2, 4, 6 y 11 meses (VNC)",
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "edad": {
       "meses": 4
      },
@@ -6591,14 +6591,14 @@
      "nota": "",
      "siglas": "VNC20",
      "tipo": "edad",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Tabla del calendario 2026, página 1 del visor: fila «Enfermedad neumocócica», columnas 2, 4, 6 y 11 meses (VNC)",
      "condicion": {
       "cumple_edad_desde": "2024-08-19"
      },
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "edad": {
       "meses": 6
      },
@@ -6618,11 +6618,11 @@
      "nota": "La dosis de los 6 meses se pone desde el 19/08/2024, con la vacuna 20-valente.",
      "siglas": "VNC20",
      "tipo": "edad",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Tabla del calendario 2026, página 1 del visor: fila «Enfermedad neumocócica», columnas 2, 4, 6 y 11 meses (VNC)",
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "edad": {
       "meses": 11
      },
@@ -6642,14 +6642,14 @@
      "nota": "Refuerzo.",
      "siglas": "VNC20",
      "tipo": "edad",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Tabla del calendario, página 2 del visor: fila «Rotavirus», columnas 2, 4 y 6 meses (RV)",
      "condicion": {
       "nacidos_desde": "2025-01-01"
      },
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "edad": {
       "meses": 2
      },
@@ -6669,14 +6669,14 @@
      "nota": "Oral (RotaTeq), 3 dosis. Sistemática para los nacidos desde el 01/01/2025. La primera dosis no puede ponerse después de las 12 semanas de vida y la tercera, después de las 32.",
      "siglas": "RV",
      "tipo": "edad",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Tabla del calendario, página 2 del visor: fila «Rotavirus», columnas 2, 4 y 6 meses (RV)",
      "condicion": {
       "nacidos_desde": "2025-01-01"
      },
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "edad": {
       "meses": 4
      },
@@ -6696,14 +6696,14 @@
      "nota": "Oral (RotaTeq), 3 dosis. Sistemática para los nacidos desde el 01/01/2025. La primera dosis no puede ponerse después de las 12 semanas de vida y la tercera, después de las 32.",
      "siglas": "RV",
      "tipo": "edad",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Tabla del calendario, página 2 del visor: fila «Rotavirus», columnas 2, 4 y 6 meses (RV)",
      "condicion": {
       "nacidos_desde": "2025-01-01"
      },
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "edad": {
       "meses": 6
      },
@@ -6723,14 +6723,14 @@
      "nota": "Oral (RotaTeq), 3 dosis. Sistemática para los nacidos desde el 01/01/2025. La primera dosis no puede ponerse después de las 12 semanas de vida y la tercera, después de las 32.",
      "siglas": "RV",
      "tipo": "edad",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Tabla del calendario 2026, página 1 del visor: fila «Enfermedad meningocócica», columnas 2, 4 y 12 meses (MenB)",
      "condicion": {
       "nacidos_desde": "2023-01-01"
      },
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "edad": {
       "meses": 2
      },
@@ -6750,14 +6750,14 @@
      "nota": "Sistemática para los nacidos desde el 01/01/2023 (Bexsero).",
      "siglas": "MenB",
      "tipo": "edad",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Tabla del calendario 2026, página 1 del visor: fila «Enfermedad meningocócica», columnas 2, 4 y 12 meses (MenB)",
      "condicion": {
       "nacidos_desde": "2023-01-01"
      },
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "edad": {
       "meses": 4
      },
@@ -6777,14 +6777,14 @@
      "nota": "Sistemática para los nacidos desde el 01/01/2023 (Bexsero).",
      "siglas": "MenB",
      "tipo": "edad",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Tabla del calendario 2026, página 1 del visor: fila «Enfermedad meningocócica», columnas 2, 4 y 12 meses (MenB)",
      "condicion": {
       "nacidos_desde": "2023-01-01"
      },
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "edad": {
       "meses": 12
      },
@@ -6804,14 +6804,14 @@
      "nota": "Sistemática para los nacidos desde el 01/01/2023 (Bexsero).",
      "siglas": "MenB",
      "tipo": "edad",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Tabla del calendario 2026, página 1 del visor: fila «Enfermedad meningocócica», columnas 4 y 12 meses (MenACWY)",
      "condicion": {
       "cumple_edad_desde": "2026-02-01"
      },
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "edad": {
       "meses": 4
      },
@@ -6831,14 +6831,14 @@
      "nota": "Desde el 01/02/2026 sustituye a la vacuna del meningococo C a los 4 y a los 12 meses. Quien ya recibió la MenC según el calendario de su momento está bien vacunado y no necesita otra dosis.",
      "siglas": "MenACWY",
      "tipo": "edad",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Tabla del calendario 2026, página 1 del visor: fila «Enfermedad meningocócica», columnas 4 y 12 meses (MenACWY)",
      "condicion": {
       "cumple_edad_desde": "2026-02-01"
      },
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "edad": {
       "meses": 12
      },
@@ -6858,11 +6858,11 @@
      "nota": "Desde el 01/02/2026 sustituye a la vacuna del meningococo C a los 4 y a los 12 meses. Quien ya recibió la MenC según el calendario de su momento está bien vacunado y no necesita otra dosis.",
      "siglas": "MenACWY",
      "tipo": "edad",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Tabla del calendario 2026, página 1 del visor: fila «Sarampión, rubeóla, parotiditis», columnas 12 meses y 3-4 años (TV)",
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "edad": {
       "meses": 12
      },
@@ -6878,11 +6878,11 @@
      "nota": "Primera dosis.",
      "siglas": "TV",
      "tipo": "edad",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Tabla del calendario 2026, página 1 del visor: fila «Varicela», columnas 15 meses y 3-4 años (VVZ)",
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "edad": {
       "meses": 15
      },
@@ -6896,11 +6896,11 @@
      "nota": "Primera dosis.",
      "siglas": "VVZ",
      "tipo": "edad",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Tabla del calendario 2026, página 1 del visor: fila «Sarampión, rubeóla, parotiditis», columnas 12 meses y 3-4 años (TV); Tabla del calendario 2026, página 1 del visor: fila «Varicela», columnas 15 meses y 3-4 años (VVZ)",
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "edad_desde": {
       "meses": 36
      },
@@ -6920,12 +6920,12 @@
      "nota": "Segunda dosis de triple vírica y segunda de varicela, entre los 3 y los 4 años (el calendario no da una edad exacta).",
      "siglas": "TV + VVZ",
      "tipo": "rango",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Tabla del calendario 2026, página 1 del visor: fila «Gripe», columnas 6, 11, 12 y 15 meses y 3-4 años",
      "campana": "gripe",
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "edad_desde": {
       "meses": 6
      },
@@ -6945,21 +6945,21 @@
      },
      "fuente_edades": {
       "apartado": "«Enlace interactivo con los grupos de población para Gripe 2026-27»: «Población infantil entre 6 meses y 59 meses de edad»",
-      "documento": "Consejería de Salud de Cantabria, Portal de Vacunación: «Gripe y COVID», temporada 2026-27, con el «Enlace interactivo con los grupos de población para Gripe 2026-27» y la «Guía informativa de inmunización frente a la gripe en población infantil para padres 2026-27» (consultada el 17/11/2026)",
+      "documento": "Consejería de Salud de Cantabria, Portal de Vacunación: «Gripe y COVID», temporada 2026-27, con el «Enlace interactivo con los grupos de población para Gripe 2026-27» y la «Guía informativa de inmunización frente a la gripe en población infantil para padres 2026-27» (consultada el 15/12/2026)",
       "fuente": "https://www.scsalud.es/campana-de-inmunizacion-gripe-covid",
-      "verificado": "2026-11-17"
+      "verificado": "2026-12-15"
      },
      "id": "gripe",
      "nombre": "Gripe",
      "nota": "Una dosis por temporada. El calendario y los grupos de población de la Consejería la indican de los 6 a los 59 meses; en la campaña 2026-2027 el protocolo la amplía a la población infantil de 6 meses a 8 años (ver campaña).",
      "siglas": "Gripe",
      "tipo": "campaña",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "Tabla del calendario, página 2 del visor: fila «Virus Respiratorio Sincitial», columnas 0, 2, 4 y 6 meses (VRS)",
      "campana": "vrs",
-     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 17/11/2026)",
+     "documento": "Consejería de Salud del Gobierno de Cantabria, Portal de Vacunación: «Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026» (visor enlazado en «Calendarios de vacunación → Calendario común»; consultado el 15/12/2026)",
      "enfermedades": [
       "bronquiolitis por virus respiratorio sincitial"
      ],
@@ -6970,7 +6970,7 @@
      "nota": "No es una vacuna sino un anticuerpo monoclonal (nirsevimab, Beyfortus). Para los menores de 6 meses al inicio de la temporada y los recién nacidos durante la temporada.",
      "siglas": "AcVRS",
      "tipo": "campaña",
-     "verificado": "2026-11-17"
+     "verificado": "2026-12-15"
     }
    ],
    "vacunas_aep": [
@@ -7097,23 +7097,23 @@
       "apartado": "«Es importante que la muestra de sangre se obtenga entre las primeras 48 y 72 horas tras el parto. Si durante la estancia en el hospital no se ha hecho la prueba del talón, los padres deberán acudir a su centro de salud […] el mismo día del alta hospitalaria», urgencias del centro de salud en fin de semana o festivo y «Pasados unos días, recibirán en su domicilio los resultados de la prueba»",
       "documento": "Consejería de Sanidad: folleto «Programa de cribado neonatal de enfermedades congénitas en prueba de talón. Prueba del talón en los recién nacidos» (2026)",
       "fuente": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/documentos/paginas/archivos/folleto_prueba_talon_2026.pdf",
-      "verificado": "2026-11-22"
+      "verificado": "2026-12-15"
      },
      "fuente_web": {
       "apartado": "Texto del programa («se realiza a niños y niñas recién nacidos en las primeras 48 a 72 horas de vida»)",
-      "documento": "SESCAM, web de Sanidad de Castilla-La Mancha: «Programa de cribado neonatal de enfermedades congénitas en prueba de talón» (consultada el 22/11/2026)",
+      "documento": "SESCAM, web de Sanidad de Castilla-La Mancha: «Programa de cribado neonatal de enfermedades congénitas en prueba de talón» (consultada el 15/12/2026)",
       "fuente": "https://sanidad.castillalamancha.es/ciudadanos/salud-publica/metabolopatias",
-      "verificado": "2026-11-22"
+      "verificado": "2026-12-15"
      },
      "id": "cribado-talon",
      "nombre": "Prueba del talón (cribado neonatal de enfermedades congénitas)",
      "nota": "Unas gotas de sangre del talón, entre las 48 y las 72 horas de vida, en el hospital o, si ya os han dado el alta, en el centro de salud: pide cita el mismo día del alta (si está cerrado, en el servicio de urgencias del centro de salud). Los resultados llegan a casa.",
      "tipo": "rango",
-     "verificado": "2026-11-22"
+     "verificado": "2026-12-15"
     },
     {
      "apartado": "«La realización de la prueba de otoemisiones acústicas (OEA) a partir de las 48 horas de vida permite detectar la mayor parte de los déficits auditivos»",
-     "documento": "SESCAM, web de Sanidad de Castilla-La Mancha: «Programa de Detección Precoz de Hipoacusia Neonatal» (consultada el 22/11/2026)",
+     "documento": "SESCAM, web de Sanidad de Castilla-La Mancha: «Programa de Detección Precoz de Hipoacusia Neonatal» (consultada el 15/12/2026)",
      "edad": {
       "horas": 48
      },
@@ -7122,13 +7122,13 @@
       "apartado": "Apartados «¿Dónde se realiza la prueba?» («en la maternidad antes del alta hospitalaria a todos los recién nacidos, preferiblemente a partir de las 48 horas de vida») y «¿Cómo interpretar el resultado?» (repetición «en el plazo de un mes»)",
       "documento": "Servicio de Salud de Castilla-La Mancha: díptico «Detección precoz de hipoacusias en recién nacidos» (enlazado como «Programa de Detección Precoz de Hipoacusia Neonatal»; PDF modificado el 10/10/2025)",
       "fuente": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/documentos/paginas/archivos/fhipoacusia_0.pdf",
-      "verificado": "2026-11-22"
+      "verificado": "2026-12-15"
      },
      "id": "cribado-audicion",
      "nombre": "Prueba de audición (cribado de hipoacusia)",
      "nota": "Otoemisiones acústicas: un sonido en el oído, rápido y sin molestias. En la maternidad, a todos los recién nacidos, antes del alta y preferiblemente a partir de las 48 horas de vida. El resultado te lo dan en el momento y figura en el informe de alta; si hay que repetirla, os citan en el plazo de un mes.",
      "tipo": "edad",
-     "verificado": "2026-11-22"
+     "verificado": "2026-12-15"
     }
    ],
    "de_autoridad": "de la Consejería",
@@ -9417,7 +9417,7 @@
     {
      "apartado": "Entradilla: «Si teniu un nadó nascut entre l'abril de 2026 i el març de 2027, consulteu el vostre professional sanitari…» (si tenéis un bebé nacido entre abril de 2026 y marzo de 2027, consultad a vuestro profesional sanitario); «Quins nadons s'han d'immunitzar i quan?»: «En els nascuts entre l'abril i l'agost de 2026, a partir de l'1 de setembre al CAP. En els nascuts entre el setembre de 2026 i el març de 2027, a l'hospital abans de l'alta hospitalària» (nacidos de abril a agosto de 2026: desde el 1 de septiembre en el CAP; nacidos de septiembre de 2026 a marzo de 2027: en el hospital antes del alta); «Com s'administra?» (dosis única según el peso)",
      "campana": "vrs",
-     "documento": "Departament de Salut, Canal Salut: «Immunització contra les infeccions pel virus respiratori sincicial (VRS) en infants» (en catalán; fecha de actualización 14/09/2026; consultada el 16/11/2026)",
+     "documento": "Departament de Salut, Canal Salut: «Immunització contra les infeccions pel virus respiratori sincicial (VRS) en infants» (en catalán; fecha de actualización 04/12/2026; consultada el 15/12/2026)",
      "fin": null,
      "fuente": "https://canalsalut.gencat.cat/ca/salut-a-z/v/vacunacions/infantil/vrs/",
      "id": "vrs-2026-2027",
@@ -9429,7 +9429,7 @@
       "nacidos_hasta": "2027-03-31"
      },
      "temporada": "2026-2027",
-     "verificado": "2026-11-16"
+     "verificado": "2026-12-15"
     }
    ],
    "cribados": [
@@ -19331,7 +19331,7 @@
       "apartado": "Apartado «¿En qué consiste la prueba?» («recogida de sangre y orina del recién nacido al alta hospitalaria (24-72h de vida)»), p. 2",
       "documento": "Centro de Bioquímica y Genética Clínica (Servicio Murciano de Salud): «Programa de cribado neonatal de la Región de Murcia para la detección precoz de enfermedades endocrino metabólicas en recién nacidos», folleto de 2022 (repositorio RICSMUR del SMS)",
       "fuente": "https://sms.carm.es/ricsmur/bitstream/handle/123456789/13524/CBGC_Folleto_programa_cribado_neonatal_2022.pdf",
-      "verificado": "2026-11-22"
+      "verificado": "2026-12-15"
      },
      "id": "cribado-talon",
      "nombre": "Prueba del talón (cribado neonatal de enfermedades endocrino-metabólicas)",
@@ -22534,5 +22534,5 @@
    ]
   }
  },
- "ultima_revision": "2026-12-09"
+ "ultima_revision": "2026-12-15"
 }
