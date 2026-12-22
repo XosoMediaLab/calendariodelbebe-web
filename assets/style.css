@@ -686,6 +686,9 @@ h3 { font-weight: 700; letter-spacing: -.01em; }
 .pasos li { background: #fff; border: 1px solid var(--borde); border-radius: 20px; padding: 1.2rem 1.2rem 1rem; box-shadow: var(--sombra); }
 .paso-num { display: inline-flex; align-items: center; justify-content: center; width: 2.8rem; height: 2.8rem; border-radius: 14px; background: var(--acento); color: #fff; font-family: var(--titulos); font-weight: 800; font-size: 1.35rem; box-shadow: 0 8px 18px rgba(23, 118, 111, .25); }
 .pasos strong { display: block; margin-top: .8rem; font-size: 1.08rem; letter-spacing: -.015em; }
+.video-ayuda { margin: 1.4rem auto 0; max-width: 300px; text-align: center; }
+.video-ayuda video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 20px; background: #0f5551; box-shadow: var(--sombra); }
+.video-ayuda figcaption { margin-top: .5rem; color: var(--suave); font-size: .9rem; }
 .pasos p { margin: .3rem 0 0; color: var(--suave); font-size: .94rem; line-height: 1.5; }
 
 /* Páginas interiores: cabecera clara y fila de datos en píldoras. */
