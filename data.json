@@ -1285,9 +1285,9 @@
     "verificado": "2026-11-14"
    },
    {
-    "apartado": "Artículo 48.4, letra a)",
+    "apartado": "Artículo 48.4, letra a), y disposición transitoria única del Real Decreto-ley 42/2026 (BOE-A-2026-24700, convalidado)",
     "calculadora": "https://calendariohabil.com/es/calculadora-permiso-nacimiento/",
-    "documento": "Real Decreto Legislativo 2/2015, de 23 de octubre, texto refundido de la Ley del Estatuto de los Trabajadores (BOE, texto consolidado; última actualización publicada el 21/10/2026)",
+    "documento": "Real Decreto Legislativo 2/2015, de 23 de octubre, texto refundido de la Ley del Estatuto de los Trabajadores (BOE, texto consolidado; última actualización publicada el 25/11/2026)",
     "edad_desde": {
      "dias": 0
     },
@@ -1297,14 +1297,14 @@
     "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430",
     "id": "permiso-nacimiento-obligatorio",
     "nombre": "Permiso por nacimiento: 6 semanas obligatorias",
-    "nota": "Cada progenitor: 6 semanas seguidas, a jornada completa, justo después del parto. El permiso completo es de 19 semanas por progenitor (32 en familias monoparentales). Para personas trabajadoras por cuenta ajena (Estatuto de los Trabajadores). El funcionariado y las personas autónomas tienen su propia regulación. Hay reglas especiales para prematuros, hospitalización, discapacidad, partos múltiples y familias monoparentales.",
+    "nota": "Cada progenitor: 6 semanas seguidas, a jornada completa, justo después del parto. El permiso completo es de 20 semanas por progenitor (34 en familias monoparentales) si nació desde el 26/11/2026, y de 19 (32) si nació antes. Para personas trabajadoras por cuenta ajena (Estatuto de los Trabajadores). El funcionariado y las personas autónomas tienen su propia regulación. Hay reglas especiales para prematuros, hospitalización, discapacidad, partos múltiples y familias monoparentales.",
     "tipo": "rango",
-    "verificado": "2026-11-14"
+    "verificado": "2026-12-24"
    },
    {
     "apartado": "Artículo 48.4, letra b)",
     "calculadora": "https://calendariohabil.com/es/calculadora-permiso-nacimiento/",
-    "documento": "Real Decreto Legislativo 2/2015, de 23 de octubre, texto refundido de la Ley del Estatuto de los Trabajadores (BOE, texto consolidado; última actualización publicada el 21/10/2026)",
+    "documento": "Real Decreto Legislativo 2/2015, de 23 de octubre, texto refundido de la Ley del Estatuto de los Trabajadores (BOE, texto consolidado; última actualización publicada el 25/11/2026)",
     "edad_desde": {
      "semanas": 6
     },
@@ -1319,9 +1319,9 @@
     "verificado": "2026-11-14"
    },
    {
-    "apartado": "Artículo 48.4, letra c)",
+    "apartado": "Artículo 48.4, letra c), y disposición transitoria única del Real Decreto-ley 42/2026 (BOE-A-2026-24700, convalidado)",
     "calculadora": "https://calendariohabil.com/es/calculadora-permiso-nacimiento/",
-    "documento": "Real Decreto Legislativo 2/2015, de 23 de octubre, texto refundido de la Ley del Estatuto de los Trabajadores (BOE, texto consolidado; última actualización publicada el 21/10/2026)",
+    "documento": "Real Decreto Legislativo 2/2015, de 23 de octubre, texto refundido de la Ley del Estatuto de los Trabajadores (BOE, texto consolidado; última actualización publicada el 25/11/2026)",
     "edad_desde": {
      "semanas": 6
     },
@@ -1330,15 +1330,15 @@
     },
     "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430",
     "id": "permiso-nacimiento-8a",
-    "nombre": "Permiso por nacimiento: 2 semanas, hasta los 8 años",
-    "nota": "Cada progenitor: 2 semanas (4 en familias monoparentales) para el cuidado del menor, hasta que cumpla 8 años. Hay que avisar a la empresa con 15 días de antelación. Para personas trabajadoras por cuenta ajena (Estatuto de los Trabajadores). El funcionariado y las personas autónomas tienen su propia regulación. Hay reglas especiales para prematuros, hospitalización, discapacidad, partos múltiples y familias monoparentales.",
+    "nombre": "Permiso por nacimiento: 2 o 3 semanas, hasta los 8 años",
+    "nota": "Cada progenitor, para el cuidado del menor hasta que cumpla 8 años: 3 semanas (6 en familias monoparentales) si nació desde el 26/11/2026, y 2 (4) si nació antes. La semana añadida (dos en familias monoparentales) se puede solicitar desde el 01/03/2027. Hay que avisar a la empresa con 15 días de antelación. Para personas trabajadoras por cuenta ajena (Estatuto de los Trabajadores). El funcionariado y las personas autónomas tienen su propia regulación. Hay reglas especiales para prematuros, hospitalización, discapacidad, partos múltiples y familias monoparentales.",
     "tipo": "rango",
-    "verificado": "2026-11-14"
+    "verificado": "2026-12-24"
    },
    {
     "apartado": "Artículo 37.4",
     "calculadora": "https://calendariohabil.com/es/calculadora-lactancia-acumulada/",
-    "documento": "Real Decreto Legislativo 2/2015, de 23 de octubre, texto refundido de la Ley del Estatuto de los Trabajadores (BOE, texto consolidado; última actualización publicada el 21/10/2026)",
+    "documento": "Real Decreto Legislativo 2/2015, de 23 de octubre, texto refundido de la Ley del Estatuto de los Trabajadores (BOE, texto consolidado; última actualización publicada el 25/11/2026)",
     "edad_desde": {
      "dias": 0
     },
@@ -22534,5 +22534,5 @@
    ]
   }
  },
- "ultima_revision": "2026-12-19"
+ "ultima_revision": "2026-12-24"
 }
